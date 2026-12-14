@@ -149,6 +149,32 @@ service cloud.firestore {
       }
     }
 
+    // Kişisel onboarding ve davet kodu: yalnızca sahibi okur/yazar
+    match /users/{uid}/private/{doc} {
+      allow read, delete: if signed() && me() == uid;
+      allow create, update: if signed() && me() == uid && doc in ['onboarding', 'invite']
+        && request.resource.size() < 20000
+        && (doc != 'onboarding' || (request.resource.data.userId == uid
+            && request.resource.data.keys().hasOnly(['userId', 'learningGoals', 'learningMotivation', 'selfReportedLevel', 'assessedLevel', 'dailyStudyGoal', 'onboardingCompleted', 'onboardingDate', 'preferredLearningCategories', 'currentLearningProgram', 'updatedAt'])))
+        && (doc != 'invite' || (request.resource.data.keys().hasOnly(['code']) && request.resource.data.code is string));
+    }
+
+    // Davetler: kodu bilen giriş yapmış kullanıcı okuyabilir, yalnızca sahibi oluşturur
+    match /invites/{code} {
+      allow read: if signed();
+      allow create: if signed() && code.matches('^[A-Z0-9]{6,10}$')
+        && request.resource.data.keys().hasOnly(['uid', 'u', 'name', 'created'])
+        && request.resource.data.uid == me() && request.resource.data.created == request.time;
+      allow update, delete: if false;
+      match /acc/{aid} {
+        allow read: if signed() && (me() == aid || get(/databases/$(database)/documents/invites/$(code)).data.uid == me());
+        allow create: if signed() && me() == aid
+          && get(/databases/$(database)/documents/invites/$(code)).data.uid != me()
+          && request.resource.data.keys().hasOnly(['u', 'name', 'at']) && request.resource.data.at == request.time;
+        allow update, delete: if false;
+      }
+    }
+
     match /duels/{did} {
       function D() { return resource.data; }
       function N() { return request.resource.data; }

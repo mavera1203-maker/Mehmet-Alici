@@ -430,6 +430,54 @@ h1.hrow{display:flex;align-items:center;gap:10px}.hic{width:34px;height:34px;bor
 .lsearch{display:flex;gap:8px;margin:0 14px 10px}.lsel{display:flex;gap:8px;margin:0 14px 8px}.ginp.sm{min-height:42px;font-size:14px;padding:8px 10px}
 .lhist{display:flex;gap:4px;align-items:center;margin:4px 18px 0;flex-wrap:wrap}.lhist i{width:14px;height:14px;border-radius:4px}.lhist i.ok{background:#34d399}.lhist i.bad{background:#f87171}.lhist small{margin-left:6px}
 .hring{--p:0;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--line) 0);flex:none}.hring b{width:50px;height:50px;border-radius:50%;background:var(--sur);display:grid;place-items:center;font-size:14px}
+
+.ob{display:flex;flex-direction:column;min-height:100%}
+.obw{justify-content:center;align-items:center;text-align:center;padding:28px 20px}
+.obhero{display:flex;flex-direction:column;align-items:center;gap:8px;animation:obin .5s ease}
+@keyframes obin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.oblogo{width:112px;height:112px;border-radius:28px;box-shadow:0 12px 36px rgba(90,80,255,.45)}
+.obhero h1{margin:6px 0 0;font-size:30px}
+.obslog{font-weight:800;letter-spacing:.5px;background:linear-gradient(90deg,#a78bfa,#60a5fa,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent;font-size:17px}
+.obhero p{color:#c9cfef;max-width:330px;line-height:1.5}
+.obfeat{display:flex;flex-direction:column;gap:8px;margin:18px 0;width:100%;max-width:340px}
+.obfeat span{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px;text-align:left;font-weight:700}
+.gbtn.obbig{min-height:58px;font-size:18px;max-width:360px}
+.obw .glink{margin-top:12px}
+.glink{background:none;border:0;color:#a5b4fc;font-weight:700;font-size:14px;padding:10px;text-decoration:underline}
+.obdots{display:flex;gap:6px;padding:calc(16px + env(safe-area-inset-top)) 20px 6px}
+.obdots i{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.14)}
+.obdots i.on{background:linear-gradient(90deg,#7c5cff,#3b82f6)}
+.obbody{flex:1;padding:10px 18px 18px;display:flex;flex-direction:column;gap:10px;animation:obin .35s ease}
+.obbody h2{margin:8px 0 0;font-size:23px}
+.obopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.obopts.one{grid-template-columns:1fr}
+.obopts.grid3{grid-template-columns:1fr 1fr 1fr}
+.obopts button{min-height:56px;border-radius:14px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.14);color:#eef1ff;font-weight:700;font-size:14.5px;padding:10px;display:flex;align-items:center;gap:8px;text-align:left}
+.obopts.grid3 button{justify-content:center;text-align:center;font-size:16px}
+.obopts button span{font-size:20px}
+.obopts button.on{background:linear-gradient(135deg,rgba(124,92,255,.55),rgba(59,130,246,.5));border-color:#8b7bff}
+.obopts button small{display:block;font-weight:500;color:#c3c9ee;font-size:12px}
+.obtext{line-height:1.55;font-size:15px;margin-top:6px;max-height:40vh;overflow-y:auto}
+.ob textarea.ginp{min-height:70px;resize:vertical;font:inherit}
+.obnav{display:flex;gap:8px;margin-top:auto;padding-top:14px}
+.obnav .gbtn{flex:1;white-space:nowrap;padding:10px 8px}
+.gbtn.ghost{background:rgba(255,255,255,.1);box-shadow:none}
+.gbtn[disabled]{opacity:.45}
+.obsecs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.obsecs span{background:rgba(255,255,255,.07);border-radius:12px;padding:10px;font-weight:700;font-size:14px}
+.lstrict.ob{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14);min-height:auto;flex-direction:row}
+.lstrict.ob small{color:#c3c9ee}
+.obgoals{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.obgoals span{background:rgba(255,255,255,.1);border-radius:12px;padding:5px 10px;font-size:13px;font-weight:700}
+.obhome{display:flex;flex-direction:column;gap:6px}
+.shcard{margin:6px 18px 14px;background:#fff;color:#111;border-radius:20px;padding:16px;display:flex;flex-direction:column;align-items:center;gap:8px}
+.qr{width:200px;height:200px}.qr svg{width:100%;height:100%}
+.shurl{font-size:12.5px;word-break:break-all;color:#334;text-align:center}
+.shcode{font-size:15px}.shcode b{letter-spacing:2px;color:#5b3df5}
+.shgrid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 18px 10px}
+.shgrid button,.shgrid a{display:flex;align-items:center;gap:10px;min-height:54px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);color:#eef1ff;font-weight:700;font-size:14px;padding:8px 10px;text-decoration:none;text-align:left}
+.shgrid span{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#7c5cff,#3b82f6);color:#fff;font-weight:900;flex:none}
+@media (max-width:340px){.obopts,.shgrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1401,7 +1449,7 @@ SCREENS.settings = () => {
    <label class="btn w" style="cursor:pointer">📂 Yedekten geri yükle<input type="file" accept=".json,application/json" data-ch="restoreFile" style="display:none"></label>
    <button class="btn w" data-a="restoreBuiltin" ${miss.any ? '' : 'disabled'}>♻️ Eksik hazır kelimeleri geri yükle${miss.any ? ' (' + (miss.decks ? miss.decks + ' deste ' : '') + (miss.cards ? miss.cards + ' kart' : '') + ')' : ''}</button>
    <button class="btn w" data-a="openTrash">🗑️ Çöp kutusu (${S.trash.length})</button>
-   <button class="btn w" data-a="showOnb">👋 Tanıtımı yeniden göster</button>
+   <button class="btn w" data-a="go" data-s="ob_prog">🧭 Programım (amaç, seviye, günlük süre)</button><button class="btn w" data-a="share">📤 Uygulamayı paylaş / arkadaş davet et</button><button class="btn w" data-a="showOnb">👋 Tanıtımı yeniden göster</button>
    <div class="sm mu">${S.lastBackup ? 'Son yedek: ' + new Date(S.lastBackup).toLocaleDateString('tr-TR') : 'Henüz yedek alınmadı.'} ${CLOUD ? 'İlerleme hesabına da kaydediliyor.' : 'İlerleme bu cihazda saklanır.'}</div></div>
   <div class="sec">Hakkında</div><div class="box">${aboutHTML()}<div class="sm mu" style="text-align:center;margin-top:10px">Veri sürümü ${APP_VER} · ${fmtN(Object.keys(BCARDS).length)} hazır kart</div></div>`;
 };
@@ -4743,6 +4791,369 @@ levelCard = function () {
   <button class="btn w" style="margin-top:8px" data-a="tab" data-t="decks">📚 Kelime Merkezi</button></div>`;
 };
 
+(()=>{var v=function(w,x){let s=w,l=j[x],e=null,t=0,u=null,p=[],y={},h=function(r,c){t=s*4+17,e=(function(n){let f=new Array(n);for(let i=0;i<n;i+=1){f[i]=new Array(n);for(let g=0;g<n;g+=1)f[i][g]=null}return f})(t),a(0,0),a(t-7,0),a(0,t-7),D(),P(),R(r,c),s>=7&&E(r),u==null&&(u=$(s,l,p)),m(u,c)},a=function(r,c){for(let n=-1;n<=7;n+=1)if(!(r+n<=-1||t<=r+n))for(let f=-1;f<=7;f+=1)c+f<=-1||t<=c+f||(0<=n&&n<=6&&(f==0||f==6)||0<=f&&f<=6&&(n==0||n==6)||2<=n&&n<=4&&2<=f&&f<=4?e[r+n][c+f]=!0:e[r+n][c+f]=!1)},_=function(){let r=0,c=0;for(let n=0;n<8;n+=1){h(!0,n);let f=O.getLostPoint(y);(n==0||r>f)&&(r=f,c=n)}return c},P=function(){for(let r=8;r<t-8;r+=1)e[r][6]==null&&(e[r][6]=r%2==0);for(let r=8;r<t-8;r+=1)e[6][r]==null&&(e[6][r]=r%2==0)},D=function(){let r=O.getPatternPosition(s);for(let c=0;c<r.length;c+=1)for(let n=0;n<r.length;n+=1){let f=r[c],i=r[n];if(e[f][i]==null)for(let g=-2;g<=2;g+=1)for(let A=-2;A<=2;A+=1)g==-2||g==2||A==-2||A==2||g==0&&A==0?e[f+g][i+A]=!0:e[f+g][i+A]=!1}},E=function(r){let c=O.getBCHTypeNumber(s);for(let n=0;n<18;n+=1){let f=!r&&(c>>n&1)==1;e[Math.floor(n/3)][n%3+t-8-3]=f}for(let n=0;n<18;n+=1){let f=!r&&(c>>n&1)==1;e[n%3+t-8-3][Math.floor(n/3)]=f}},R=function(r,c){let n=l<<3|c,f=O.getBCHTypeInfo(n);for(let i=0;i<15;i+=1){let g=!r&&(f>>i&1)==1;i<6?e[i][8]=g:i<8?e[i+1][8]=g:e[t-15+i][8]=g}for(let i=0;i<15;i+=1){let g=!r&&(f>>i&1)==1;i<8?e[8][t-i-1]=g:i<9?e[8][15-i-1+1]=g:e[8][15-i-1]=g}e[t-8][8]=!r},m=function(r,c){let n=-1,f=t-1,i=7,g=0,A=O.getMaskFunction(c);for(let B=t-1;B>0;B-=2)for(B==6&&(B-=1);;){for(let M=0;M<2;M+=1)if(e[f][B-M]==null){let T=!1;g<r.length&&(T=(r[g]>>>i&1)==1),A(f,B-M)&&(T=!T),e[f][B-M]=T,i-=1,i==-1&&(g+=1,i=7)}if(f+=n,f<0||t<=f){f-=n,n=-n;break}}},Z=function(r,c){let n=0,f=0,i=0,g=new Array(c.length),A=new Array(c.length);for(let b=0;b<c.length;b+=1){let C=c[b].dataCount,L=c[b].totalCount-C;f=Math.max(f,C),i=Math.max(i,L),g[b]=new Array(C);for(let I=0;I<g[b].length;I+=1)g[b][I]=255&r.getBuffer()[I+n];n+=C;let Q=O.getErrorCorrectPolynomial(L),F=K(g[b],Q.getLength()-1).mod(Q);A[b]=new Array(Q.getLength()-1);for(let I=0;I<A[b].length;I+=1){let S=I+F.getLength()-A[b].length;A[b][I]=S>=0?F.getAt(S):0}}let B=0;for(let b=0;b<c.length;b+=1)B+=c[b].totalCount;let M=new Array(B),T=0;for(let b=0;b<f;b+=1)for(let C=0;C<c.length;C+=1)b<g[C].length&&(M[T]=g[C][b],T+=1);for(let b=0;b<i;b+=1)for(let C=0;C<c.length;C+=1)b<A[C].length&&(M[T]=A[C][b],T+=1);return M},$=function(r,c,n){let f=G.getRSBlocks(r,c),i=Y();for(let A=0;A<n.length;A+=1){let B=n[A];i.put(B.getMode(),4),i.put(B.getLength(),O.getLengthInBits(B.getMode(),r)),B.write(i)}let g=0;for(let A=0;A<f.length;A+=1)g+=f[A].dataCount;if(i.getLengthInBits()>g*8)throw"code length overflow. ("+i.getLengthInBits()+">"+g*8+")";for(i.getLengthInBits()+4<=g*8&&i.put(0,4);i.getLengthInBits()%8!=0;)i.putBit(!1);for(;!(i.getLengthInBits()>=g*8||(i.put(236,8),i.getLengthInBits()>=g*8));)i.put(17,8);return Z(i,f)};y.addData=function(r,c){c=c||"Byte";let n=null;switch(c){case"Numeric":n=V(r);break;case"Alphanumeric":n=q(r);break;case"Byte":n=z(r);break;case"Kanji":n=tt(r);break;default:throw"mode:"+c}p.push(n),u=null},y.isDark=function(r,c){if(r<0||t<=r||c<0||t<=c)throw r+","+c;return e[r][c]},y.getModuleCount=function(){return t},y.make=function(){if(s<1){let r=1;for(;r<40;r++){let c=G.getRSBlocks(r,l),n=Y();for(let i=0;i<p.length;i++){let g=p[i];n.put(g.getMode(),4),n.put(g.getLength(),O.getLengthInBits(g.getMode(),r)),g.write(n)}let f=0;for(let i=0;i<c.length;i++)f+=c[i].dataCount;if(n.getLengthInBits()<=f*8)break}s=r}h(!1,_())},y.createTableTag=function(r,c){r=r||2,c=typeof c>"u"?r*4:c;let n="";n+='<table style="',n+=" border-width: 0px; border-style: none;",n+=" border-collapse: collapse;",n+=" padding: 0px; margin: "+c+"px;",n+='">',n+="<tbody>";for(let f=0;f<y.getModuleCount();f+=1){n+="<tr>";for(let i=0;i<y.getModuleCount();i+=1)n+='<td style="',n+=" border-width: 0px; border-style: none;",n+=" border-collapse: collapse;",n+=" padding: 0px; margin: 0px;",n+=" width: "+r+"px;",n+=" height: "+r+"px;",n+=" background-color: ",n+=y.isDark(f,i)?"#000000":"#ffffff",n+=";",n+='"/>';n+="</tr>"}return n+="</tbody>",n+="</table>",n},y.createSvgTag=function(r,c,n,f){let i={};typeof arguments[0]=="object"&&(i=arguments[0],r=i.cellSize,c=i.margin,n=i.alt,f=i.title),r=r||2,c=typeof c>"u"?r*4:c,n=typeof n=="string"?{text:n}:n||{},n.text=n.text||null,n.id=n.text?n.id||"qrcode-description":null,f=typeof f=="string"?{text:f}:f||{},f.text=f.text||null,f.id=f.text?f.id||"qrcode-title":null;let g=y.getModuleCount()*r+c*2,A,B,M,T,b="",C;for(C="l"+r+",0 0,"+r+" -"+r+",0 0,-"+r+"z ",b+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',b+=i.scalable?"":' width="'+g+'px" height="'+g+'px"',b+=' viewBox="0 0 '+g+" "+g+'" ',b+=' preserveAspectRatio="xMinYMin meet"',b+=f.text||n.text?' role="img" aria-labelledby="'+U([f.id,n.id].join(" ").trim())+'"':"",b+=">",b+=f.text?'<title id="'+U(f.id)+'">'+U(f.text)+"</title>":"",b+=n.text?'<description id="'+U(n.id)+'">'+U(n.text)+"</description>":"",b+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',b+='<path d="',M=0;M<y.getModuleCount();M+=1)for(T=M*r+c,A=0;A<y.getModuleCount();A+=1)y.isDark(M,A)&&(B=A*r+c,b+="M"+B+","+T+C);return b+='" stroke="transparent" fill="black"/>',b+="</svg>",b},y.createDataURL=function(r,c){r=r||2,c=typeof c>"u"?r*4:c;let n=y.getModuleCount()*r+c*2,f=c,i=n-c;return ot(n,n,function(g,A){if(f<=g&&g<i&&f<=A&&A<i){let B=Math.floor((g-f)/r),M=Math.floor((A-f)/r);return y.isDark(M,B)?0:1}else return 1})},y.createImgTag=function(r,c,n){r=r||2,c=typeof c>"u"?r*4:c;let f=y.getModuleCount()*r+c*2,i="";return i+="<img",i+=' src="',i+=y.createDataURL(r,c),i+='"',i+=' width="',i+=f,i+='"',i+=' height="',i+=f,i+='"',n&&(i+=' alt="',i+=U(n),i+='"'),i+="/>",i};let U=function(r){let c="";for(let n=0;n<r.length;n+=1){let f=r.charAt(n);switch(f){case"<":c+="&lt;";break;case">":c+="&gt;";break;case"&":c+="&amp;";break;case'"':c+="&quot;";break;default:c+=f;break}}return c},W=function(r){r=typeof r>"u"?2:r;let n=y.getModuleCount()*1+r*2,f=r,i=n-r,g,A,B,M,T,b={"\u2588\u2588":"\u2588","\u2588 ":"\u2580"," \u2588":"\u2584","  ":" "},C={"\u2588\u2588":"\u2580","\u2588 ":"\u2580"," \u2588":" ","  ":" "},L="";for(g=0;g<n;g+=2){for(B=Math.floor((g-f)/1),M=Math.floor((g+1-f)/1),A=0;A<n;A+=1)T="\u2588",f<=A&&A<i&&f<=g&&g<i&&y.isDark(B,Math.floor((A-f)/1))&&(T=" "),f<=A&&A<i&&f<=g+1&&g+1<i&&y.isDark(M,Math.floor((A-f)/1))?T+=" ":T+="\u2588",L+=r<1&&g+1>=i?C[T]:b[T];L+=`
+`}return n%2&&r>0?L.substring(0,L.length-n-1)+Array(n+1).join("\u2580"):L.substring(0,L.length-1)};return y.createASCII=function(r,c){if(r=r||1,r<2)return W(c);r-=1,c=typeof c>"u"?r*2:c;let n=y.getModuleCount()*r+c*2,f=c,i=n-c,g,A,B,M,T=Array(r+1).join("\u2588\u2588"),b=Array(r+1).join("  "),C="",L="";for(g=0;g<n;g+=1){for(B=Math.floor((g-f)/r),L="",A=0;A<n;A+=1)M=1,f<=A&&A<i&&f<=g&&g<i&&y.isDark(B,Math.floor((A-f)/r))&&(M=0),L+=M?T:b;for(B=0;B<r;B+=1)C+=L+`
+`}return C.substring(0,C.length-1)},y.renderTo2dContext=function(r,c){c=c||2;let n=y.getModuleCount();for(let f=0;f<n;f++)for(let i=0;i<n;i++)r.fillStyle=y.isDark(f,i)?"black":"white",r.fillRect(i*c,f*c,c,c)},y};v.stringToBytes=function(w){let x=[];for(let d=0;d<w.length;d+=1){let o=w.charCodeAt(d);x.push(o&255)}return x};v.createStringToBytes=function(w,x){let d=(function(){let s=nt(w),l=function(){let u=s.read();if(u==-1)throw"eof";return u},e=0,t={};for(;;){let u=s.read();if(u==-1)break;let p=l(),y=l(),h=l(),a=String.fromCharCode(u<<8|p),_=y<<8|h;t[a]=_,e+=1}if(e!=x)throw e+" != "+x;return t})(),o=63;return function(s){let l=[];for(let e=0;e<s.length;e+=1){let t=s.charCodeAt(e);if(t<128)l.push(t);else{let u=d[s.charAt(e)];typeof u=="number"?(u&255)==u?l.push(u):(l.push(u>>>8),l.push(u&255)):l.push(o)}}return l}};var k={MODE_NUMBER:1,MODE_ALPHA_NUM:2,MODE_8BIT_BYTE:4,MODE_KANJI:8},j={L:1,M:0,Q:3,H:2},N={PATTERN000:0,PATTERN001:1,PATTERN010:2,PATTERN011:3,PATTERN100:4,PATTERN101:5,PATTERN110:6,PATTERN111:7},O=(function(){let w=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],x=1335,d=7973,o=21522,s={},l=function(e){let t=0;for(;e!=0;)t+=1,e>>>=1;return t};return s.getBCHTypeInfo=function(e){let t=e<<10;for(;l(t)-l(x)>=0;)t^=x<<l(t)-l(x);return(e<<10|t)^o},s.getBCHTypeNumber=function(e){let t=e<<12;for(;l(t)-l(d)>=0;)t^=d<<l(t)-l(d);return e<<12|t},s.getPatternPosition=function(e){return w[e-1]},s.getMaskFunction=function(e){switch(e){case N.PATTERN000:return function(t,u){return(t+u)%2==0};case N.PATTERN001:return function(t,u){return t%2==0};case N.PATTERN010:return function(t,u){return u%3==0};case N.PATTERN011:return function(t,u){return(t+u)%3==0};case N.PATTERN100:return function(t,u){return(Math.floor(t/2)+Math.floor(u/3))%2==0};case N.PATTERN101:return function(t,u){return t*u%2+t*u%3==0};case N.PATTERN110:return function(t,u){return(t*u%2+t*u%3)%2==0};case N.PATTERN111:return function(t,u){return(t*u%3+(t+u)%2)%2==0};default:throw"bad maskPattern:"+e}},s.getErrorCorrectPolynomial=function(e){let t=K([1],0);for(let u=0;u<e;u+=1)t=t.multiply(K([1,H.gexp(u)],0));return t},s.getLengthInBits=function(e,t){if(1<=t&&t<10)switch(e){case k.MODE_NUMBER:return 10;case k.MODE_ALPHA_NUM:return 9;case k.MODE_8BIT_BYTE:return 8;case k.MODE_KANJI:return 8;default:throw"mode:"+e}else if(t<27)switch(e){case k.MODE_NUMBER:return 12;case k.MODE_ALPHA_NUM:return 11;case k.MODE_8BIT_BYTE:return 16;case k.MODE_KANJI:return 10;default:throw"mode:"+e}else if(t<41)switch(e){case k.MODE_NUMBER:return 14;case k.MODE_ALPHA_NUM:return 13;case k.MODE_8BIT_BYTE:return 16;case k.MODE_KANJI:return 12;default:throw"mode:"+e}else throw"type:"+t},s.getLostPoint=function(e){let t=e.getModuleCount(),u=0;for(let h=0;h<t;h+=1)for(let a=0;a<t;a+=1){let _=0,P=e.isDark(h,a);for(let D=-1;D<=1;D+=1)if(!(h+D<0||t<=h+D))for(let E=-1;E<=1;E+=1)a+E<0||t<=a+E||D==0&&E==0||P==e.isDark(h+D,a+E)&&(_+=1);_>5&&(u+=3+_-5)}for(let h=0;h<t-1;h+=1)for(let a=0;a<t-1;a+=1){let _=0;e.isDark(h,a)&&(_+=1),e.isDark(h+1,a)&&(_+=1),e.isDark(h,a+1)&&(_+=1),e.isDark(h+1,a+1)&&(_+=1),(_==0||_==4)&&(u+=3)}for(let h=0;h<t;h+=1)for(let a=0;a<t-6;a+=1)e.isDark(h,a)&&!e.isDark(h,a+1)&&e.isDark(h,a+2)&&e.isDark(h,a+3)&&e.isDark(h,a+4)&&!e.isDark(h,a+5)&&e.isDark(h,a+6)&&(u+=40);for(let h=0;h<t;h+=1)for(let a=0;a<t-6;a+=1)e.isDark(a,h)&&!e.isDark(a+1,h)&&e.isDark(a+2,h)&&e.isDark(a+3,h)&&e.isDark(a+4,h)&&!e.isDark(a+5,h)&&e.isDark(a+6,h)&&(u+=40);let p=0;for(let h=0;h<t;h+=1)for(let a=0;a<t;a+=1)e.isDark(a,h)&&(p+=1);let y=Math.abs(100*p/t/t-50)/5;return u+=y*10,u},s})(),H=(function(){let w=new Array(256),x=new Array(256);for(let o=0;o<8;o+=1)w[o]=1<<o;for(let o=8;o<256;o+=1)w[o]=w[o-4]^w[o-5]^w[o-6]^w[o-8];for(let o=0;o<255;o+=1)x[w[o]]=o;let d={};return d.glog=function(o){if(o<1)throw"glog("+o+")";return x[o]},d.gexp=function(o){for(;o<0;)o+=255;for(;o>=256;)o-=255;return w[o]},d})(),K=function(w,x){if(typeof w.length>"u")throw w.length+"/"+x;let d=(function(){let s=0;for(;s<w.length&&w[s]==0;)s+=1;let l=new Array(w.length-s+x);for(let e=0;e<w.length-s;e+=1)l[e]=w[e+s];return l})(),o={};return o.getAt=function(s){return d[s]},o.getLength=function(){return d.length},o.multiply=function(s){let l=new Array(o.getLength()+s.getLength()-1);for(let e=0;e<o.getLength();e+=1)for(let t=0;t<s.getLength();t+=1)l[e+t]^=H.gexp(H.glog(o.getAt(e))+H.glog(s.getAt(t)));return K(l,0)},o.mod=function(s){if(o.getLength()-s.getLength()<0)return o;let l=H.glog(o.getAt(0))-H.glog(s.getAt(0)),e=new Array(o.getLength());for(let t=0;t<o.getLength();t+=1)e[t]=o.getAt(t);for(let t=0;t<s.getLength();t+=1)e[t]^=H.gexp(H.glog(s.getAt(t))+l);return K(e,0).mod(s)},o},G=(function(){let w=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],x=function(s,l){let e={};return e.totalCount=s,e.dataCount=l,e},d={},o=function(s,l){switch(l){case j.L:return w[(s-1)*4+0];case j.M:return w[(s-1)*4+1];case j.Q:return w[(s-1)*4+2];case j.H:return w[(s-1)*4+3];default:return}};return d.getRSBlocks=function(s,l){let e=o(s,l);if(typeof e>"u")throw"bad rs block @ typeNumber:"+s+"/errorCorrectionLevel:"+l;let t=e.length/3,u=[];for(let p=0;p<t;p+=1){let y=e[p*3+0],h=e[p*3+1],a=e[p*3+2];for(let _=0;_<y;_+=1)u.push(x(h,a))}return u},d})(),Y=function(){let w=[],x=0,d={};return d.getBuffer=function(){return w},d.getAt=function(o){let s=Math.floor(o/8);return(w[s]>>>7-o%8&1)==1},d.put=function(o,s){for(let l=0;l<s;l+=1)d.putBit((o>>>s-l-1&1)==1)},d.getLengthInBits=function(){return x},d.putBit=function(o){let s=Math.floor(x/8);w.length<=s&&w.push(0),o&&(w[s]|=128>>>x%8),x+=1},d},V=function(w){let x=k.MODE_NUMBER,d=w,o={};o.getMode=function(){return x},o.getLength=function(e){return d.length},o.write=function(e){let t=d,u=0;for(;u+2<t.length;)e.put(s(t.substring(u,u+3)),10),u+=3;u<t.length&&(t.length-u==1?e.put(s(t.substring(u,u+1)),4):t.length-u==2&&e.put(s(t.substring(u,u+2)),7))};let s=function(e){let t=0;for(let u=0;u<e.length;u+=1)t=t*10+l(e.charAt(u));return t},l=function(e){if("0"<=e&&e<="9")return e.charCodeAt(0)-48;throw"illegal char :"+e};return o},q=function(w){let x=k.MODE_ALPHA_NUM,d=w,o={};o.getMode=function(){return x},o.getLength=function(l){return d.length},o.write=function(l){let e=d,t=0;for(;t+1<e.length;)l.put(s(e.charAt(t))*45+s(e.charAt(t+1)),11),t+=2;t<e.length&&l.put(s(e.charAt(t)),6)};let s=function(l){if("0"<=l&&l<="9")return l.charCodeAt(0)-48;if("A"<=l&&l<="Z")return l.charCodeAt(0)-65+10;switch(l){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+l}};return o},z=function(w){let x=k.MODE_8BIT_BYTE,d=w,o=v.stringToBytes(w),s={};return s.getMode=function(){return x},s.getLength=function(l){return o.length},s.write=function(l){for(let e=0;e<o.length;e+=1)l.put(o[e],8)},s},tt=function(w){let x=k.MODE_KANJI,d=w,o=v.stringToBytes;(function(e,t){let u=o(e);if(u.length!=2||(u[0]<<8|u[1])!=t)throw"sjis not supported."})("\u53CB",38726);let s=o(w),l={};return l.getMode=function(){return x},l.getLength=function(e){return~~(s.length/2)},l.write=function(e){let t=s,u=0;for(;u+1<t.length;){let p=(255&t[u])<<8|255&t[u+1];if(33088<=p&&p<=40956)p-=33088;else if(57408<=p&&p<=60351)p-=49472;else throw"illegal char at "+(u+1)+"/"+p;p=(p>>>8&255)*192+(p&255),e.put(p,13),u+=2}if(u<t.length)throw"illegal char at "+(u+1)},l},J=function(){let w=[],x={};return x.writeByte=function(d){w.push(d&255)},x.writeShort=function(d){x.writeByte(d),x.writeByte(d>>>8)},x.writeBytes=function(d,o,s){o=o||0,s=s||d.length;for(let l=0;l<s;l+=1)x.writeByte(d[l+o])},x.writeString=function(d){for(let o=0;o<d.length;o+=1)x.writeByte(d.charCodeAt(o))},x.toByteArray=function(){return w},x.toString=function(){let d="";d+="[";for(let o=0;o<w.length;o+=1)o>0&&(d+=","),d+=w[o];return d+="]",d},x},et=function(){let w=0,x=0,d=0,o="",s={},l=function(t){o+=String.fromCharCode(e(t&63))},e=function(t){if(t<0)throw"n:"+t;if(t<26)return 65+t;if(t<52)return 97+(t-26);if(t<62)return 48+(t-52);if(t==62)return 43;if(t==63)return 47;throw"n:"+t};return s.writeByte=function(t){for(w=w<<8|t&255,x+=8,d+=1;x>=6;)l(w>>>x-6),x-=6},s.flush=function(){if(x>0&&(l(w<<6-x),w=0,x=0),d%3!=0){let t=3-d%3;for(let u=0;u<t;u+=1)o+="="}},s.toString=function(){return o},s},nt=function(w){let x=w,d=0,o=0,s=0,l={};l.read=function(){for(;s<8;){if(d>=x.length){if(s==0)return-1;throw"unexpected end of file./"+s}let u=x.charAt(d);if(d+=1,u=="=")return s=0,-1;if(u.match(/^\s$/))continue;o=o<<6|e(u.charCodeAt(0)),s+=6}let t=o>>>s-8&255;return s-=8,t};let e=function(t){if(65<=t&&t<=90)return t-65;if(97<=t&&t<=122)return t-97+26;if(48<=t&&t<=57)return t-48+52;if(t==43)return 62;if(t==47)return 63;throw"c:"+t};return l},rt=function(w,x){let d=w,o=x,s=new Array(w*x),l={};l.setPixel=function(p,y,h){s[y*d+p]=h},l.write=function(p){p.writeString("GIF87a"),p.writeShort(d),p.writeShort(o),p.writeByte(128),p.writeByte(0),p.writeByte(0),p.writeByte(0),p.writeByte(0),p.writeByte(0),p.writeByte(255),p.writeByte(255),p.writeByte(255),p.writeString(","),p.writeShort(0),p.writeShort(0),p.writeShort(d),p.writeShort(o),p.writeByte(0);let y=2,h=t(y);p.writeByte(y);let a=0;for(;h.length-a>255;)p.writeByte(255),p.writeBytes(h,a,255),a+=255;p.writeByte(h.length-a),p.writeBytes(h,a,h.length-a),p.writeByte(0),p.writeString(";")};let e=function(p){let y=p,h=0,a=0,_={};return _.write=function(P,D){if(P>>>D)throw"length over";for(;h+D>=8;)y.writeByte(255&(P<<h|a)),D-=8-h,P>>>=8-h,a=0,h=0;a=P<<h|a,h=h+D},_.flush=function(){h>0&&y.writeByte(a)},_},t=function(p){let y=1<<p,h=(1<<p)+1,a=p+1,_=u();for(let m=0;m<y;m+=1)_.add(String.fromCharCode(m));_.add(String.fromCharCode(y)),_.add(String.fromCharCode(h));let P=J(),D=e(P);D.write(y,a);let E=0,R=String.fromCharCode(s[E]);for(E+=1;E<s.length;){let m=String.fromCharCode(s[E]);E+=1,_.contains(R+m)?R=R+m:(D.write(_.indexOf(R),a),_.size()<4095&&(_.size()==1<<a&&(a+=1),_.add(R+m)),R=m)}return D.write(_.indexOf(R),a),D.write(h,a),D.flush(),P.toByteArray()},u=function(){let p={},y=0,h={};return h.add=function(a){if(h.contains(a))throw"dup key:"+a;p[a]=y,y+=1},h.size=function(){return y},h.indexOf=function(a){return p[a]},h.contains=function(a){return typeof p[a]<"u"},h};return l},ot=function(w,x,d){let o=rt(w,x);for(let t=0;t<x;t+=1)for(let u=0;u<w;u+=1)o.setPixel(u,t,d(u,t));let s=J();o.write(s);let l=et(),e=s.toByteArray();for(let t=0;t<e.length;t+=1)l.writeByte(e[t]);return l.flush(),"data:image/gif;base64,"+l},X=v,st=v.stringToBytes;window.QRGEN=X;})();
+
+/* ================= Kişisel onboarding, program, paylaşım ve davet ================= */
+const OB_GOALS = [['conv', '💬', 'Günlük konuşma'], ['yds', '📝', 'YDS / YÖKDİL'], ['travel', '✈️', 'Seyahat'], ['career', '💼', 'Kariyer ve iş hayatı'], ['academic', '🎓', 'Akademik eğitim'], ['abroad', '🌍', 'Yurt dışında yaşamak'], ['media', '🎬', 'Film, dizi ve kitaplar'], ['personal', '🌱', 'Kişisel gelişim']];
+const OB_MOT = [['exam', 'Bir sınavı geçmem gerekiyor'], ['job', 'Daha iyi bir iş istiyorum'], ['trip', 'Yakında seyahate çıkacağım'], ['move', 'Yurt dışına taşınacağım'], ['talk', 'Yabancılarla rahat konuşmak istiyorum'], ['fun', 'Dizi, film ve oyunları anlamak istiyorum'], ['school', 'Okul ya da üniversite için'], ['self', 'Kendimi geliştirmek istiyorum']];
+const OB_MIN = [10, 15, 30, 45, 60, 90];
+const OB_WORDS = { 10: 5, 15: 8, 30: 12, 45: 15, 60: 20, 90: 25 };
+// amaç -> tercih edilen ders konuları (LXT sırası)
+const OB_TOPICS = { conv: [0, 1, 10, 15, 12, 16], yds: [17, 13, 7, 18, 19, 6], travel: [5, 4, 2, 0, 11, 3], career: [6, 12, 14, 13, 17], academic: [7, 17, 18, 19, 13], abroad: [3, 4, 8, 5, 0, 1], media: [10, 1, 13, 15, 12, 16], personal: [10, 17, 8, 15, 0] };
+// etkinlikler: [anahtar, simge, ad, açıklama, bugünkü ölçü, hedef]
+const OB_ACTS = {
+  lesson: ['📚', 'Kelime dersi', 'Programına göre seçilen konu dersi', () => stat().n || 0, p => p.words],
+  review: ['🔁', 'Tekrar', 'Unutulmaya başlayan kelimeler', () => Math.min(stat().r || 0, 999), () => 10],
+  reading: ['📖', 'Paragraf okuma', 'Okuma ve anlama soruları', () => stat().rd || 0, () => 1],
+  grammar: ['🧩', 'Gramer testi', 'Zaman, yapı ve kalıplar', () => stat().qz || 0, () => 5],
+  paragraph: ['📄', 'Paragraf soruları', 'YDS tarzı okuma soruları', () => stat().qz || 0, () => 5],
+  listening: ['🎧', 'Dinleme', 'Dinle ve anla, dikte', () => stat().ls || 0, () => 1],
+  speaking: ['🎙️', 'Telaffuz', 'Cümleleri sesli söyle', () => stat().sp || 0, () => 3],
+  dialog: ['🗣️', 'Diyalog pratiği', 'Senaryolu konuşma', () => (H().chat.msgs || []).filter(m => m.role === 'user' && m.day === today()).length, () => 3],
+  sentence: ['🧱', 'Cümle kurma', 'Kelimeleri sıraya diz', () => ((GCS().day[today()] || {}).sent || 0), () => 1],
+  journal: ['✍️', 'İngilizce günlük', 'Kısa bir paragraf yaz', () => (H().jr || []).filter(j => j.day === today()).length, () => 1],
+  music: ['🎵', 'Şarkıyla dinleme', 'Şarkı sözleri ve boşluk doldurma', () => stat().ls || 0, () => 1],
+  picture: ['🖼️', 'Görselden kelime', 'Görsel hafıza ile kelime', () => stat().pc || 0, () => 5]
+};
+const OB_GOAL_ACTS = { conv: ['dialog', 'speaking', 'listening', 'sentence'], yds: ['paragraph', 'grammar', 'reading'], travel: ['dialog', 'listening', 'picture'], career: ['dialog', 'reading', 'grammar'], academic: ['reading', 'grammar', 'journal'], abroad: ['dialog', 'listening', 'speaking'], media: ['listening', 'music', 'reading'], personal: ['journal', 'reading', 'sentence'] };
+const OB_SCEN = { conv: 'free', travel: 'travel', career: 'job', abroad: 'doctor', media: 'free', personal: 'meet', yds: 'free', academic: 'free' };
+const SHARE_URL0 = 'https://mavera1203-maker.github.io/Mehmet-Alici/';
+const SHARE_TXT = 'Kelime Ağacı ile İngilizce öğrenme yolculuğuna sen de katıl! Kelimelerini geliştir, derslerini tamamla, arkadaşlarınla yarış ve öğrenme ağacını büyüt.';
+
+function OB() { const m = S.mod; if (!m.ob) m.ob = { goals: [], mot: [], motTxt: '', self: '', min: 15, step: 0 }; return m.ob; }
+function obDone() { return !!(S.mod.ob && S.mod.ob.done); }
+function obStart(restart) {
+  const o = OB(); if (restart) Object.assign(o, { step: 0, test: null }); V.stack = []; go('ob', {});
+}
+
+/* ---------- adaptif seviye sınavı ---------- */
+const OB_C1 = [
+  ['C1', 'gram', 'Hardly ___ the room when the phone rang.', ['had I entered', 'I had entered', 'I entered', 'did I entered'], 0, '"Hardly" ile başlayan cümlede devrik yapı kullanılır.'],
+  ['C1', 'gram', 'If he ___ harder, he would be a manager now.', ['had worked', 'worked', 'has worked', 'would work'], 0, 'Karma koşul: geçmişteki koşul + şimdiki sonuç.'],
+  ['C1', 'gram', 'It is high time we ___ the problem seriously.', ['took', 'take', 'will take', 'have taken'], 0, '"It is high time" kalıbından sonra geçmiş zaman gelir.'],
+  ['C1', 'gram', 'Not until the results came out ___ how serious the problem was.', ['did we realise', 'we realised', 'we did realise', 'realised we'], 0, '"Not until" ile başlayan cümlede ana cümle devrik olur.'],
+  ['C1', 'complete', 'The report, ___ conclusions were surprising, was widely discussed.', ['whose', 'which', 'that', 'who'], 0, 'İyelik bildiren ilgi zamiri "whose".'],
+  ['C1', 'complete', '___ the heavy rain, the match went ahead as planned.', ['Notwithstanding', 'Despite of', 'Although', 'However'], 0, '"Notwithstanding" = -e rağmen.'],
+  ['C1', 'complete', 'She has a remarkable ___ for languages.', ['aptitude', 'attitude', 'altitude', 'aptness'], 0, 'Aptitude = yetenek, kabiliyet.']
+];
+const OB_SECNAME = { v: 'Kelime bilgisi', g: 'Gramer', c: 'Cümle tamamlama', r: 'Okuma ve anlama', l: 'Dinleme' };
+function obGR() { return obGR.c || (obGR.c = GRAMMAR.map(g => Array.isArray(g) ? g : [g.lv, g.cat, g.q, g.o, g.a, g.e]).concat(OB_C1)); }
+function obQ(sec, L, used) {
+  const lv = CEFR[L], lv4 = CEFR[Math.min(3, L)];
+  if (sec === 'v') {
+    const pool = CANON.filter(id => { if (used.has(id)) return false; const r = LX.w[lexKey(BCARDS[id])]; return r && r[0] === L && !r[1] && cardAlive(id) && /^[a-z][a-z-]{2,14}$/.test(BCARDS[id].f) && trFirst(BCARDS[id].b).length <= 28; });
+    const id = pool[Math.floor(Math.random() * pool.length)]; if (!id) return null; used.add(id); const c = getCard(id);
+    const ds = shuffle(pool.filter(x => x !== id && trFirst(BCARDS[x].b) !== trFirst(c.b))).slice(0, 3).map(x => trFirst(BCARDS[x].b));
+    const o = shuffle([trFirst(c.b)].concat(ds)); return { sec, L, p: c.f, sub: 'Türkçe anlamı hangisi?', o, a: o.indexOf(trFirst(c.b)) };
+  }
+  if (sec === 'g' || sec === 'c') {
+    const cats = sec === 'g' ? ['gram', 'correct'] : ['complete'];
+    let pool = obGR().filter(g => g[0] === lv && cats.includes(g[1]) && !used.has(g[2]));
+    if (!pool.length) pool = obGR().filter(g => g[0] === lv && !used.has(g[2]));
+    if (!pool.length) pool = obGR().filter(g => g[0] === lv4 && !used.has(g[2]));
+    const g = pool[Math.floor(Math.random() * pool.length)]; if (!g) return null; used.add(g[2]);
+    const idx = shuffle([0, 1, 2, 3]); return { sec, L, p: g[2], sub: g[1] === 'correct' ? 'Doğru cümle hangisi?' : 'Boşluğa ne gelmeli?', o: idx.map(i => g[3][i]), a: idx.indexOf(g[4]), exp: g[5] };
+  }
+  if (sec === 'r') {
+    const pool = READINGS.filter(r => r.lv === lv4 && !used.has(r.id)); const r = pool[Math.floor(Math.random() * pool.length)]; if (!r) return null; used.add(r.id);
+    const q = r.qs[Math.floor(Math.random() * r.qs.length)], idx = shuffle([0, 1, 2, 3].slice(0, q.o.length));
+    return { sec, L, text: r.text, title: r.title, p: q.q, sub: 'Metne göre doğru cevabı seç', o: idx.map(i => q.o[i]), a: idx.indexOf(q.a) };
+  }
+  if (sec === 'l') {
+    const pool = (SPEAK[lv4] || []).filter(s => !used.has(s)); const s = pool[Math.floor(Math.random() * pool.length)]; if (!s) return null; used.add(s);
+    const o = shuffle([s].concat(shuffle((SPEAK[lv4] || []).filter(x => x !== s)).slice(0, 3))); return { sec, L, say: s, p: 'Dinle ve duyduğun cümleyi seç', sub: '', o, a: o.indexOf(s) };
+  }
+  return null;
+}
+function obTestStart(listen) {
+  const o = OB(), start = o.self && o.self !== '?' ? Math.max(0, CEFR.indexOf(o.self)) : 1;
+  const plan = ['v', 'v', 'g', 'v', 'c', 'g', 'v', 'c', 'g', 'v', 'r', 'r'].concat(listen ? ['l', 'l'] : []);
+  o.test = { plan, i: 0, L: start, streak: 0, ans: [], used: [], cur: null, listen: !!listen, fb: null };
+  obNextQ(); save(); go('ob_test');
+}
+function obNextQ() {
+  const T = OB().test, used = new Set(T.used);
+  let q = null; for (let k = 0; k < 3 && !q; k++) q = obQ(T.plan[T.i], Math.max(0, T.L - k), used);
+  T.used = [...used]; T.cur = q;
+  if (!q) { T.i++; if (T.i < T.plan.length) obNextQ(); }
+}
+function obEstimate(T) {
+  const by = [0, 1, 2, 3, 4].map(L => { const xs = T.ans.filter(a => a.L === L); return { n: xs.length, ok: xs.filter(a => a.ok).length }; });
+  let est = -1; by.forEach((b, L) => { if (b.n >= 2 && b.ok / b.n >= 0.6) est = Math.max(est, L); else if (b.n === 1 && b.ok === 1 && L > est && by.slice(0, L).some(x => x.n && x.ok / x.n >= 0.6)) est = Math.max(est, L); });
+  if (est < 0) { const tail = T.ans.slice(-4); est = tail.length ? Math.round(tail.reduce((s, a) => s + a.L, 0) / tail.length) - 1 : 0; }
+  est = Math.max(0, Math.min(4, est));
+  const secs = {}; T.ans.forEach(a => { const s = secs[a.sec] = secs[a.sec] || { n: 0, ok: 0 }; s.n++; if (a.ok) s.ok++; });
+  const weak = Object.keys(secs).filter(k => secs[k].n >= 2 && secs[k].ok / secs[k].n < 0.5);
+  return { lv: CEFR[est], by, secs, weak, n: T.ans.length, ok: T.ans.filter(a => a.ok).length };
+}
+SCREENS.ob_test = () => {
+  const o = OB(), T = o.test; if (!T) return '';
+  if (T.i >= T.plan.length || !T.cur) {
+    if (!o.res || o.res.at !== T.ans.length) { o.res = Object.assign(obEstimate(T), { at: T.ans.length, date: Date.now() }); save(); }
+    const r = o.res;
+    return `<div class="gz ob">${sTop('Sınav sonucu', false)}<div class="sbox"><div class="sbig">🎯</div><small class="gmu">Ölçülen seviyen</small><b style="font-size:30px">${r.lv} · ${CEFR_NAME[CEFR.indexOf(r.lv)]}</b><p class="gmu">${r.ok}/${r.n} doğru${o.self && o.self !== '?' ? ` · senin tahminin: ${o.self}` : ''}</p></div>
+    <div class="gsec">Bölümler</div>${Object.keys(r.secs).map(k => { const s = r.secs[k], p = Math.round(s.ok / s.n * 100); return `<div class="srow"><div class="grow"><b>${OB_SECNAME[k]}</b><div class="lbar"><i style="width:${p}%"></i></div></div><b class="${p < 50 ? 'st-learning' : 'st-learned'}">%${p}</b></div>`; }).join('')}
+    ${r.weak.length ? `<p class="gmu" style="padding:4px 18px">Programında ağırlık verilecek: <b>${r.weak.map(k => OB_SECNAME[k]).join(', ')}</b></p>` : ''}
+    <div class="sacts"><button class="gbtn" data-a="obFinish">Programımı oluştur ›</button></div></div>`;
+  }
+  const q = T.cur, n = T.plan.length;
+  if (q.sec === 'l' && T.fb == null && !q.said) { q.said = 1; setTimeout(() => speakFull(q.say, 0.85), 400); }
+  return `<div class="gz ob">${sTop('Seviye belirleme', false, `<button class="gpill" data-a="obTestQuit">Bitir</button>`)}<div class="gprog"><i style="width:${T.i / n * 100}%"></i></div>
+  <div class="gmu lcount">${OB_SECNAME[q.sec]} · soru ${T.i + 1}/${n}</div>
+  ${q.text ? `<div class="wcard sm"><b>${esc(q.title)}</b><div class="obtext" lang="en">${esc(q.text)}</div></div>` : ''}
+  <div class="gq">${q.sec === 'l' ? `<button class="lbig" data-a="obSay">🔊</button>` : ''}<div class="${q.sec === 'v' ? 'gqp' : 'lbl'}" lang="en">${esc(q.p)}</div><div class="gmu">${esc(q.sub)}</div></div>
+  <div class="gopts">${q.o.map((x, k) => `<button class="gch ${T.fb != null ? (k === q.a ? 'ok' : k === T.fb ? 'bad' : '') : ''}" data-a="obTAns" data-k="${k}" ${T.fb != null ? 'disabled' : ''}>${esc(x)}</button>`).join('')}<button class="gch ghost" data-a="obTAns" data-k="-1" ${T.fb != null ? 'disabled' : ''}>Bilmiyorum</button></div></div>`;
+};
+A.obSay = () => speakFull(OB().test.cur.say, 0.85);
+A.obTAns = el => {
+  const T = OB().test, q = T.cur, k = +el.dataset.k; if (T.fb != null) return;
+  const ok = k === q.a; T.ans.push({ sec: q.sec, L: q.L, ok }); T.fb = k < 0 ? -9 : k;
+  if (ok) { T.streak++; if (T.streak >= 2) { T.L = Math.min(4, T.L + 1); T.streak = 0; } } else { T.L = Math.max(0, T.L - 1); T.streak = 0; }
+  render();
+  setTimeout(() => { T.fb = null; T.i++; if (T.i < T.plan.length) obNextQ(); else T.cur = null; save(); if (curScr() && curScr().name === 'ob_test') render(); }, ok ? 500 : 1100);
+};
+A.obTestQuit = () => { const T = OB().test; T.i = T.plan.length; T.cur = null; render(); };
+
+/* ---------- program ---------- */
+function obBuildProgram() {
+  const o = OB(), goals = o.goals.length ? o.goals : ['conv'], lv = (o.res && o.res.lv) || (o.self && o.self !== '?' ? o.self : LC().lv), min = o.min || 15;
+  const topics = []; goals.forEach(g => (OB_TOPICS[g] || []).forEach(t => { if (!topics.includes(t)) topics.push(t); }));
+  const score = {}; goals.forEach(g => (OB_GOAL_ACTS[g] || []).forEach((a, i) => { score[a] = (score[a] || 0) + (4 - i); }));
+  const weak = (o.res && o.res.weak) || [];
+  if (weak.includes('g') || weak.includes('c')) score.grammar = (score.grammar || 0) + 5;
+  if (weak.includes('r')) score.reading = (score.reading || 0) + 5;
+  if (weak.includes('l')) score.listening = (score.listening || 0) + 5;
+  const nAct = min <= 10 ? 0 : min <= 15 ? 1 : min <= 30 ? 2 : min <= 45 ? 3 : 4;
+  const extra = Object.keys(score).sort((a, b) => score[b] - score[a]).slice(0, nAct);
+  const acts = ['lesson', 'review'].concat(extra);
+  if (weak.includes('v') && !acts.includes('picture') && acts.length < 6) acts.push('picture');
+  return { lv, words: OB_WORDS[min] || 8, minutes: min, topics, acts, focus: weak, goals, scen: OB_SCEN[goals[0]] || 'free', createdAt: Date.now() };
+}
+function obApply(p) {
+  setULv(p.lv); const h = H(); h.goals.w = p.words; h.goals.m = p.minutes; S.settings.newPerDay = Math.max(S.settings.newPerDay || 0, p.words);
+  if (p.scen) h.chat.sc = p.scen; save();
+}
+A.obFinish = () => {
+  const o = OB(); o.prog = obBuildProgram(); o.done = o.done || Date.now(); o.upd = Date.now(); obApply(o.prog); S.onboarded = true; save(true);
+  obCloudSave(); V.stack = []; go('ob_welcome');
+};
+// dersleri amaca göre sırala: önce tercih edilen konular
+const _nextLesson = nextLesson;
+nextLesson = function () {
+  const p = obDone() && OB().prog; if (!p || !p.topics.length) return _nextLesson();
+  const u = ulv(), act = LESSONS.find(l => l.lv <= u && lesState(l) === 'active'); if (act) return act;
+  for (const tp of p.topics) { const l = LESSONS.find(x => x.lv === u && x.tp === tp && lesState(x) === 'new'); if (l) return l; }
+  return _nextLesson();
+};
+function obRecLessons(n) {
+  const p = OB().prog, u = ulv(), out = [];
+  for (const tp of (p ? p.topics : [])) { const l = LESSONS.find(x => x.lv === u && x.tp === tp && lesState(x) !== 'done'); if (l && !out.includes(l)) out.push(l); if (out.length >= n) break; }
+  return out;
+}
+function obActRow(k) {
+  const a = OB_ACTS[k], p = OB().prog, v = a[3](), n = a[4](p), ok = v >= n;
+  return `<button class="srow" data-a="obAct" data-k="${k}"><span class="sav">${a[0]}</span><div class="grow"><b>${a[1]}</b><div class="gmu">${a[2]}</div></div><span class="${ok ? 'st-learned' : 'gmu'}">${ok ? '✓' : Math.min(v, n) + '/' + n}</span></button>`;
+}
+A.obAct = el => {
+  const k = el.dataset.k, p = OB().prog || {}, q = M().quiz;
+  if (k === 'lesson') { const l = nextLesson(); if (l) return A.lcLes({ dataset: { id: l.id } }); return setTab('decks'); }
+  if (k === 'review') return A.lcReview();
+  if (k === 'reading') return A.mod({ dataset: { m: 'reading' } });
+  if (k === 'grammar') { q.cfg.cat = 'gram'; q.cfg.lv = H().lv; save(); return go('qz_setup'); }
+  if (k === 'paragraph') { q.cfg.cat = 'reading'; q.cfg.lv = H().lv; save(); return go('qz_setup'); }
+  if (k === 'listening') return go('ls_home');
+  if (k === 'speaking') return A.mod({ dataset: { m: 'speaking' } });
+  if (k === 'dialog') { H().chat.sc = p.scen || 'free'; save(); return go('ai'); }
+  if (k === 'sentence') { go('gc'); return go('gc_intro', { k: 'sent' }); }
+  if (k === 'journal') return go('jr');
+  if (k === 'music') return A.mod({ dataset: { m: 'music' } });
+  if (k === 'picture') return A.mod({ dataset: { m: 'picture' } });
+};
+SCREENS.ob_welcome = () => {
+  const o = OB(), p = o.prog, u = ulv(), nl = nextLesson(), rs = reviewSet(), rv = rs.forg.length + rs.due.length, l = treeLevel();
+  const words = nl ? nl.ids.filter(id => !prog(id)[0]).slice(0, 8) : [];
+  return `<div class="gz ob">${sTop('Kişisel programın', false)}
+  <div class="lchero"><small class="gmu">Seviyen</small><b class="lvname">${CEFR[u]} · ${CEFR_NAME[u]}</b><div class="gmu">Günlük hedef: ${p.minutes} dakika · ${p.words} yeni kelime</div>
+   <div class="obgoals">${p.goals.map(g => { const x = OB_GOALS.find(z => z[0] === g); return x ? `<span>${x[1]} ${x[2]}</span>` : ''; }).join('')}</div></div>
+  <div class="stree" style="margin-top:0">${sceneSVG(l, treeFrac(), { soft: 1, fruit: l >= 10 })}<div class="gmu">🌳 Öğrenme ağacın · LV.${l}</div></div>
+  <div class="gsec">Bugünkü programın</div>${p.acts.map(obActRow).join('')}
+  ${words.length ? `<div class="gsec">Öğreneceğin kelimeler</div><div class="lchips big">${words.map(id => `<i>${esc(getCard(id).f)}</i>`).join('')}</div>` : ''}
+  <div class="gsec">Önerilen dersler</div>${obRecLessons(3).map(lesRow).join('') || '<div class="sempty">Bu seviyedeki önerilen derslerin hepsi bitti.</div>'}
+  <div class="srow"><span class="sav">🔁</span><div class="grow"><b>Tekrar görevi</b><div class="gmu">${rv ? rv + ' kelime tekrar bekliyor' : 'Şu an tekrar bekleyen kelime yok'}</div></div></div>
+  ${p.focus.length ? `<p class="gmu" style="padding:4px 18px">Sınavına göre ağırlık verilen: ${p.focus.map(k => OB_SECNAME[k]).join(', ')}</p>` : ''}
+  <div class="sacts"><button class="gbtn" data-a="obGoHome">Öğrenmeye başla 🚀</button></div></div>`;
+};
+A.obGoHome = () => { V.stack = []; V.tab = 'home'; render(); obInviteCheck(); };
+
+/* ---------- onboarding akışı ---------- */
+SCREENS.ob = () => {
+  const o = OB(), st = o.step || 0, N = 6;
+  const dots = `<div class="obdots">${[1, 2, 3, 4, 5].map(i => `<i class="${i <= st ? 'on' : ''}"></i>`).join('')}</div>`;
+  const nav = (next, skip) => `<div class="obnav"><button class="gbtn ghost" data-a="obBack">‹ Geri</button>${skip ? `<button class="gbtn ghost" data-a="obSkip">Atla</button>` : ''}<button class="gbtn" data-a="obNext" ${next ? '' : 'disabled'}>Devam ›</button></div>`;
+  if (st === 0) return `<div class="gz ob obw"><div class="obhero"><img src="icon-512.png" alt="" class="oblogo"><h1>Kelime Ağacı</h1><div class="obslog">Learn. Grow. Achieve.</div><p>Seviyene, amacına ve vaktine göre hazırlanan kişisel İngilizce programın. Kelimeleri öğren, dersleri bitir, arkadaşlarınla yarış ve öğrenme ağacını büyüt.</p>
+   <div class="obfeat"><span>📚 Seviyene uygun dersler</span><span>🎯 Adaptif seviye sınavı</span><span>🌳 Büyüyen öğrenme ağacı</span></div>
+   <button class="gbtn obbig" data-a="obNext">Başla</button>${obDone() ? '<button class="glink" data-a="obCancel">Vazgeç, mevcut programımla devam et</button>' : '<button class="glink" data-a="obLater">Şimdilik atla, misafir olarak devam et</button>'}</div></div>`;
+  let body = '';
+  if (st === 1) body = `<h2>Neden İngilizce öğreniyorsun?</h2><p class="gmu">Birden fazla seçebilirsin. Dersler ve öneriler buna göre hazırlanır.</p><div class="obopts">${OB_GOALS.map(([k, e, n]) => `<button class="${o.goals.includes(k) ? 'on' : ''}" data-a="obGoal" data-k="${k}"><span>${e}</span>${n}</button>`).join('')}</div>${nav(o.goals.length, true)}`;
+  if (st === 2) body = `<h2>Seni ne motive ediyor?</h2><p class="gmu">İstersen kendi cümlenle de yazabilirsin.</p><div class="obopts one">${OB_MOT.map(([k, n]) => `<button class="${o.mot.includes(k) ? 'on' : ''}" data-a="obMot" data-k="${k}">${n}</button>`).join('')}</div><textarea class="ginp" id="obMotTxt" rows="2" maxlength="200" placeholder="Kendi nedenin (isteğe bağlı)">${esc(o.motTxt || '')}</textarea>${nav(true, true)}`;
+  if (st === 3) body = `<h2>İngilizce seviyen ne?</h2><p class="gmu">Emin değilsen "Bilmiyorum" de, birazdan kısa bir sınavla ölçeriz.</p><div class="obopts one">${CEFR.map((l, i) => `<button class="${o.self === l ? 'on' : ''}" data-a="obSelf" data-k="${l}"><b>${l}</b> · ${CEFR_NAME[i]}</button>`).join('')}<button class="${o.self === '?' ? 'on' : ''}" data-a="obSelf" data-k="?">🤔 Seviyemi bilmiyorum</button></div>${nav(o.self, true)}`;
+  if (st === 4) body = `<h2>Günde ne kadar çalışabilirsin?</h2><p class="gmu">Günlük kelime hedefin ve program uzunluğu buna göre ayarlanır.</p><div class="obopts grid3">${OB_MIN.map(m => `<button class="${o.min === m ? 'on' : ''}" data-a="obMin" data-k="${m}"><b>${m}${m === 90 ? '+' : ''}</b><small>dakika</small></button>`).join('')}</div><p class="gmu" style="text-align:center">Günde ${OB_WORDS[o.min] || 8} yeni kelime</p>${nav(o.min, false)}`;
+  if (st === 5) body = `<h2>Seviye belirleme sınavı</h2><p class="gmu">Programının doğru oluşması için önerilir. Sorular cevaplarına göre kolaylaşır ya da zorlaşır. Yaklaşık 5 dakika sürer.</p>
+   <div class="obsecs">${['v', 'g', 'c', 'r'].map(k => `<span>✓ ${OB_SECNAME[k]}</span>`).join('')}</div>
+   <button class="lstrict ob ${o.listen ? 'on' : ''}" data-a="obListen"><span class="sw"><i></i></span><span class="grow"><b>Dinleme soruları da olsun</b><small>Sesli cümleler, kulaklık önerilir</small></span></button>
+   <div class="sacts"><button class="gbtn obbig" data-a="obTest">Sınavı başlat</button><button class="gbtn ghost" data-a="obNoTest">Sınavsız devam et${o.self && o.self !== '?' ? ' (' + o.self + ')' : ''}</button></div><div class="obnav"><button class="gbtn ghost" data-a="obBack">‹ Geri</button></div>`;
+  return `<div class="gz ob">${dots}<div class="obbody">${body}</div></div>`;
+};
+A.obNext = () => { const o = OB(); if (o.step === 2) o.motTxt = cleanText((document.getElementById('obMotTxt') || {}).value || ''); o.step = Math.min(5, (o.step || 0) + 1); save(); render(); };
+A.obBack = () => { const o = OB(); if (o.step === 2) o.motTxt = cleanText((document.getElementById('obMotTxt') || {}).value || ''); o.step = Math.max(0, (o.step || 0) - 1); render(); };
+A.obSkip = () => { const o = OB(); if (o.step === 3 && !o.self) o.self = '?'; A.obNext(); };
+A.obGoal = el => { const o = OB(), k = el.dataset.k; o.goals = o.goals.includes(k) ? o.goals.filter(x => x !== k) : o.goals.concat(k); render(); };
+A.obMot = el => { const o = OB(), k = el.dataset.k; o.motTxt = cleanText((document.getElementById('obMotTxt') || {}).value || ''); o.mot = o.mot.includes(k) ? o.mot.filter(x => x !== k) : o.mot.concat(k); render(); };
+A.obSelf = el => { OB().self = el.dataset.k; render(); };
+A.obMin = el => { OB().min = +el.dataset.k; render(); };
+A.obListen = () => { const o = OB(); o.listen = !o.listen; render(); };
+A.obTest = () => obTestStart(OB().listen);
+A.obNoTest = () => { const o = OB(); if (!o.self || o.self === '?') { if (!o.self) o.self = '?'; } o.res = null; A.obFinish(); };
+A.obLater = () => { const o = OB(); o.skipped = Date.now(); S.onboarded = true; save(true); V.stack = []; render(); };
+A.obCancel = () => { V.stack = []; render(); };
+
+/* ---------- Programım (sonradan düzenleme) ---------- */
+SCREENS.ob_prog = () => {
+  const o = OB(), p = o.prog;
+  if (!p) return `<div class="gz">${sTop('Programım')}<div class="sbox"><div class="sbig">🧭</div><b>Henüz kişisel programın yok</b><p class="gmu">Amacını, seviyeni ve günlük süreni söyle, sana özel program hazırlayalım.</p><button class="gbtn" data-a="obRestart">Programımı oluştur</button></div></div>`;
+  return `<div class="gz">${sTop('Programım')}<div class="sbox left">
+  <b>Öğrenme amaçlarım</b><div class="obopts">${OB_GOALS.map(([k, e, n]) => `<button class="${p.goals.includes(k) ? 'on' : ''}" data-a="obEdGoal" data-k="${k}"><span>${e}</span>${n}</button>`).join('')}</div>
+  <b>Seviyem</b><div class="schips">${CEFR.map(l => `<button class="${LC().lv === l ? 'on' : ''}" data-a="obEdLv" data-k="${l}">${l}</button>`).join('')}</div>
+  <b>Günlük süre</b><div class="schips">${OB_MIN.map(m => `<button class="${p.minutes === m ? 'on' : ''}" data-a="obEdMin" data-k="${m}">${m}${m === 90 ? '+' : ''} dk</button>`).join('')}</div>
+  <div class="gmu">Günlük hedef: ${p.words} yeni kelime · ${p.acts.length} etkinlik${o.res ? ` · son sınav: ${o.res.lv} (${new Date(o.res.date).toLocaleDateString('tr-TR')})` : ''}</div>
+  ${o.mot.length || o.motTxt ? `<div class="gmu">Motivasyonun: ${esc(o.mot.map(k => (OB_MOT.find(x => x[0] === k) || [])[1]).filter(Boolean).concat(o.motTxt ? [o.motTxt] : []).join(' · '))}</div>` : ''}
+  <button class="gbtn" data-a="obLcPlace">🎯 Seviye sınavını yeniden çöz</button><button class="gbtn ghost" data-a="obRestart">Onboarding'i baştan başlat</button>
+  <div class="gmu sm">${SOC.user ? '☁️ Programın hesabına kaydediliyor.' : '📱 Misafir modundasın: programın bu cihazda saklanıyor. Arkadaşlar sekmesinden giriş yaparsan hesabına da kaydedilir.'}</div></div></div>`;
+};
+function obRebuild() { const o = OB(), g = o.prog.goals; o.goals = g; const keepLv = LC().lv; o.prog = Object.assign(obBuildProgram(), { lv: keepLv }); o.upd = Date.now(); obApply(o.prog); obCloudSave(); render(); }
+A.obEdGoal = el => { const o = OB(), k = el.dataset.k, g = o.prog.goals; o.prog.goals = g.includes(k) ? (g.length > 1 ? g.filter(x => x !== k) : g) : g.concat(k); obRebuild(); };
+A.obEdLv = el => { setULv(el.dataset.k); OB().prog.lv = el.dataset.k; OB().upd = Date.now(); save(); obCloudSave(); render(); };
+A.obEdMin = el => { const o = OB(); o.min = +el.dataset.k; obRebuild(); };
+A.obRestart = () => obStart(true);
+A.obLcPlace = () => { const o = OB(); o.step = 5; V.stack = []; go('ob', {}); };
+
+/* ---------- Firebase'e kayıt (yalnızca sahibi okuyabilir) ---------- */
+function obPayload() {
+  const o = OB(), uid = SOC.user.uid;
+  return { userId: uid, learningGoals: o.goals.slice(0, 8), learningMotivation: { options: o.mot.slice(0, 8), text: String(o.motTxt || '').slice(0, 200) }, selfReportedLevel: o.self || '', assessedLevel: o.res ? o.res.lv : '', dailyStudyGoal: { minutes: o.prog ? o.prog.minutes : o.min, words: o.prog ? o.prog.words : 8 }, onboardingCompleted: !!o.done, onboardingDate: o.done || 0, preferredLearningCategories: o.prog ? o.prog.topics.map(t => LXT[t]).slice(0, 20) : [], currentLearningProgram: o.prog ? { lv: LC().lv, acts: o.prog.acts, topics: o.prog.topics, focus: o.prog.focus, words: o.prog.words, minutes: o.prog.minutes, scen: o.prog.scen } : null, updatedAt: o.upd || Date.now() };
+}
+function obCloudSave() {
+  if (!FBX || !SOC.user || !obDone()) return;
+  FBX.L.setDoc(D('users', SOC.user.uid, 'private', 'onboarding'), obPayload()).catch(e => console.warn('ob save', e));
+}
+async function obCloudSync() {
+  if (!FBX || !SOC.user) return;
+  try {
+    const s = await FBX.L.getDoc(D('users', SOC.user.uid, 'private', 'onboarding')), d = s.exists() ? s.data() : null, o = OB();
+    if (d && d.onboardingCompleted && (!o.done || (d.updatedAt || 0) > (o.upd || 0))) {
+      Object.assign(o, { goals: d.learningGoals || [], mot: (d.learningMotivation || {}).options || [], motTxt: (d.learningMotivation || {}).text || '', self: d.selfReportedLevel || '', done: d.onboardingDate || Date.now(), upd: d.updatedAt });
+      if (d.currentLearningProgram) { const c = d.currentLearningProgram; o.prog = { lv: c.lv, acts: c.acts || ['lesson', 'review'], topics: c.topics || [], focus: c.focus || [], words: c.words || 8, minutes: c.minutes || 15, scen: c.scen || 'free', goals: o.goals, createdAt: d.onboardingDate }; o.min = o.prog.minutes; obApply(o.prog); }
+      if (d.assessedLevel) o.res = Object.assign(o.res || {}, { lv: d.assessedLevel });
+      save(); toast('☁️ Kişisel programın hesabından yüklendi'); rerender();
+    } else if (o.done && (!d || (o.upd || o.done) > (d.updatedAt || 0))) obCloudSave();
+  } catch (e) { console.warn('ob sync', e); }
+}
+
+/* ---------- ana sayfa: program kartı ---------- */
+function obHomeCard() {
+  if (!obDone()) return `<div class="hc obcta">${hcHead('🧭', 'Kişisel programını oluştur', 'Amacına ve seviyene göre ders planı')}<p class="sm mu" style="margin:0 0 10px">YDS, seyahat, konuşma… Amacını ve günlük süreni seç, kısa bir seviye sınavı çöz; dersler ve öneriler sana göre hazırlansın.</p><button class="btn p w" data-a="obRestart">Başla</button></div>`;
+  const p = OB().prog;
+  return `<div class="hc">${hcHead('🧭', 'Bugünkü programın', `${CEFR[ulv()]} · ${p.minutes} dk · ${p.words} kelime`, `<button class="btn sm o" data-a="go" data-s="ob_prog">Düzenle</button>`)}<div class="obhome">${p.acts.map(k => { const a = OB_ACTS[k], v = a[3](), n = a[4](p), ok = v >= n; return `<button class="dtask" data-a="obAct" data-k="${k}"><span class="ck ${ok ? 'on' : ''}">${ok ? '✓' : ''}</span><span class="grow">${a[0]} ${a[1]}</span><span class="sm mu">${Math.min(v, n)}/${n}</span></button>`; }).join('')}</div></div>`;
+}
+const _homeHub = homeHub;
+homeHub = function () { const h = _homeHub(); const i = h.indexOf('<div class="hc'); return i < 0 ? h + obHomeCard() : h.slice(0, i) + obHomeCard() + h.slice(i); };
+
+/* ---------- paylaşım merkezi ---------- */
+function shareUrl() { return (S.settings.shareUrl || SHARE_URL0).trim(); }
+function inviteUrl() { const c = SOC.invCode; return c ? shareUrl().replace(/[?#].*$/, '') + '?inv=' + c : shareUrl(); }
+function qrSVG(text) {
+  try { const q = QRGEN(0, 'M'); q.addData(text); q.make(); return q.createSvgTag({ cellSize: 6, margin: 2, scalable: true }); } catch (e) { return '<div class="gmu">QR kod oluşturulamadı.</div>'; }
+}
+SCREENS.share = t => {
+  const url = t.inv ? inviteUrl() : shareUrl(), txt = SHARE_TXT + ' ' + url, enc = encodeURIComponent;
+  return `<div class="gz">${sTop('Paylaş ve davet et')}
+  <div class="schips" style="justify-content:center"><button class="${t.inv ? '' : 'on'}" data-a="shMode" data-v="0">Uygulamayı paylaş</button><button class="${t.inv ? 'on' : ''}" data-a="shMode" data-v="1">Arkadaş davet et</button></div>
+  ${t.inv && !SOC.invCode ? `<div class="sbox"><div class="sbig">💌</div><p class="gmu">${SOC.user && SOC.me ? 'Davet kodun hazırlanıyor…' : 'Davet bağlantısı için Arkadaşlar sekmesinden giriş yapman gerekiyor. Uygulamayı yine de paylaşabilirsin.'}</p>${SOC.user && SOC.me ? '' : '<button class="gbtn" data-a="tab" data-t="social">Giriş yap</button>'}</div>` : `
+  <div class="shcard"><div class="qr">${qrSVG(url)}</div><div class="shurl">${esc(url)}</div>${t.inv ? `<div class="shcode">Davet kodun: <b>${esc(SOC.invCode)}</b></div>` : ''}</div>
+  <div class="shgrid">
+   ${navigator.share ? `<button data-a="shNative"><span>📤</span>Paylaş</button>` : ''}
+   <a href="https://wa.me/?text=${enc(txt)}" target="_blank" rel="noopener"><span style="background:#25d366">🟢</span>WhatsApp</a>
+   <button data-a="shCopy"><span>🔗</span>Bağlantıyı kopyala</button>
+   <a href="https://t.me/share/url?url=${enc(url)}&text=${enc(SHARE_TXT)}" target="_blank" rel="noopener"><span style="background:#229ed9">✈️</span>Telegram</a>
+   <a href="https://twitter.com/intent/tweet?text=${enc(txt)}" target="_blank" rel="noopener"><span style="background:#111">𝕏</span>X (Twitter)</a>
+   <a href="https://www.facebook.com/sharer/sharer.php?u=${enc(url)}" target="_blank" rel="noopener"><span style="background:#1877f2">f</span>Facebook</a>
+   <a href="https://www.linkedin.com/sharing/share-offsite/?url=${enc(url)}" target="_blank" rel="noopener"><span style="background:#0a66c2">in</span>LinkedIn</a>
+   <button data-a="shCopyTxt"><span>📋</span>Metni kopyala</button>
+  </div><p class="gmu sm" style="padding:0 18px">Instagram ve diğer uygulamalar için "Paylaş" düğmesi telefonun kendi paylaşım menüsünü açar.</p>`}
+  ${t.inv && SOC.invCode ? invStatsHTML() : ''}
+  <div class="gsec">Paylaşım bağlantısı</div><div class="lsearch"><input class="ginp sm" id="shUrl" value="${esc(shareUrl())}" autocapitalize="none"><button class="gbtn sm" data-a="shSetUrl">Kaydet</button></div>
+  <p class="gmu sm" style="padding:0 18px">Uygulama başka bir adrese taşınırsa bu bağlantıyı değiştirebilirsin.</p><div style="height:20px"></div></div>`;
+};
+A.shMode = el => { const t = curScr(); t.inv = el.dataset.v === '1'; if (t.inv) invEnsure(); render(); };
+A.shNative = async () => { const t = curScr(), url = t.inv ? inviteUrl() : shareUrl(); try { await navigator.share({ title: 'Kelime Ağacı', text: SHARE_TXT, url }); } catch (e) { if (e && e.name !== 'AbortError') toast('Paylaşım açılamadı'); } };
+async function copyText(s) { try { await navigator.clipboard.writeText(s); return true; } catch (e) { const ta = document.createElement('textarea'); ta.value = s; document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (er) { } ta.remove(); return ok; } }
+A.shCopy = async () => { const t = curScr(); toast(await copyText(t.inv ? inviteUrl() : shareUrl()) ? '🔗 Bağlantı kopyalandı' : 'Kopyalanamadı'); };
+A.shCopyTxt = async () => { const t = curScr(); toast(await copyText(SHARE_TXT + ' ' + (t.inv ? inviteUrl() : shareUrl())) ? '📋 Metin kopyalandı' : 'Kopyalanamadı'); };
+A.shSetUrl = () => { const v = (document.getElementById('shUrl').value || '').trim(); if (!/^https:\/\/\S+$/.test(v)) return toast('Bağlantı https:// ile başlamalı'); S.settings.shareUrl = v; save(); toast('✓ Bağlantı kaydedildi'); render(); };
+A.share = () => go('share', {});
+
+/* ---------- davet sistemi ---------- */
+SOC.invCode = null; SOC.invAcc = [];
+function invEnsure() {
+  if (!FBX || !SOC.user || !SOC.me || SOC.invCode || invEnsure.busy) return; invEnsure.busy = true;
+  const L = FBX.L, uid = SOC.user.uid;
+  L.getDoc(D('users', uid, 'private', 'invite')).then(async s => {
+    let code = s.exists() ? s.data().code : null;
+    if (!code) {
+      for (let k = 0; k < 4 && !code; k++) {
+        const c = Array.from({ length: 7 }, () => 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random() * 32)]).join('');
+        try { const b = L.writeBatch(FBX.db); b.set(D('invites', c), { uid, u: SOC.me.uname, name: SOC.me.name, created: L.serverTimestamp() }); b.set(D('users', uid, 'private', 'invite'), { code: c }); await b.commit(); code = c; } catch (e) { console.warn('inv', e); }
+      }
+    }
+    SOC.invCode = code; invEnsure.busy = false;
+    if (code) SOC.unsub.push(L.onSnapshot(C('invites', code, 'acc'), x => { SOC.invAcc = x.docs.map(d => Object.assign({ id: d.id }, d.data())); invReward(); socRefresh(); if (curScr() && curScr().name === 'share') render(); }, () => { }));
+    if (curScr() && curScr().name === 'share') render();
+  }).catch(e => { invEnsure.busy = false; console.warn(e); });
+}
+function invReward() {
+  const ss = SS(); ss.invPaid = ss.invPaid || {}; let n = 0;
+  for (const a of SOC.invAcc) { if (ss.invPaid[a.id] || Object.keys(ss.invPaid).length >= 10) continue; ss.invPaid[a.id] = Date.now(); n++; }
+  if (n) { addSun(50 * n, 'Davet ödülü'); save(); toast(`💌 ${n} arkadaşın davetinle katıldı: +${50 * n}g`); }
+}
+function invStatsHTML() {
+  const acc = SOC.invAcc;
+  return `<div class="gsec">Davetlerim · ${acc.length} kişi katıldı</div>${acc.length ? acc.map(a => { const f = SOC.friends[a.id], r = SOC.reqIn.find(x => x.from === a.id); return `<div class="srow"><span class="sav">${esc((a.name || '?').slice(0, 1))}</span><div class="grow"><b>${esc(a.name)}</b><div class="gmu">@${esc(a.u)} · ${f ? '🤝 arkadaşın' : r ? 'arkadaşlık isteği bekliyor' : 'katıldı'}</div></div>${r ? `<button class="gbtn sm" data-a="socAccept" data-id="${r.id}">Kabul et</button>` : ''}</div>`; }).join('') : '<div class="sempty">Henüz davetinle katılan yok. Bağlantını paylaş!</div>'}<p class="gmu sm" style="padding:0 18px">Davetinle katılan her arkadaş için ağacına +50g (en fazla 10 kişi).</p>`;
+}
+// davet bağlantısıyla açılış
+(function () { try { const m = location.search.match(/[?&]inv=([A-Z0-9]{6,10})/); if (m) { localStorage.setItem('kaInv', m[1]); history.replaceState(null, '', location.pathname); } } catch (e) { } })();
+async function obInviteCheck() {
+  let code; try { code = localStorage.getItem('kaInv'); } catch (e) { } if (!code || !FBX || !SOC.user || !SOC.me) return;
+  const L = FBX.L, me = SOC.user.uid;
+  try {
+    const s = await L.getDoc(D('invites', code)); localStorage.removeItem('kaInv'); if (!s.exists()) return; const inv = s.data(); if (inv.uid === me) return;
+    await L.setDoc(D('invites', code, 'acc', me), { u: SOC.me.uname, name: SOC.me.name, at: L.serverTimestamp() }).catch(() => { });
+    if (!SOC.friends[inv.uid] && !SOC.reqOut.find(r => r.to === inv.uid)) {
+      const b = L.writeBatch(FBX.db);
+      b.set(D('requests', me + '_' + inv.uid), { from: me, to: inv.uid, fromU: SOC.me.uname, fromName: SOC.me.name, fromPhoto: SOC.me.photo || '', toU: inv.u, toName: inv.name, created: L.serverTimestamp() });
+      b.set(D('users', inv.uid, 'notifs', revId() + 'iv' + me.slice(0, 4)), { type: 'freq', from: me, fromU: SOC.me.uname, text: `${SOC.me.name} (@${SOC.me.uname}) davetinle katıldı ve sana arkadaşlık isteği gönderdi. 💌`, ref: '', read: false, created: L.serverTimestamp() });
+      await b.commit().catch(e => console.warn('inv req', e));
+    }
+    toast(`💌 ${inv.name} seni davet etmişti. Arkadaşlık isteği gönderildi!`);
+  } catch (e) { console.warn('inv', e); }
+}
+// sosyal oturum hazır olunca: program senkronu, davet kodu, gelen davet
+const _socAfterMe = socAfterMe;
+socAfterMe = function () { _socAfterMe(); if (!socAfterMe.once) { socAfterMe.once = 1; obCloudSync(); invEnsure(); obInviteCheck(); } };
+const _socAuthChanged = socAuthChanged;
+socAuthChanged = function (u) { socAfterMe.once = 0; SOC.invCode = null; SOC.invAcc = []; _socAuthChanged(u); };
+
 /* ================= Başlangıç ================= */
 load();
 applyTheme();
@@ -4750,7 +5161,7 @@ purgeTrash();
 dailyLogin();
 checkBadges();
 render();
-if (!S.onboarded) onboarding(0);
+if (!S.onboarded && !(S.mod.ob && (S.mod.ob.done || S.mod.ob.skipped))) obStart();
 cloudInit();
 document.addEventListener('visibilitychange', () => {
   if (!document.hidden && S.sun.lastLogin !== today()) { dailyLogin(); if (!curScr()) render(); }
