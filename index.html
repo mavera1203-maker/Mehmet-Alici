@@ -3713,7 +3713,7 @@ function addHeadIcon(html, key) {
 /* ================= Sosyal sistem (Firebase) =================
    Gerçek hesaplar: Firebase Authentication. Ortak veri: Cloud Firestore.
    Kurallar: firestore.rules (sunucuda uygulanır). */
-const FB_CONFIG = null; // Firebase projesi açılınca doldurulur
+const FB_CONFIG = { apiKey: 'AIzaSyBsiTg0XfOm6udnIqAeSFpx1-4eJYsF4GU', authDomain: 'mehtex.firebaseapp.com', projectId: 'mehtex', storageBucket: 'mehtex.firebasestorage.app', messagingSenderId: '167313503892', appId: '1:167313503892:web:71b882d031dfcd7c8d6681' };
 const LEAGUES = [['Bronze', '🥉', '#b7794a'], ['Silver', '🥈', '#9aa7b8'], ['Gold', '🥇', '#e0b23a'], ['Platinum', '💠', '#5fc4c9'], ['Diamond', '💎', '#6aa8ff'], ['Master', '👑', '#c084fc']];
 const SOC = { st: 'off', err: '', user: null, me: null, meLoaded: false, friends: {}, fdocs: {}, reqIn: [], reqOut: [], notifs: [], feed: null, duels: [], blocks: {}, unsub: [], funsub: {}, seg: 'feed', rank: 'week', search: null, cmts: {}, pend: false };
 let FBX = null; // { L, app, auth, db }
@@ -4088,7 +4088,7 @@ A.socEmail = async () => {
   const e = (document.getElementById('sEmail').value || '').trim(), p = document.getElementById('sPass').value || '';
   if (!/^\S+@\S+\.\S+$/.test(e)) return toast('Geçerli bir e-posta yaz.'); if (p.length < 6) return toast('Şifre en az 6 karakter olmalı.');
   try { await (SOC.reg ? FBX.L.createUserWithEmailAndPassword : FBX.L.signInWithEmailAndPassword)(FBX.auth, e, p); }
-  catch (er) { const c = er.code || ''; toast('⚠️ ' + (c.includes('email-already') ? 'Bu e-posta zaten kayıtlı. Giriş yap.' : c.includes('invalid-credential') || c.includes('wrong-password') || c.includes('user-not-found') ? 'E-posta veya şifre hatalı.' : c.includes('weak-password') ? 'Şifre çok zayıf.' : c.includes('network') ? 'İnternet bağlantısı yok.' : c.includes('too-many') ? 'Çok fazla deneme. Biraz bekle.' : (er.message || c))); }
+  catch (er) { const c = er.code || ''; toast('⚠️ ' + (c.includes('email-already') ? 'Bu e-posta zaten kayıtlı. Giriş yap.' : c.includes('invalid-credential') || c.includes('wrong-password') || c.includes('user-not-found') ? 'E-posta veya şifre hatalı.' : c.includes('weak-password') ? 'Şifre çok zayıf.' : c.includes('network') ? 'İnternet bağlantısı yok.' : c.includes('too-many') ? 'Çok fazla deneme. Biraz bekle.' : c.includes('configuration-not-found') || c.includes('operation-not-allowed') ? 'Firebase\'de e-posta girişi henüz açılmamış.' : (er.message || c))); }
 };
 A.socGoogle = async () => { try { await FBX.L.signInWithPopup(FBX.auth, new FBX.L.GoogleAuthProvider()); } catch (er) { const c = er.code || ''; if (c.includes('popup-closed') || c.includes('cancelled')) return; toast('⚠️ Google girişi açılamadı' + (c.includes('popup-blocked') ? ': açılır pencere engellendi.' : c.includes('unauthorized-domain') ? ': alan adı yetkili değil.' : '. E-postayla giriş yapabilirsin.')); } };
 A.socForgot = async () => { const e = (document.getElementById('sEmail').value || '').trim(); if (!/^\S+@\S+\.\S+$/.test(e)) return toast('Önce e-postanı yaz.'); try { await FBX.L.sendPasswordResetEmail(FBX.auth, e); toast('📧 Şifre sıfırlama e-postası gönderildi.'); } catch (er) { toast('⚠️ Gönderilemedi: ' + (er.code || er.message)); } };
