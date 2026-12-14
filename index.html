@@ -273,6 +273,69 @@ body.dark .fix{background:#3a3420;color:#f1e2a8}
 .mist .bad{text-decoration:line-through;color:var(--l1)}.mist .good{color:var(--acc);font-weight:700}
 .ic.im{background:none!important;padding:0;overflow:hidden}.ic.im img{width:100%;height:100%;display:block}
 .mini img{width:52px;height:52px;display:block}
+
+/* ---------- Oyun Merkezi (koyu) ---------- */
+.gz{position:fixed;inset:0;overflow-y:auto;z-index:25;background:radial-gradient(120% 60% at 10% 0%,#3b2a8a 0%,transparent 60%),radial-gradient(100% 60% at 100% 30%,#0e5a6b 0%,transparent 60%),linear-gradient(170deg,#17143a,#0c1d3a 55%,#0a2a2c);color:#eef1ff;padding-bottom:calc(24px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+.gz>*{max-width:560px;margin-left:auto;margin-right:auto}
+.gtop{display:flex;align-items:center;gap:10px;padding:calc(12px + env(safe-area-inset-top)) 14px 10px;position:sticky;top:0;z-index:2;background:linear-gradient(#17143aee,#17143a00)}
+.gtop b{font-size:19px}
+.gib{width:42px;height:42px;border-radius:14px;background:rgba(255,255,255,.1);font-size:18px;color:#fff;flex:none}
+.gpill{background:rgba(255,255,255,.12);border-radius:12px;padding:7px 11px;font-size:13.5px;font-weight:700;white-space:nowrap;color:#fff}
+.gbar2{height:8px;border-radius:5px;background:rgba(255,255,255,.12);overflow:hidden;margin:0 16px 10px}.gbar2 i{display:block;height:100%;background:linear-gradient(90deg,#a78bfa,#22d3ee,#4ade80);border-radius:5px;transition:width .3s}
+.gtime{height:6px;border-radius:4px;background:rgba(255,255,255,.12);margin:0 16px 10px;overflow:hidden}.gtime i{display:block;height:100%;background:linear-gradient(90deg,#f59e0b,#ef4444)}
+.gstat{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:0 16px 10px;font-weight:700;font-size:14px}
+.gcombo{background:linear-gradient(90deg,#f59e0b,#ef4444);border-radius:10px;padding:3px 9px;animation:gpop .3s ease}
+.gmu{color:#b9c0e0;font-size:13px;font-weight:500}
+.gq{margin:0 16px 12px;padding:20px 16px;border-radius:22px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);text-align:center}
+.gq.okq{border-color:#4ade80;box-shadow:0 0 0 2px #4ade8055}.gq.badq{border-color:#f87171;box-shadow:0 0 0 2px #f8717155}
+.gp{font-size:25px;font-weight:800;line-height:1.25;word-break:break-word}.gp.mono{font-family:ui-monospace,Menlo,monospace;letter-spacing:.08em}
+.gimg{font-size:92px;line-height:1.1;margin-bottom:6px}
+.grow2{display:flex;gap:8px;justify-content:center;margin-top:12px}
+.gopts{display:flex;flex-direction:column;gap:10px;padding:0 16px 12px}
+.gch{min-height:56px;border-radius:16px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.16);color:#fff;font-size:17px;font-weight:700;padding:12px 14px;text-align:center;width:100%}
+.gch:active{transform:scale(.98)}.gch.ok{background:#16a34a;border-color:#4ade80;animation:gpop .3s ease}.gch.bad{background:#dc2626;border-color:#f87171;animation:gshake .35s}.gch.dim{opacity:.45}
+.gin{min-height:56px;font-size:18px;border-radius:16px;background:rgba(255,255,255,.95);color:#111;border:0;text-align:center}
+.gbtn{min-height:52px;border-radius:16px;background:rgba(255,255,255,.12);color:#fff;font-weight:800;font-size:16px;padding:12px 16px;width:100%}
+.gbtn.p{background:linear-gradient(135deg,#8b5cf6,#06b6d4);box-shadow:0 6px 20px rgba(56,189,248,.25)}.gbtn.big{min-height:60px;font-size:18px}
+.gbtn.sm{min-height:40px;width:auto;font-size:14px;padding:8px 14px}.gbtn[disabled]{opacity:.4}
+.gfb{margin:0 16px 12px;padding:12px 14px;border-radius:16px;font-size:15px;display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.gfb.ok{background:rgba(22,163,74,.25);border:1px solid #4ade80}.gfb.bad{background:rgba(220,38,38,.22);border:1px solid #f87171}
+.gslot{min-height:64px;margin:0 16px 12px;padding:10px;border-radius:16px;border:2px dashed rgba(255,255,255,.25);display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center}
+.gslot.ok{border:2px solid #4ade80;background:rgba(22,163,74,.18)}.gslot.bad{border:2px solid #f87171;background:rgba(220,38,38,.15)}
+.gchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:0 16px 14px}
+.gchip{min-height:46px;min-width:46px;padding:8px 14px;border-radius:14px;background:#fff;color:#1e1b4b;font-weight:800;font-size:17px;box-shadow:0 3px 0 #a5b4fc}
+.gchip.on{background:#c4b5fd}.gchip.ghost{background:rgba(255,255,255,.08);color:transparent;box-shadow:none}
+.gslot.let .gchip,.gchips .gchip{text-transform:none}
+.gres{text-align:center;padding:10px 16px 6px}.gbig{font-size:72px;animation:gpop .4s ease}.gres h2{margin:6px 0 12px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.g3 div{background:rgba(255,255,255,.08);border-radius:14px;padding:10px 4px;font-size:12.5px;color:#b9c0e0}.g3 b{display:block;font-size:19px;color:#fff}
+.gnote{margin-top:10px;font-size:14px;color:#d6dbf5}
+.gsec{padding:14px 16px 8px;font-size:13px;font-weight:800;color:#b9c0e0;text-transform:uppercase;letter-spacing:.04em}
+.gk{margin:0 16px 8px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.07)}
+.gmem{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 16px}.gmem.m4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gmc{aspect-ratio:3/3.4;border-radius:16px;background:linear-gradient(135deg,#4c1d95,#1e3a8a);border:1.5px solid rgba(255,255,255,.18);font-size:26px;color:#fff;font-weight:800;padding:4px;word-break:break-word;line-height:1.15}
+.gmc.up{font-size:15px}.gmc.up.en{background:#1d4ed8}.gmc.up.tr{background:#047857}.gmc.ok{opacity:.55;box-shadow:0 0 0 2px #4ade80}
+.gmatch{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:0 16px}.gmatch>div{display:flex;flex-direction:column;gap:10px}
+.gm{min-height:54px;border-radius:14px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.16);color:#fff;font-weight:700;font-size:15px;padding:8px;word-break:break-word}
+.gm.tr{background:rgba(16,185,129,.16)}.gm.sel{border-color:#22d3ee;background:rgba(34,211,238,.25)}.gm.ok{background:#16a34a;border-color:#4ade80;opacity:.6}.gm.bad{background:#dc2626;animation:gshake .35s}
+.ghero{display:flex;align-items:center;gap:12px;margin:0 16px 12px;padding:12px 14px;border-radius:20px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);color:#fff;text-align:left;width:calc(100% - 32px)}
+.ghero .grow{display:flex;flex-direction:column}.gav{width:52px;height:52px;border-radius:15px;overflow:hidden;flex:none}.gav img,.gimg2 img,.gimg3 img{width:100%;height:100%;display:block}
+.gboss{display:flex;align-items:center;gap:12px;margin:0 16px 12px;padding:14px;border-radius:22px;color:#fff;text-align:left;width:calc(100% - 32px);box-shadow:0 8px 24px rgba(244,63,94,.25)}
+.gboss .grow{display:flex;flex-direction:column;gap:3px}.gboss span span{font-size:13px;opacity:.92}
+.ggrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:0 16px 12px}
+.gcardx{border-radius:22px;padding:14px;min-height:150px;color:#fff;text-align:left;display:flex;flex-direction:column;gap:3px;box-shadow:0 8px 20px rgba(0,0,0,.25);position:relative;overflow:hidden}
+.gcardx b{font-size:16px;margin-top:auto}.gcardx small{opacity:.9;font-size:12.5px}
+.gemo{font-size:40px;line-height:1}.gemo.big{font-size:64px}
+.gimg2{width:54px;height:54px;border-radius:15px;overflow:hidden;flex:none;box-shadow:0 2px 8px rgba(0,0,0,.25)}
+.gintro{display:flex;gap:14px;align-items:center;margin:0 16px 12px;padding:16px;border-radius:22px;color:#fff}.gintro p{margin:4px 0 0;font-size:14px;opacity:.95}.gimg3{width:72px;height:72px;border-radius:18px;overflow:hidden;flex:none}
+.olist.dk{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.14)}.olist.dk .opt{border-color:rgba(255,255,255,.1);color:#fff}.olist.dk .opt .t small{color:#b9c0e0}.olist.dk .opt.on .rd{border-color:#22d3ee}.olist.dk .opt.on .rd:after{background:#22d3ee}.olist.dk .opt .rd{border-color:#b9c0e0}
+.btnp{border:0}
+.pav{width:72px;height:72px;border-radius:20px;overflow:hidden;flex:none}.pav img{width:100%;height:100%}
+.bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;padding:0 14px}
+.bdg{background:var(--sur);border:1px solid var(--line);border-radius:16px;padding:12px 6px;text-align:center;display:flex;flex-direction:column;gap:3px;align-items:center}
+.bdg .e{font-size:30px}.bdg b{font-size:13px}.bdg small{font-size:11px;color:var(--mu)}.bdg.lock{opacity:.42;filter:grayscale(1)}
+@keyframes gpop{0%{transform:scale(.9)}60%{transform:scale(1.05)}100%{transform:none}}
+@keyframes gshake{0%,100%{transform:none}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@media (prefers-reduced-motion:reduce){.gch,.gm,.gbig,.gcombo,.gbar2 i{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -2099,7 +2162,7 @@ A.mod = el => {
   const m = el.dataset.m;
   if (m === 'cards') return setTab('decks');
   if (m === 'stats') return setTab('stats');
-  if (m === 'games') return setTab('games');
+  if (m === 'games') return go('gc');
   go({ music: 'mu_list', reading: 'rd_list', quiz: 'qz_setup', picture: 'pic_setup', speaking: 'sp' }[m]);
 };
 
@@ -2832,7 +2895,7 @@ function homeHub() {
   </div>
   ${progressCard(ls)}${goalsCard()}${reviewCard()}
   <div class="sec">Diğer modüller</div>
-  <div class="minis">${[['reading', 'reading', 'Reading'], ['quiz', 'quiz', 'Quiz'], ['picture', 'picture', 'Resimden tahmin'], ['music', 'music', 'English Music'], ['speaking', 'speaking', 'Telaffuz'], ['games', 'games', 'Kelime oyunları']].map(([k, im, n]) => `<button class="mini" data-a="mod" data-m="${k}">${MI(im)}${n}</button>`).join('')}<button class="mini" data-a="hGo" data-s="badges">${MI('badges')}Rozetler</button><button class="mini" data-a="tab" data-t="tree">${MI('progress')}Ağacım</button></div>`;
+  <div class="minis">${[['reading', 'reading', 'Reading'], ['quiz', 'quiz', 'Quiz'], ['picture', 'picture', 'Resimden tahmin'], ['music', 'music', 'English Music'], ['speaking', 'speaking', 'Telaffuz'], ['games', 'games', 'Oyun Merkezi']].map(([k, im, n]) => `<button class="mini" data-a="mod" data-m="${k}">${MI(im)}${n}</button>`).join('')}<button class="mini" data-a="hGo" data-s="profile">${MI('badges')}Rozetler</button><button class="mini" data-a="tab" data-t="tree">${MI('progress')}Ağacım</button></div>`;
 }
 A.hGo = el => go(el.dataset.s, {});
 const MI = k => `<img src="art/m-${k}.webp" alt="" width="160" height="160" decoding="async">`;
@@ -3160,6 +3223,365 @@ document.addEventListener('keydown', e => {
   if (e.target.id === 'qzIn') { e.preventDefault(); A.qzType({ dataset: {} }); }
   else if (e.target.id === 'aiIn') { e.preventDefault(); A.aiSend(); }
 });
+
+/* ================= Game Center – Oyun Merkezi ================= */
+function GCS() {
+  const m = S.mod; if (!m.gc) m.gc = {}; const g = m.gc;
+  if (!g.lv) g.lv = 'auto';
+  for (const k of ['best', 'plays', 'wrong', 'opt', 'boss', 'bossQ', 'day']) if (!g[k]) g[k] = {};
+  if (!g.acc) g.acc = [];
+  for (const k of ['xp', 'correct', 'listenOk', 'sentOk', 'speedStreak', 'bossWins', 'comboBest']) if (g[k] == null) g[k] = 0;
+  return g;
+}
+const GC_SUN_CAP = 150;   // oyunlardan günde en fazla gün ışığı
+const GAMES = [
+  ['match', '🔗', 'Word Match', 'Kelime eşleştirme', 'İngilizce kelimeleri Türkçe anlamlarıyla eşleştir. Turlar ilerledikçe kelime sayısı artar.', 'linear-gradient(135deg,#7b5cff,#4f7cff)'],
+  ['speed', '⚡', 'Speed Challenge', 'Hız yarışı', 'Süre bitmeden doğru Türkçe anlamı seç. Seri doğrular ekstra puan verir, süre giderek kısalır. 3 hakkın var.', 'linear-gradient(135deg,#f59e0b,#ef4444)'],
+  ['sent', '🧩', 'Sentence Builder', 'Cümle kurma', 'Karışık kelimeleri doğru sıraya dizerek İngilizce cümle kur. Kısa cümlelerle başlar, uzunlara geçer.', 'linear-gradient(135deg,#14b8a6,#3b82f6)'],
+  ['mem', '🃏', 'Memory Game', 'Hafıza oyunu', 'Kapalı kartları çevir; İngilizce kelimeyi Türkçe anlamıyla eşleştir. Hamle sayın ve süren kaydedilir.', 'linear-gradient(135deg,#8b5cf6,#ec4899)'],
+  ['pic', '🖼️', 'Picture Challenge', 'Görsel yarışması', 'Görseldeki şeyin İngilizcesini bul. Seçerek ya da yazarak cevapla.', 'linear-gradient(135deg,#0ea5e9,#6366f1)', 'picture'],
+  ['listen', '🎧', 'Listening Challenge', 'Dinleme yarışması', 'Seslendirilen kelimeyi ya da kısa cümleyi seç veya yaz. Sesi istediğin kadar tekrar dinleyebilirsin.', 'linear-gradient(135deg,#a855f7,#6366f1)', 'music'],
+  ['spell', '🔤', 'Spelling Game', 'Harfleri tamamla', 'Eksik harfleri tamamla ya da karışık harflerden kelimeyi kur. Türkçe anlamı ipucu olarak görünür.', 'linear-gradient(135deg,#22c55e,#14b8a6)'],
+  ['boss', '🐉', 'Daily Boss', 'Günün büyük sınavı', 'Her gün yeni 15 soruluk karışık sınav: kelime, gramer, cümle ve dinleme. 10 doğru yaparsan günün ödülü (+50g) senin.', 'linear-gradient(135deg,#f43f5e,#7c3aed)', 'daily'],
+];
+const gname = k => (GAMES.find(g => g[0] === k) || [, , k])[2];
+
+/* ---------- uyarlanan zorluk ---------- */
+function gcLevel() {
+  const g = GCS(); if (g.lv !== 'auto') return g.lv;
+  let i = LVS.indexOf(H().lv); const a = g.acc.slice(-20);
+  if (a.length >= 10) { const r = a.filter(Boolean).length / a.length; if (r > 0.85) i++; else if (r < 0.55) i--; }
+  return LVS[Math.max(0, Math.min(3, i))];
+}
+function gcDiff() { const a = GCS().acc.slice(-20); if (a.length < 6) return 0; const r = a.filter(Boolean).length / a.length; return r > 0.8 ? 2 : r > 0.6 ? 1 : 0; }
+const GCPOOL = {};
+function gcPool(lv) { return GCPOOL[lv] || (GCPOOL[lv] = vocabPool(lv).filter(c => c.f.length <= 22 && trFirst(c.b).length <= 30 && /^[a-zA-Z][a-zA-Z' -]*$/.test(c.f))); }
+function gcCard(lv, used, filt) {
+  const pool = gcPool(lv).filter(c => cardAlive(c.id) && (!filt || filt(c))); const g = GCS(), r = Math.random();
+  const ok = c => c && !used.has(c.id) && (!filt || filt(c));
+  if (r < 0.25) { const w = Object.keys(g.wrong).filter(id => BCARDS[id]).map(id => getCard(id)).filter(ok); if (w.length) return w[Math.floor(Math.random() * w.length)]; }
+  if (r < 0.4) { const l = pool.filter(c => lv_(c.id) >= 2 && ok(c)); if (l.length) return l[Math.floor(Math.random() * l.length)]; }
+  for (let k = 0; k < 40; k++) { const c = pool[Math.floor(Math.random() * pool.length)]; if (ok(c)) return getCard(c.id); }
+  return null;
+}
+const lv_ = id => lv(id);
+function gcMark(ok, cid) {
+  const g = GCS(); g.acc.push(!!ok); if (g.acc.length > 40) g.acc.splice(0, g.acc.length - 40);
+  if (!cid) return; const c = getCard(cid);
+  if (ok) { g.correct++; if (g.wrong[cid]) { g.wrong[cid]--; if (!g.wrong[cid]) delete g.wrong[cid]; } }
+  else { g.wrong[cid] = (g.wrong[cid] || 0) + 1; if (c) missToPool(c.f, c.b, 'Oyun Merkezi'); }
+}
+
+/* ---------- soru üreticileri ---------- */
+function qVocab(c, lv, dir) {
+  const pool = gcPool(lv), d = gcDiff();
+  if (dir === 'tr') { const ds = pickDistract(pool, c, 3, d, x => x.f.toLowerCase()); return { type: 'mc', prompt: trFirst(c.b), sub: c.t || '', opts: shuffle([c.f].concat(ds.map(x => x.f))), ans: c.f, exp: `${c.f} = ${c.b}`, cid: c.id, sayAfter: c.f }; }
+  const ds = pickDistract(pool, c, 3, d, x => trFirst(x.b)); return { type: 'mc', prompt: c.f, sub: c.t || '', opts: shuffle([trFirst(c.b)].concat(ds.map(x => trFirst(x.b)))), ans: trFirst(c.b), exp: `${c.f} = ${c.b}`, cid: c.id, say: c.f };
+}
+function lookAlike(c, pool) {
+  const w = c.f.toLowerCase(); let cand = pool.filter(x => x.f.toLowerCase() !== w && x.f[0].toLowerCase() === w[0] && Math.abs(x.f.length - w.length) <= 2 && !/ /.test(x.f));
+  if (cand.length < 3) cand = pool.filter(x => x.f.toLowerCase() !== w && Math.abs(x.f.length - w.length) <= 2);
+  return [...new Set(shuffle(cand).map(x => x.f))].slice(0, 3);
+}
+function qListenWord(c, lv, mode) {
+  const base = { say: c.f, auto: 1, cid: c.id, exp: `${c.f} = ${c.b}` };
+  if (mode === 'type') return Object.assign(base, { type: 'type', prompt: 'Dinle ve duyduğun kelimeyi yaz.', ans: c.f, acc: [tnorm(c.f)] });
+  return Object.assign(base, { type: 'mc', prompt: 'Dinle ve duyduğun kelimeyi seç.', opts: shuffle([c.f].concat(lookAlike(c, gcPool(lv)))), ans: c.f });
+}
+function gcSentences(lv, maxW = 14) { return (SPEAK[lv] || []).concat(lv === 'A1' ? [] : SPEAK[LVS[LVS.indexOf(lv) - 1]] || []).filter(s => s.split(' ').length <= maxW); }
+function qListenSent(s, lv, mode) {
+  if (mode === 'type') return { type: 'type', prompt: 'Dinle ve duyduğun cümleyi yaz.', ans: s, acc: [tnorm(s)], loose: 1, say: s, auto: 1, exp: 'Cümle: "' + s + '"' };
+  const others = shuffle(gcSentences(lv).filter(x => x !== s)).sort((a, b) => Math.abs(a.length - s.length) - Math.abs(b.length - s.length)).slice(0, 3);
+  return { type: 'mc', prompt: 'Dinle ve duyduğun cümleyi seç.', opts: shuffle([s].concat(others)), ans: s, say: s, auto: 1, exp: 'Cümle: "' + s + '"' };
+}
+function qOrder(s) {
+  const words = s.split(' '); let mix = shuffle(words.slice()); for (let k = 0; k < 6 && mix.join(' ') === s; k++) mix = shuffle(words.slice());
+  return { type: 'order', prompt: 'Kelimeleri doğru sıraya diz.', chips: mix, join: ' ', ans: s, exp: 'Doğru cümle: "' + s + '"', sayAfter: s };
+}
+function qSpell(c, mode) {
+  const w = c.f.toLowerCase();
+  if (mode === 'scr') { let mix = shuffle([...w]); for (let k = 0; k < 6 && mix.join('') === w; k++) mix = shuffle([...w]); return { type: 'order', prompt: trFirst(c.b), sub: 'Harflerden kelimeyi kur', chips: mix, join: '', ans: w, exp: `${c.f} = ${c.b}`, cid: c.id, sayAfter: c.f, letters: 1 }; }
+  const n = Math.max(1, Math.round(w.length * (0.3 + gcDiff() * 0.08))); const idx = shuffle([...Array(w.length).keys()].slice(1)).slice(0, n);
+  const shown = [...w].map((ch, i) => idx.includes(i) ? '_' : ch).join(' ');
+  return { type: 'type', prompt: shown, mono: 1, sub: trFirst(c.b) + ' · eksik harfleri tamamlayıp kelimenin tamamını yaz', ans: c.f, acc: [tnorm(c.f)], cid: c.id, exp: `${c.f} = ${c.b}`, sayAfter: c.f };
+}
+function picLvFor(lv) { return { A1: 1, A2: 2, B1: 3, B2: 3 }[lv]; }
+function qPic(p, mode, list) {
+  if (mode === 'type') return { type: 'type', img: p.e, prompt: 'Bu nedir? İngilizcesini yaz.', sub: 'İpucu: ' + p.en[0] + '… (' + p.en.length + ' harf)', ans: p.en, acc: [tnorm(p.en)], exp: `${p.en} = ${p.tr}`, sayAfter: p.en, pword: [p.en, p.tr] };
+  let others = list.filter(x => x.cat === p.cat && x.en !== p.en); if (others.length < 3) others = list.filter(x => x.en !== p.en);
+  return { type: 'mc', img: p.e, prompt: 'Bu nedir?', opts: shuffle([p.en].concat(shuffle(others).slice(0, 3).map(x => x.en))), ans: p.en, exp: `${p.en} = ${p.tr}`, sayAfter: p.en, pword: [p.en, p.tr] };
+}
+function qGram(used) {
+  const all = GRAMMAR.map(g => ({ id: g.id, q: g.q, o: g.o, a: g.a, e: g.e, lv: g.lv })).concat(GTOPICS.flatMap(t => t.q.map((q, i) => ({ id: 'gt:' + t.id + i, q: q.q, o: q.o, a: q.a, e: q.e, lv: t.lv }))));
+  const lv = gcLevel(); let items = all.filter(x => x.lv === lv && !used.has(x.id)); if (!items.length) items = all.filter(x => !used.has(x.id));
+  const g = items[Math.floor(Math.random() * items.length)]; used.add(g.id);
+  return { type: 'mc', prompt: g.q, opts: shuffle(g.o.slice()), ans: g.o[g.a], exp: g.e, tag: 'Gramer' };
+}
+
+/* ---------- oyunları başlat ---------- */
+let GC = null;
+function gcOpt(k) { const o = GCS().opt; return o[k] || (o[k] = { timed: false, mode: 'choice', cat: 'all', what: 'mix', size: 6, smode: 'miss' }); }
+function buildQs(k) {
+  const lv = gcLevel(), used = new Set(), o = gcOpt(k), qs = [];
+  const take = (n, f) => { for (let i = 0, t = 0; i < n && t < n * 5; t++) { const q = f(); if (q) { qs.push(q); i++; } } };
+  if (k === 'sent') { const ss = shuffle(gcSentences(lv)).slice(0, 8).sort((a, b) => a.split(' ').length - b.split(' ').length); ss.forEach(s => qs.push(qOrder(s))); }
+  if (k === 'spell') take(10, () => { const c = gcCard(lv, used, c => /^[a-z]{4,12}$/.test(c.f)); if (!c) return null; used.add(c.id); return qSpell(c, o.smode === 'scr' ? 'scr' : 'miss'); });
+  if (k === 'pic') { let list = PICS.filter(p => p.lv <= picLvFor(lv) && (o.cat === 'all' || p.cat === o.cat)); if (list.length < 4) list = PICS.filter(p => o.cat === 'all' || p.cat === o.cat); const W = M().pic.wrong || {}; const pick = shuffle(list.slice()).sort((a, b) => (W[b.id] || 0) - (W[a.id] || 0)); const sel = shuffle(pick.slice(0, 18)).slice(0, 10); sel.forEach(p => qs.push(Object.assign(qPic(p, o.mode, list), { pid: p.id }))); }
+  if (k === 'listen') take(10, () => { const sent = o.what === 'sent' || (o.what === 'mix' && Math.random() < 0.4); if (sent) { const ss = gcSentences(lv, 10).filter(s => !used.has(s)); if (!ss.length) return null; const s = ss[Math.floor(Math.random() * ss.length)]; used.add(s); return qListenSent(s, lv, o.mode); } const c = gcCard(lv, used, c => !/ /.test(c.f)); if (!c) return null; used.add(c.id); return qListenWord(c, lv, o.mode); });
+  if (k === 'boss') {
+    const t = today(), g = GCS(); if (g.bossQ[t]) return JSON.parse(JSON.stringify(g.bossQ[t]));
+    for (const d in g.bossQ) if (+d < t) delete g.bossQ[d];
+    take(4, () => { const c = gcCard(lv, used); if (!c) return null; used.add(c.id); return Object.assign(qVocab(c, lv, Math.random() < 0.5 ? 'en' : 'tr'), { tag: 'Kelime' }); });
+    take(4, () => qGram(used));
+    shuffle(gcSentences(lv)).slice(0, 3).forEach(s => qs.push(Object.assign(qOrder(s), { tag: 'Cümle' })));
+    take(4, () => { if (Math.random() < 0.5) { const c = gcCard(lv, used, c => !/ /.test(c.f)); if (!c) return null; used.add(c.id); return Object.assign(qListenWord(c, lv, 'choice'), { tag: 'Dinleme' }); } const ss = gcSentences(lv, 10).filter(s => !used.has(s)); const s = ss[Math.floor(Math.random() * ss.length)]; if (!s) return null; used.add(s); return Object.assign(qListenSent(s, lv, 'choice'), { tag: 'Dinleme' }); });
+    const out = shuffle(qs.splice(0)); g.bossQ[t] = out; save(); return JSON.parse(JSON.stringify(out));
+  }
+  return qs;
+}
+function gcNextSpeed() {
+  const lv = LVS[Math.min(3, LVS.indexOf(gcLevel()) + Math.floor(GC.ok / 8))]; const c = gcCard(lv, GC.used); if (!c) return null; GC.used.add(c.id);
+  return qVocab(c, lv, 'en');
+}
+function gcStart(k) {
+  stopSpeak(); if (GC && GC.timer) clearInterval(GC.timer);
+  GC = { k, i: 0, ans: [], ok: 0, bad: 0, xp: 0, combo: 0, maxCombo: 0, start: Date.now(), used: new Set(), lives: 3 };
+  if (k === 'mem') return memInit();
+  if (k === 'match') return matchInit();
+  if (k === 'speed') { GC.qs = []; const q = gcNextSpeed(); if (!q) return toast('Bu seviyede kelime bulunamadı'); GC.qs.push(q); GC.limit = 20; speedArm(); }
+  else { GC.qs = buildQs(k); if (!GC.qs.length) return toast('Soru üretilemedi'); }
+  go('gc_play');
+}
+
+/* ---------- puanlama ---------- */
+function gcHit(ok, base = 10) {
+  if (ok) { GC.combo++; GC.ok++; const bonus = Math.min(10, 2 * (GC.combo - 1)); GC.xp += base + bonus; GC.maxCombo = Math.max(GC.maxCombo, GC.combo); return base + bonus; }
+  GC.combo = 0; GC.bad++; return 0;
+}
+function gcFinish() {
+  if (!GC || GC.done) return; GC.done = true; if (GC.timer) clearInterval(GC.timer); stopSpeak();
+  const g = GCS(), t = today(), k = GC.k, n = GC.qs ? GC.qs.length : GC.total || 0;
+  GC.secs = Math.round((Date.now() - GC.start) / 1000);
+  if (k === 'boss') { const prev = g.boss[t]; const won = GC.ok >= 10; g.boss[t] = { ok: Math.max(GC.ok, prev ? prev.ok : 0), n, won: won || !!(prev && prev.won) }; if (won && !(prev && prev.won)) { GC.xp += 50; GC.bossBonus = 1; g.bossWins++; } }
+  if (k === 'speed') g.speedStreak = Math.max(g.speedStreak, GC.maxCombo);
+  if (k === 'sent') g.sentOk += GC.ok;
+  g.comboBest = Math.max(g.comboBest, GC.maxCombo);
+  g.xp += GC.xp; g.plays[k] = (g.plays[k] || 0) + 1;
+  const score = GC.xp; GC.newBest = score > (g.best[k] || 0); if (GC.newBest) g.best[k] = score;
+  const day = g.day[t] = g.day[t] || { xp: 0, sun: 0 }; day.xp += GC.xp; for (const d in g.day) if (+d < t - 60) delete g.day[d];
+  const sun = Math.max(0, Math.min(Math.floor(GC.xp / 10) + (GC.bossBonus ? 50 : 0), GC_SUN_CAP + (GC.bossBonus ? 50 : 0) - day.sun));
+  if (sun) { day.sun += sun; addSun(sun, gname(k)); } GC.sun = sun;
+  stat().t += Math.min(GC.secs, 1800); stat().g = (stat().g || 0) + GC.ok;
+  S.game.plays = (S.game.plays || 0) + 1;
+  save(true); checkBadges();
+}
+
+/* ---------- ortak soru ekranı ---------- */
+function gzTop(title, right = '') { return `<div class="gtop"><button class="gib" data-a="gcQuit" aria-label="Çık">✕</button><b class="grow">${esc(title)}</b>${right}</div>`; }
+function gzBar(p) { return `<div class="gbar2"><i style="width:${Math.min(100, p * 100)}%"></i></div>`; }
+SCREENS.gc_play = () => {
+  if (!GC) { V.stack.pop(); return ''; }
+  if (GC.done) return gcResult();
+  const q = GC.qs[GC.i], a = GC.ans[GC.i], answered = a !== undefined, k = GC.k;
+  if (q.auto && !answered && !q.played) { q.played = 1; setTimeout(() => speakFull(q.say, 0.85), 300); }
+  const n = k === 'speed' ? GC.limit : GC.qs.length;
+  const right = k === 'speed' ? `<span class="gpill">${'❤️'.repeat(GC.lives)}${'🤍'.repeat(3 - GC.lives)}</span>` : `<span class="gpill">${GC.i + 1}/${n}</span>`;
+  const okA = answered && a === q.ans;
+  let body = '';
+  if (q.type === 'mc') body = `<div class="gopts">${q.opts.map((o, j) => `<button class="gch ${answered ? (o === q.ans ? 'ok' : o === a ? 'bad' : 'dim') : ''}" data-a="gcAns" data-j="${j}" ${answered ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div>`;
+  else if (q.type === 'type') body = answered ? `<div class="gopts"><div class="gch ${okA ? 'ok' : 'bad'}" lang="en">${esc(a)}</div>${okA ? '' : `<div class="gch ok" lang="en">${esc(q.ans)}</div>`}</div>`
+    : `<div class="gopts"><input id="gcIn" class="gin" lang="en" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="Cevabını yaz"><button class="gbtn p" data-a="gcType">Kontrol et</button><button class="gbtn" data-a="gcType" data-skip="1">Bilmiyorum</button></div>`;
+  else if (q.type === 'order') {
+    const built = (q.built = q.built || []);
+    body = `<div class="gslot ${q.letters ? 'let' : ''} ${answered ? (okA ? 'ok' : 'bad') : ''}" lang="en">${built.length ? built.map((ci, j) => `<button class="gchip on" data-a="gcUnpick" data-j="${j}" ${answered ? 'disabled' : ''}>${esc(q.chips[ci])}</button>`).join('') : `<span class="gmu">${q.letters ? 'Harflere dokun' : 'Kelimelere sırayla dokun'}</span>`}</div>
+     <div class="gchips" lang="en">${q.chips.map((w, ci) => built.includes(ci) ? `<span class="gchip ghost">${esc(w)}</span>` : `<button class="gchip" data-a="gcPick" data-c="${ci}" ${answered ? 'disabled' : ''}>${esc(w)}</button>`).join('')}</div>
+     ${answered ? '' : `<div class="gopts"><button class="gbtn p" data-a="gcOrder" ${built.length === q.chips.length ? '' : 'disabled'}>Kontrol et</button></div>`}`;
+  }
+  const timer = k === 'speed' && !answered ? `<div class="gtime"><i id="gcT" style="width:100%"></i></div>` : '';
+  return `<div class="gz">${gzTop(gname(k), right)}${gzBar((GC.i + (answered ? 1 : 0)) / n)}
+   <div class="gstat"><span>⭐ ${GC.xp} XP</span>${GC.combo >= 2 ? `<span class="gcombo">🔥 ${GC.combo} seri</span>` : ''}${q.tag ? `<span class="gmu">${q.tag}</span>` : ''}</div>${timer}
+   <div class="gq ${answered ? (okA ? 'okq' : 'badq') : ''}">${q.img ? `<div class="gimg">${q.img}</div>` : ''}<div class="gp ${q.mono ? 'mono' : ''}" ${q.cid && q.prompt === getCard(q.cid)?.f || q.mono ? 'lang="en"' : ''}>${esc(q.prompt)}</div>${q.sub ? `<div class="gmu">${esc(q.sub)}</div>` : ''}
+    ${q.say ? `<div class="grow2"><button class="gbtn sm" data-a="gcSay">🔊 Dinle</button>${q.auto ? `<button class="gbtn sm" data-a="gcSlow">🐢 Yavaş</button>` : ''}</div>` : ''}</div>
+   ${body}
+   ${answered ? `<div class="gfb ${okA ? 'ok' : 'bad'}"><b>${okA ? '✓ Doğru' + (GC.last ? ' · +' + GC.last + ' XP' : '') : q.timeout ? '⏱ Süre doldu' : '✕ Yanlış'}</b><div>${esc(q.exp)}</div>${q.sayAfter ? `<button class="gbtn sm" data-a="gcSayAfter">🔊 Telaffuz</button>` : ''}</div>
+    <div class="gopts"><button class="gbtn p" data-a="gcNext">${gcLastQ() ? 'Sonucu gör' : 'Sonraki ›'}</button></div>` : ''}</div>`;
+};
+SCREENS.gc_playAfter = () => { const i = $('#gcIn'); if (i) setTimeout(() => i.focus(), 60); };
+function gcLastQ() { return GC.k === 'speed' ? (GC.lives <= 0 || GC.i + 1 >= GC.limit) : GC.i + 1 >= GC.qs.length; }
+function gcAnswer(val, ok) {
+  const q = GC.qs[GC.i]; if (GC.ans[GC.i] !== undefined) return;
+  GC.ans[GC.i] = ok ? q.ans : val; GC.last = gcHit(ok, GC.k === 'speed' ? 10 + (GC.tLeft || 0) : 10);
+  if (GC.timer) { clearInterval(GC.timer); GC.timer = null; }
+  if (!ok && GC.k === 'speed') GC.lives--;
+  gcMark(ok, q.cid);
+  if (q.pid) { const W = M().pic.wrong; if (ok) { if (W[q.pid]) { W[q.pid]--; if (!W[q.pid]) delete W[q.pid]; } } else { W[q.pid] = (W[q.pid] || 0) + 1; if (q.pword) missToPool(q.pword[0], q.pword[1], 'Oyun Merkezi'); } M().pic.total = (M().pic.total || 0) + 1; }
+  if (q.say && ok) GCS().listenOk++;
+  if (GC.k === 'listen' && GC.i === 0) mstat('ls');
+  save(); const y = scrollY; render(); scrollTo(0, y);
+  if (ok && GC.k === 'speed' && !gcLastQ()) setTimeout(() => { if (GC && GC.ans[GC.i] !== undefined && !GC.done) A.gcNext(); }, 700);
+}
+A.gcAns = el => { const q = GC.qs[GC.i]; const v = q.opts[+el.dataset.j]; gcAnswer(v, v === q.ans); };
+A.gcType = el => {
+  const q = GC.qs[GC.i]; const skip = !!el.dataset.skip; const v = skip ? '' : (($('#gcIn') || {}).value || '').trim();
+  if (!skip && !v) return toast('Önce cevabını yaz');
+  let ok = !skip && q.acc.includes(tnorm(v));
+  if (!ok && !skip && q.loose) { const A1 = wnorm(q.ans), B1 = wnorm(v); ok = lcsN(A1, B1) / A1.length >= 0.9 && B1.length <= A1.length + 1; }
+  gcAnswer(v || '— (boş)', ok);
+};
+function lcsN(a, b) { const dp = Array.from({ length: a.length + 1 }, () => Array(b.length + 1).fill(0)); for (let i = a.length - 1; i >= 0; i--) for (let j = b.length - 1; j >= 0; j--) dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]); return dp[0][0]; }
+A.gcPick = el => { const q = GC.qs[GC.i]; q.built = q.built || []; q.built.push(+el.dataset.c); rerender(); };
+A.gcUnpick = el => { const q = GC.qs[GC.i]; q.built.splice(+el.dataset.j, 1); rerender(); };
+A.gcOrder = () => { const q = GC.qs[GC.i]; const s = q.built.map(ci => q.chips[ci]).join(q.join); gcAnswer(s, s === q.ans || tnorm(s) === tnorm(q.ans)); };
+A.gcSay = () => { const q = GC.qs[GC.i]; speakFull(q.say, 0.85); };
+A.gcSlow = () => speakFull(GC.qs[GC.i].say, 0.6);
+A.gcSayAfter = () => speakFull(GC.qs[GC.i].sayAfter || GC.qs[GC.i].say, S.settings.rate);
+A.gcNext = () => {
+  if (!GC) return; stopSpeak();
+  if (gcLastQ()) { gcFinish(); render(); scrollTo(0, 0); return; }
+  if (GC.k === 'speed' && GC.i + 1 >= GC.qs.length) { const q = gcNextSpeed(); if (!q) { gcFinish(); return render(); } GC.qs.push(q); }
+  GC.i++; GC.last = 0; if (GC.k === 'speed') speedArm(); render(); scrollTo(0, 0);
+};
+function speedArm() {
+  if (GC.timer) clearInterval(GC.timer);
+  const dur = Math.max(3500, 7000 - GC.ok * 150); const end = Date.now() + dur; GC.tLeft = 5;
+  GC.timer = setInterval(() => {
+    if (!GC || GC.done) return clearInterval(GC.timer); const left = end - Date.now(); GC.tLeft = Math.max(0, Math.ceil(left / 1000));
+    const b = $('#gcT'); if (b) b.style.width = Math.max(0, left / dur * 100) + '%';
+    if (left <= 0) { clearInterval(GC.timer); GC.timer = null; const q = GC.qs[GC.i]; if (GC.ans[GC.i] === undefined) { q.timeout = 1; gcAnswer('— (süre doldu)', false); } }
+  }, 100);
+}
+A.gcQuit = () => {
+  if (GC && !GC.done && (GC.ok + GC.bad) > 0) { gcFinish(); render(); return; }
+  if (GC && GC.timer) clearInterval(GC.timer); if (GC && GC.memT) clearTimeout(GC.memT); GC = null; stopSpeak(); back();
+};
+function gcResult() {
+  const k = GC.k, n = GC.ok + GC.bad, pct = n ? Math.round(GC.ok / n * 100) : 0;
+  const wrong = (GC.qs || []).map((q, i) => ({ q, a: GC.ans[i] })).filter(x => x.a !== undefined && x.a !== x.q.ans);
+  const extra = k === 'mem' ? `<div><b>${GC.moves}</b>hamle</div><div><b>${fmtTime(GC.secs)}</b>süre</div>` : k === 'boss' ? `<div><b>${GC.ok}/${GC.qs.length}</b>doğru</div>` : `<div><b>${GC.ok}</b>doğru</div>`;
+  return `<div class="gz">${gzTop(gname(k))}
+   <div class="gres"><div class="gbig">${k === 'boss' ? (GC.ok >= 10 ? '🏆' : '🐉') : pct >= 80 ? '🌟' : pct >= 50 ? '👍' : '🌱'}</div>
+    <h2>${k === 'boss' ? (GC.ok >= 10 ? 'Boss yenildi!' : 'Az kaldı!') : pct >= 80 ? 'Harika!' : pct >= 50 ? 'İyi gidiyorsun' : 'Her deneme bir yaprak'}</h2>
+    <div class="g3">${extra}<div><b>⭐ ${GC.xp}</b>XP</div><div><b>🔥 ${GC.maxCombo}</b>en iyi seri</div></div>
+    ${GC.bossBonus ? '<div class="gnote">Günün büyük sınavı geçildi: +50g özel ödül</div>' : k === 'boss' && GC.ok < 10 ? '<div class="gnote">Ödül için 10 doğru gerekiyor. Bugün tekrar deneyebilirsin.</div>' : ''}
+    <div class="gnote">${GC.sun ? `🌳 Ağacına +${GC.sun}g gün ışığı gitti.` : 'Bugünkü oyun gün ışığı sınırına ulaştın; XP yine de sayılır.'}${GC.newBest ? ' · Yeni rekor!' : ''}</div></div>
+   ${wrong.length ? `<div class="gsec">Tekrar et</div>${wrong.map(x => `<div class="gk"><b>${esc(x.q.prompt)}</b><div class="gmu">Doğru: <span style="color:#86efac">${esc(x.q.ans)}</span></div></div>`).join('')}<div class="gmu" style="padding:0 16px">Yanlış bilinen kelimeler Kelime Defterim'e eklendi ve oyunlarda daha sık çıkacak.</div>` : ''}
+   <div class="gopts"><button class="gbtn p" data-a="gcAgain">↻ Tekrar oyna</button><button class="gbtn" data-a="gcHome">🎮 Oyun Merkezi</button></div></div>`;
+}
+const fmtTime = s => Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+A.gcAgain = () => { const k = GC.k; V.stack.pop(); gcStart(k); };
+A.gcHome = () => { GC = null; V.stack.pop(); render(); };
+
+/* ---------- Memory ---------- */
+function memInit() {
+  const lv = gcLevel(), n = gcOpt('mem').size || 6, cs = [];
+  for (let i = 0; i < n * 3 && cs.length < n; i++) { const c = gcCard(lv, GC.used, c => c.f.length <= 14 && trFirst(c.b).length <= 18); if (c && !cs.find(x => trFirst(x.b) === trFirst(c.b))) { GC.used.add(c.id); cs.push(c); } }
+  GC.cards = shuffle(cs.flatMap((c, i) => [{ t: c.f, k: i, en: 1 }, { t: trFirst(c.b), k: i }])); GC.pairs = cs; GC.open = []; GC.matched = []; GC.moves = 0; GC.total = cs.length;
+  go('gc_mem');
+}
+SCREENS.gc_mem = () => {
+  if (!GC) { V.stack.pop(); return ''; } if (GC.done) return gcResult();
+  return `<div class="gz">${gzTop('Memory Game', `<span class="gpill">${GC.moves} hamle</span>`)}${gzBar(GC.matched.length / GC.total)}
+   <div class="gstat"><span>⭐ ${GC.xp} XP</span>${GC.combo >= 2 ? `<span class="gcombo">🔥 ${GC.combo} seri</span>` : ''}<span class="gmu">${GC.matched.length}/${GC.total} çift</span></div>
+   <div class="gmem ${GC.cards.length > 12 ? 'm4' : ''}">${GC.cards.map((c, i) => { const up = GC.open.includes(i) || GC.matched.includes(c.k); return `<button class="gmc ${up ? 'up' : ''} ${GC.matched.includes(c.k) ? 'ok' : ''} ${c.en ? 'en' : 'tr'}" data-a="memTap" data-i="${i}" ${up ? 'disabled' : ''} ${c.en ? 'lang="en"' : ''}>${up ? esc(c.t) : '🌱'}</button>`; }).join('')}</div>
+   <div class="gmu" style="text-align:center;padding:8px 16px">Mavi kartlar İngilizce, yeşil kartlar Türkçe.</div></div>`;
+};
+A.memTap = el => {
+  const i = +el.dataset.i; if (GC.open.length >= 2 || GC.open.includes(i)) return;
+  GC.open.push(i); const c = GC.cards[i]; if (c.en) speakFull(c.t, S.settings.rate);
+  if (GC.open.length === 2) {
+    GC.moves++; const [a, b] = GC.open.map(j => GC.cards[j]);
+    if (a.k === b.k && a.en !== b.en) { GC.matched.push(a.k); GC.open = []; gcHit(true); gcMark(true, GC.pairs[a.k].id); if (GC.matched.length === GC.total) { GC.xp += Math.max(0, 30 - Math.max(0, GC.moves - GC.total) * 2); gcFinish(); } }
+    else { gcHit(false); GC.acc0 = 1; GC.memT = setTimeout(() => { if (GC) { GC.open = []; render(); } }, 900); }
+  }
+  render();
+};
+
+/* ---------- Word Match ---------- */
+function matchInit() { GC.round = 0; GC.sizes = [4, 5, 6, 6]; GC.total = 21; GC.timed = !!gcOpt('match').timed; if (GC.timed) { GC.end = Date.now() + 90000; GC.timer = setInterval(() => { if (!GC || GC.done) return; const left = Math.max(0, Math.ceil((GC.end - Date.now()) / 1000)); const e = $('#gmT'); if (e) e.textContent = fmtTime(left); if (left <= 0) { gcFinish(); render(); } }, 300); } matchRound(); go('gc_match'); }
+function matchRound() {
+  const lv = LVS[Math.min(3, LVS.indexOf(gcLevel()) + (GC.round >= 3 ? 1 : 0))], n = GC.sizes[GC.round], cs = [];
+  for (let i = 0; i < n * 4 && cs.length < n; i++) { const c = gcCard(lv, GC.used); if (c && !cs.find(x => trFirst(x.b) === trFirst(c.b))) { GC.used.add(c.id); cs.push(c); } }
+  GC.L = cs; GC.R = shuffle(cs.map((c, i) => i)); GC.sel = null; GC.done2 = []; GC.flash = null;
+}
+SCREENS.gc_match = () => {
+  if (!GC) { V.stack.pop(); return ''; } if (GC.done) return gcResult();
+  const doneN = GC.sizes.slice(0, GC.round).reduce((a, b) => a + b, 0) + GC.done2.length;
+  return `<div class="gz">${gzTop('Word Match', `<span class="gpill">${GC.timed ? '⏱ <span id="gmT">1:30</span>' : 'Tur ' + (GC.round + 1) + '/4'}</span>`)}${gzBar(doneN / GC.total)}
+   <div class="gstat"><span>⭐ ${GC.xp} XP</span>${GC.combo >= 2 ? `<span class="gcombo">🔥 ${GC.combo} seri</span>` : ''}${GC.timed ? `<span class="gmu">Tur ${GC.round + 1}/4</span>` : ''}</div>
+   <div class="gmatch"><div>${GC.L.map((c, i) => `<button class="gm ${GC.done2.includes(i) ? 'ok' : ''} ${GC.sel && GC.sel.s === 'L' && GC.sel.i === i ? 'sel' : ''} ${GC.flash && GC.flash.L === i ? 'bad' : ''}" data-a="mPick" data-s="L" data-i="${i}" ${GC.done2.includes(i) ? 'disabled' : ''} lang="en">${esc(c.f)}</button>`).join('')}</div>
+   <div>${GC.R.map(i => `<button class="gm tr ${GC.done2.includes(i) ? 'ok' : ''} ${GC.sel && GC.sel.s === 'R' && GC.sel.i === i ? 'sel' : ''} ${GC.flash && GC.flash.R === i ? 'bad' : ''}" data-a="mPick" data-s="R" data-i="${i}" ${GC.done2.includes(i) ? 'disabled' : ''}>${esc(trFirst(GC.L[i].b))}</button>`).join('')}</div></div></div>`;
+};
+A.mPick = el => {
+  const s = el.dataset.s, i = +el.dataset.i; GC.flash = null;
+  if (!GC.sel || GC.sel.s === s) { GC.sel = { s, i }; if (s === 'L') speakFull(GC.L[i].f, S.settings.rate); return render(); }
+  const li = s === 'L' ? i : GC.sel.i, ri = s === 'R' ? i : GC.sel.i; GC.sel = null;
+  if (li === ri) { GC.done2.push(li); gcHit(true); gcMark(true, GC.L[li].id); }
+  else { gcHit(false); gcMark(false, GC.L[li].id); GC.flash = { L: li, R: ri }; }
+  if (GC.done2.length === GC.L.length) { GC.round++; if (GC.round >= GC.sizes.length) { if (GC.timed) GC.xp += Math.round(Math.max(0, GC.end - Date.now()) / 3000); gcFinish(); } else matchRound(); }
+  render();
+};
+
+/* ---------- Oyun Merkezi ana ekranı ---------- */
+SCREENS.gc = () => {
+  const g = GCS(), t = today(), lv = gcLevel(), b = g.boss[t], day = g.day[t] || { xp: 0, sun: 0 };
+  return `<div class="gz"><div class="gtop"><button class="gib" data-a="back" aria-label="Geri">←</button><b class="grow">Oyun Merkezi</b><button class="gpill btnp" data-a="gcLvPick">Seviye: ${g.lv === 'auto' ? 'Otomatik · ' + lv : lv} ▾</button></div>
+   <button class="ghero" data-a="gcProfile"><span class="gav">${MI('progress')}</span><span class="grow"><b>LV.${treeLevel()} · ⭐ ${fmtN(g.xp)} XP</b><span class="gmu">Bugün ${fmtN(day.xp)} XP · ağaca ${day.sun}/${GC_SUN_CAP}g · ${Object.keys(S.game.badges).length} rozet</span></span><span>›</span></button>
+   <button class="gboss" data-a="gcIntro" data-k="boss" style="background:${GAMES[7][5]}"><span class="gimg2">${MI('daily')}</span><span class="grow"><b>🐉 Daily Boss · Günün büyük sınavı</b><span>${b ? (b.won ? '✓ Bugün yenildi · en iyi ' + b.ok + '/15' : 'Bugün en iyi ' + b.ok + '/15 · ödül için 10 doğru') : '15 karışık soru · 10 doğru = +50g'}</span></span></button>
+   <div class="ggrid">${GAMES.slice(0, 7).map(([k, e, n, tr, d, bg, img]) => `<button class="gcardx" data-a="gcIntro" data-k="${k}" style="background:${bg}">${img ? `<span class="gimg2">${MI(img)}</span>` : `<span class="gemo">${e}</span>`}<b>${n}</b><small>${tr}${g.best[k] ? ' · 🏆 ' + g.best[k] : ''}</small></button>`).join('')}
+    <button class="gcardx" data-a="tab" data-t="games" style="background:linear-gradient(135deg,#334155,#0f766e)"><span class="gimg2">${MI('games')}</span><b>Kelime bulmacaları</b><small>Günlük kelime ve 5 mod</small></button></div>
+   <div class="gmu" style="padding:4px 16px 20px">Zorluk başarına göre ayarlanır: son cevaplarının %85'inden fazlası doğruysa bir üst seviyeden, %55'inden azı doğruysa bir alt seviyeden kelime gelir. Yanlış bildiğin ve daha önce öğrendiğin kelimeler aralarda tekrar çıkar.</div></div>`;
+};
+A.gcLvPick = () => modal(`<h2>Oyun seviyesi</h2><div class="olist">${[['auto', 'Otomatik', 'Başarına göre ayarlanır · şu an ' + gcLevel()]].concat(LVS.map(l => [l, l, HLV[l]])).map(([k, n, d]) => `<button class="opt ${GCS().lv === k ? 'on' : ''}" data-a="gcSetLv" data-k="${k}"><span class="rd"></span><span class="t"><b>${n}</b><small>${d}</small></span></button>`).join('')}</div>`);
+A.gcSetLv = el => { GCS().lv = el.dataset.k; save(); closeModal(); render(); };
+A.gcIntro = el => go('gc_intro', { k: el.dataset.k });
+SCREENS.gc_intro = t => {
+  const [k, e, n, tr, d, bg, img] = GAMES.find(x => x[0] === t.k), o = gcOpt(k), g = GCS();
+  const ol = (key, items) => `<div class="olist dk">${items.map(([v, nm, ds]) => `<button class="opt ${o[key] === v ? 'on' : ''}" data-a="gcOptSet" data-key="${key}" data-v="${v}"><span class="rd"></span><span class="t"><b>${nm}</b>${ds ? `<small>${ds}</small>` : ''}</span></button>`).join('')}</div>`;
+  let opts = '';
+  if (k === 'match') opts = ol('timed', [[false, 'Süresiz', 'Rahat tempoda 4 tur'], [true, 'Süreli', '90 saniye; kalan süre bonus XP']]);
+  if (k === 'mem') opts = ol('size', [[6, '6 çift', '12 kart'], [8, '8 çift', '16 kart']]);
+  if (k === 'pic') opts = ol('mode', [['choice', 'Çoktan seçmeli', '4 seçenek'], ['type', 'Yazarak', 'İngilizcesini klavyeyle yaz']]) + `<div class="gsec">Kategori</div>` + ol('cat', [['all', 'Hepsi', '']].concat(Object.entries(PICCATS).map(([a, b]) => [a, b, ''])));
+  if (k === 'listen') opts = ol('mode', [['choice', 'Seçerek', 'Duyduğunu 4 seçenekten seç'], ['type', 'Yazarak', 'Duyduğunu yaz']]) + `<div class="gsec">İçerik</div>` + ol('what', [['mix', 'Karışık', 'Kelime ve kısa cümle'], ['word', 'Kelimeler', ''], ['sent', 'Kısa cümleler', '']]);
+  if (k === 'spell') opts = ol('smode', [['miss', 'Eksik harfler', 'Boşlukları tamamlayıp kelimeyi yaz'], ['scr', 'Karışık harfler', 'Harflere dokunarak kelimeyi kur']]);
+  return `<div class="gz"><div class="gtop"><button class="gib" data-a="back" aria-label="Geri">←</button><b class="grow">${n}</b></div>
+   <div class="gintro" style="background:${bg}">${img ? `<span class="gimg3">${MI(img)}</span>` : `<span class="gemo big">${e}</span>`}<div><b>${tr}</b><p>${d}</p></div></div>
+   <div class="gstat"><span>Seviye ${gcLevel()}</span>${g.best[k] ? `<span>🏆 En iyi ${g.best[k]} XP</span>` : ''}${g.plays[k] ? `<span class="gmu">${g.plays[k]} kez oynandı</span>` : ''}</div>
+   ${opts ? `<div class="gsec">Seçenekler</div><div style="padding:0 16px">${opts}</div>` : ''}
+   <div class="gopts"><button class="gbtn p big" data-a="gcGo" data-k="${k}">▶ Oyna</button></div>
+   <div class="gmu" style="padding:0 16px 20px">Her doğru +10 XP, seri doğrularda +2'den +10'a kadar kombo bonusu. Yanlış cevap puan düşürmez. Her 10 XP ağacına 1g gün ışığı olur (günde en fazla ${GC_SUN_CAP}g).</div></div>`;
+};
+A.gcOptSet = el => { const o = gcOpt(curScr().k); let v = el.dataset.v; if (v === 'true' || v === 'false') v = v === 'true'; else if (/^\d+$/.test(v)) v = +v; o[el.dataset.key] = v; save(); rerender(); };
+A.gcGo = el => gcStart(el.dataset.k);
+
+/* ---------- Profil ve rozetler ---------- */
+A.gcProfile = () => go('profile');
+SCREENS.profile = () => {
+  const g = GCS(), l = treeLevel(), ls = learnStats(), earned = BADGES.filter(b => S.game.badges[b[0]]).length;
+  return `<div class="top"><button class="ib" data-a="back">←</button><h1>Profilim</h1></div>
+  <div class="hc"><div class="row" style="gap:14px"><div class="pav">${MI('progress')}</div><div class="grow"><b style="font-size:20px">Kelime Ağacı LV.${l}</b><div class="sm mu">${fmtN(S.sun.total)}g gün ışığı · ⭐ ${fmtN(g.xp)} oyun XP</div><div class="sm mu">🔥 ${S.sun.streak || 0} gün seri · en iyi ${S.sun.bestStreak || 0}</div></div></div>
+   <div class="kpis" style="margin-top:12px"><div class="kpi"><b>${fmtN(ls.learned)}</b><small>öğrenilen kelime</small></div><div class="kpi"><b>${fmtN(g.correct)}</b><small>oyunda doğru</small></div><div class="kpi"><b>${g.comboBest}</b><small>en uzun seri</small></div></div></div>
+  <div class="sec">Rozetler · ${earned}/${BADGES.length}</div>
+  <div class="bgrid">${BADGES.map(([k, e, n, d]) => { const at = S.game.badges[k]; return `<div class="bdg ${at ? '' : 'lock'}"><span class="e">${e}</span><b>${n}</b><small>${at ? new Date(at).toLocaleDateString('tr-TR') : d}</small></div>`; }).join('')}</div><div style="height:16px"></div>`;
+};
+
+/* ---------- yeni rozetler ---------- */
+const _lsCache = { at: 0, v: 0 };
+function learnedN() { if (Date.now() - _lsCache.at > 5000) { _lsCache.v = learnStats().learned; _lsCache.at = Date.now(); } return _lsCache.v; }
+BADGES.push(
+  ['w50', '🌿', 'İlk 50 Kelime', '50 kelimeyi öğren (Seviye 2+)', () => learnedN() >= 50],
+  ['w500', '👑', 'Kelime Ustası', '500 kelimeyi öğren', () => learnedN() >= 500],
+  ['speed15', '⚡', 'Hız Şampiyonu', 'Hız yarışında 15 seri doğru', () => GCS().speedStreak >= 15],
+  ['listen100', '🎧', 'Dinleme Uzmanı', '100 dinleme sorusunu doğru bil', () => GCS().listenOk + (S.mod.quiz.listenOk || 0) >= 100],
+  ['gram10', '📘', 'Gramer Ustası', '10 gramer konusunu bitir', () => Object.values(H().gr).filter(r => r.done).length >= 10],
+  ['xp1000', '💫', '1000 XP', 'Oyunlarda 1.000 XP topla', () => GCS().xp >= 1000],
+  ['dc30', '🏅', 'Günlük Görev Ustası', '30 gün Daily Challenge tamamla', () => Object.keys(S.mod.dc).length >= 30],
+  ['boss1', '🐉', 'Boss Avcısı', 'Günün büyük sınavını geç', () => GCS().bossWins >= 1],
+  ['sent50', '🧩', 'Cümle Mimarı', '50 cümleyi doğru kur', () => GCS().sentOk >= 50],
+  ['tree3', '🌱', 'Filiz', 'Ağaç LV.3', () => treeLevel() >= 3],
+  ['tree7', '🍃', 'Gür dallar', 'Ağaç LV.7', () => treeLevel() >= 7],
+  ['tree10', '🍎', 'Meyve verdi', 'Ağaç LV.10', () => treeLevel() >= 10],
+);
+document.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.isComposing && e.target.id === 'gcIn') { e.preventDefault(); A.gcType({ dataset: {} }); } });
 
 /* ================= Başlangıç ================= */
 load();
