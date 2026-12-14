@@ -351,6 +351,48 @@ h1.hrow{display:flex;align-items:center;gap:10px}.hic{width:34px;height:34px;bor
 .gl{display:inline-flex;align-items:center;justify-content:center;width:56px;height:56px;border-radius:16px;font-size:30px;background:radial-gradient(120% 90% at 30% 15%,rgba(255,255,255,.55),rgba(255,255,255,.08) 45%,rgba(0,0,0,.18));box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -3px 6px rgba(0,0,0,.25),0 4px 10px rgba(0,0,0,.25)}
 .gemo.big.gl{width:76px;height:76px;font-size:42px}
 .hgm img{width:40px;height:40px;border-radius:12px}.hgm .gl{width:40px;height:40px;font-size:22px;border-radius:12px}
+
+/* sosyal */
+.gz.sz{bottom:calc(60px + env(safe-area-inset-bottom));z-index:15;padding-bottom:16px}
+.tsoc{position:relative;display:grid;place-items:center;width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,#6d5dfc,#22b8cf);font-size:16px}
+.tsoc .nb{position:absolute;top:-5px;right:-8px;background:#ef4444;color:#fff;font-style:normal;font-size:10px;font-weight:800;border-radius:9px;padding:0 4px;line-height:15px;min-width:15px}.tsoc .nb:empty{display:none}
+.tab:not(.on) .tsoc{filter:grayscale(.85);opacity:.7}
+.sbox{display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:22px 18px}.sbox.left{align-items:stretch;text-align:left}.sbox p{margin:0;line-height:1.5}
+.sbig{font-size:52px;line-height:1.1}
+.ginp{width:100%;min-height:50px;border-radius:14px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#fff;font-size:16px;padding:12px 14px;box-sizing:border-box}.ginp::placeholder{color:rgba(238,241,255,.5)}select.ginp option{color:#111}
+.gbtn{min-height:50px;border-radius:14px;background:linear-gradient(135deg,#7c5cff,#3b82f6);color:#fff;font-weight:800;font-size:16px;padding:10px 16px;width:100%;border:0;box-shadow:0 6px 18px rgba(80,70,255,.35)}.gbtn.sm{min-height:40px;width:auto;font-size:14px;padding:8px 12px;box-shadow:none;flex-shrink:0}
+.gbtn.ghost{background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.18);box-shadow:none}.gbtn.danger{color:#fca5a5}.gbtn:disabled{opacity:.55}
+.glink{color:#a5b4fc;font-weight:700;font-size:14px;padding:8px 0;background:none;border:0}
+.spin{width:34px;height:34px;border-radius:50%;border:3px solid rgba(255,255,255,.2);border-top-color:#a5b4fc;animation:spn 0.9s linear infinite}@keyframes spn{to{transform:rotate(360deg)}}
+.sav{width:42px;height:42px;border-radius:50%;flex-shrink:0;display:grid;place-items:center;background:linear-gradient(135deg,#7c5cff,#22b8cf);color:#fff;font-weight:800;font-size:18px;object-fit:cover}.sav.xl{width:96px;height:96px;font-size:40px;border:3px solid rgba(255,255,255,.3)}
+.sme{padding:0;background:none;border:0}.sme .sav{width:38px;height:38px}
+.sbell{position:relative}.sbell i{position:absolute;top:2px;right:2px;background:#ef4444;color:#fff;font-style:normal;font-size:10px;font-weight:800;border-radius:9px;padding:0 4px;line-height:15px}
+.sseg{display:flex;gap:6px;margin:4px 14px 10px;background:rgba(255,255,255,.07);border-radius:14px;padding:4px}.sseg button{flex:1;min-height:40px;border-radius:11px;color:rgba(238,241,255,.75);font-weight:700;font-size:13.5px;background:none;border:0;padding:0 2px}.sseg button.on{background:linear-gradient(135deg,#7c5cff,#3b82f6);color:#fff}
+.srow{display:flex;align-items:center;gap:10px;width:calc(100% - 28px);margin:0 14px 8px;padding:10px 12px;border-radius:16px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);color:#eef1ff;text-align:left;box-sizing:border-box}.srow.me{border-color:#a5b4fc;background:rgba(124,92,255,.18)}.srow.unread{border-color:#60a5fa}.srow .grow{min-width:0;overflow-wrap:anywhere}
+.srow .rk{width:26px;text-align:center;font-weight:800}
+.sempty{text-align:center;color:rgba(238,241,255,.65);padding:22px 20px;line-height:1.5}
+.gsec{margin:16px 18px 8px;font-size:12.5px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:rgba(238,241,255,.6)}
+.scomp{display:flex;gap:8px;align-items:flex-end;margin:0 14px 12px}.scomp textarea{flex:1;border-radius:14px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.08);color:#fff;font-size:16px;padding:10px 12px;resize:none;font-family:inherit}
+.spost{margin:0 14px 10px;padding:12px;border-radius:18px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1)}.spost .row{display:flex;align-items:center;gap:10px}.sbtnav{padding:0;background:none;border:0}
+.ptype{font-size:20px}.ptxt{margin:10px 2px;font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+.pact{display:flex;gap:6px;align-items:center}.pact button{min-height:38px;padding:0 10px;border-radius:12px;background:rgba(255,255,255,.08);color:#eef1ff;font-size:14px;font-weight:700;border:0}.pact button.on{background:rgba(239,68,68,.25)}
+.scmt{display:flex;gap:10px;margin:0 14px 8px;padding:10px;border-radius:14px;background:rgba(255,255,255,.05);align-items:flex-start}.scmt .sav{width:34px;height:34px;font-size:14px}.scmt .grow{overflow-wrap:anywhere}
+.slg{display:flex;align-items:center;gap:12px;margin:0 14px 8px;padding:14px;border-radius:18px;background:linear-gradient(135deg,color-mix(in srgb,var(--lc) 45%,transparent),rgba(255,255,255,.06));border:1.5px solid var(--lc)}.slg .e{font-size:38px}
+.slgs{display:flex;justify-content:space-between;margin:0 22px 10px}.slgs span{font-size:22px;opacity:.35;filter:grayscale(1)}.slgs span.done{opacity:.7;filter:none}.slgs span.on{opacity:1;filter:none;transform:scale(1.25)}
+.schips{display:flex;flex-wrap:wrap;gap:6px;margin:0 14px 10px}.sbox .schips{margin:0}.schips button{min-height:38px;padding:0 12px;border-radius:19px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.15);color:#eef1ff;font-weight:700;font-size:13.5px}.schips button.on{background:linear-gradient(135deg,#7c5cff,#3b82f6);border-color:transparent}
+.skpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 14px 8px}.skpi div{background:rgba(255,255,255,.07);border-radius:14px;padding:10px 6px;text-align:center}.skpi b{display:block;font-size:17px}.skpi small{color:rgba(238,241,255,.65);font-size:11.5px}
+.sduelnew{margin:0 14px;display:flex;flex-direction:column;gap:8px}.sduelnew .row{display:flex}
+.sprof{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 0}.sprof b{font-size:22px}
+.sphoto{position:relative;cursor:pointer}.sphoto i{position:absolute;right:0;bottom:0;background:#3b82f6;border-radius:50%;width:30px;height:30px;display:grid;place-items:center;font-style:normal}
+.stree{margin:0 14px 10px;border-radius:20px;background:linear-gradient(180deg,#e9f3e1,#cfe6c4);padding:8px 8px 10px;text-align:center}.stree svg{width:100%;height:220px;display:block;border-radius:14px}.stree .gmu{color:#3d5a3a!important;font-weight:700}
+.sbdg{display:flex;flex-wrap:wrap;gap:6px;margin:0 14px}.sbdg span{font-size:24px;background:rgba(255,255,255,.08);border-radius:12px;padding:6px}
+.sacts{display:flex;flex-direction:column;gap:8px;margin:14px}
+.scmp{margin:0 14px}.scr{margin-bottom:10px}.scr small{color:rgba(238,241,255,.7)}.scr .bar{position:relative;height:24px;border-radius:8px;background:rgba(255,255,255,.06);margin-top:4px;overflow:hidden}.scr .bar i{position:absolute;inset:0 auto 0 0;border-radius:8px}.scr .bar i.a{background:linear-gradient(90deg,#7c5cff,#3b82f6)}.scr .bar i.b{background:linear-gradient(90deg,#10b981,#22b8cf)}.scr .bar span{position:relative;font-size:12.5px;font-weight:700;padding:0 8px;line-height:24px}
+.sdres{flex:1;background:rgba(255,255,255,.07);border-radius:16px;padding:12px;display:flex;flex-direction:column;align-items:center;border:2px solid transparent}.sdres.win{border-color:#facc15}.sdres .big{font-size:36px;font-weight:900}.sdres small{color:rgba(238,241,255,.7)}
+.snote{margin-top:10px;padding:12px;border-radius:14px;background:rgba(250,204,21,.1);border:1px solid rgba(250,204,21,.3);font-size:13px;line-height:1.5;color:rgba(238,241,255,.85)}
+.gprog{height:6px;margin:0 14px 10px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden}.gprog i{display:block;height:100%;background:linear-gradient(90deg,#7c5cff,#22b8cf)}
+.gq{text-align:center;padding:24px 14px}.gqp{font-size:32px;font-weight:900;margin-bottom:6px;overflow-wrap:anywhere}
+.gopts{display:flex;flex-direction:column;gap:10px;margin:0 14px}.gch.ok{background:rgba(16,185,129,.35);border-color:#10b981}.gch.bad{background:rgba(239,68,68,.35);border-color:#ef4444}
 </style>
 </head>
 <body>
@@ -915,7 +957,7 @@ function render() {
   const t = curScr();
   let html = '';
   if (t) html = (SCREENS[t.name] || (() => ''))(t);
-  else html = ({ home: homeHub, decks: homeScreen, tree: treeScreen, games: gamesScreen, stats: statsScreen }[V.tab] || hubScreen)();
+  else html = ({ home: homeHub, decks: homeScreen, tree: treeScreen, games: gamesScreen, stats: statsScreen, social: socialScreen }[V.tab] || hubScreen)();
   html = addHeadIcon(html, t ? t.name : 'tab:' + V.tab);
   trackScreen(t ? t.name : 'tab:' + V.tab);
   const showTabs = !t || ['deck', 'search', 'settings', 'trash', 'studyPick', 'newDeck', 'badges'].includes(t.name);
@@ -924,7 +966,7 @@ function render() {
   if (!t && V.tab === 'tree') placeSuns();
 }
 function tabsBar() {
-  const tabs = [['home', '<img src="icon-64.png" alt="">', 'Ana sayfa'], ['decks', '<img src="art/m-reading.webp" alt="">', 'Kartlar'], ['tree', '<img src="art/m-progress.webp" alt="">', 'Ağaç'], ['stats', '<img src="art/m-badges.webp" alt="">', 'İstatistik']];
+  const tabs = [['home', '<img src="icon-64.png" alt="">', 'Ana sayfa'], ['decks', '<img src="art/m-reading.webp" alt="">', 'Kartlar'], ['tree', '<img src="art/m-progress.webp" alt="">', 'Ağaç'], ['social', '<span class="tsoc">👥<i class="nb">' + ((typeof socUnread === 'function' && socUnread()) || '') + '</i></span>', 'Arkadaşlar'], ['stats', '<img src="art/m-badges.webp" alt="">', 'İstatistik']];
   const cur = curScr() ? null : V.tab;
   return `<nav class="tabs"><div class="in">${tabs.map(([k, e, n]) => `<button class="tab ${cur === k || (!cur && false) ? 'on' : ''} ${!cur && V.tab === k ? 'on' : ''}" data-a="tab" data-t="${k}"><span class="e">${e}</span>${n}</button>`).join('')}</div></nav>`;
 }
@@ -3667,6 +3709,560 @@ function addHeadIcon(html, key) {
   if (html.indexOf('<div class="gtop">') > -1) return html.replace(/(<div class="gtop">[\s\S]*?)<b class="grow">/, '$1' + img + '<b class="grow">');
   return html;
 }
+
+/* ================= Sosyal sistem (Firebase) =================
+   Gerçek hesaplar: Firebase Authentication. Ortak veri: Cloud Firestore.
+   Kurallar: firestore.rules (sunucuda uygulanır). */
+const FB_CONFIG = null; // Firebase projesi açılınca doldurulur
+const LEAGUES = [['Bronze', '🥉', '#b7794a'], ['Silver', '🥈', '#9aa7b8'], ['Gold', '🥇', '#e0b23a'], ['Platinum', '💠', '#5fc4c9'], ['Diamond', '💎', '#6aa8ff'], ['Master', '👑', '#c084fc']];
+const SOC = { st: 'off', err: '', user: null, me: null, meLoaded: false, friends: {}, fdocs: {}, reqIn: [], reqOut: [], notifs: [], feed: null, duels: [], blocks: {}, unsub: [], funsub: {}, seg: 'feed', rank: 'week', search: null, cmts: {}, pend: false };
+let FBX = null; // { L, app, auth, db }
+
+function socEmu() { try { return localStorage.getItem('kaEmu') === '1'; } catch (e) { return false; } }
+function socCfg() { return socEmu() ? { apiKey: 'demo-key', authDomain: 'localhost', projectId: 'demo-kelime', appId: 'demo' } : FB_CONFIG; }
+function socHostOk() { return socEmu() || /(^|\.)github\.io$/.test(location.hostname) || (FB_CONFIG && location.hostname === FB_CONFIG.authDomain); }
+function socAvail() { return !!socCfg() && socHostOk(); }
+function SS() { const m = S.mod; m.soc = m.soc || { claimed: {}, sentSup: {}, posted: {}, lgSeen: 0, hidden: {} }; return m.soc; }
+function weekOf(d = today()) { return Math.floor((d + 3) / 7); }
+function revId() { return (1e13 - Date.now()).toString(36).padStart(9, '0').slice(-9); }
+const BADWORDS = ['amk', 'aq', 'orospu', 'piç', 'siktir', 'sik', 'yarrak', 'göt', 'fuck', 'shit', 'bitch', 'dick', 'pussy', 'whore', 'nigger', 'faggot', 'ibne', 'kahpe', 'pezevenk', 'oç'];
+function cleanText(s) {
+  s = String(s || '').replace(/\s+/g, ' ').trim().slice(0, 300);
+  return s.split(' ').map(w => BADWORDS.includes(w.toLocaleLowerCase('tr').replace(/[^a-zçğıöşü]/g, '')) ? '*'.repeat(w.length) : w).join(' ');
+}
+function avatar(p, cls = '') { const ph = p && p.photo; return ph && /^data:image\/(webp|jpeg|png);base64,/.test(ph) ? `<img class="sav ${cls}" src="${ph}" alt="">` : `<span class="sav ${cls}">${esc(((p && (p.name || p.u || p.uname)) || '?').slice(0, 1).toLocaleUpperCase('tr'))}</span>`; }
+function ago(ts) { const t = ts && ts.toMillis ? ts.toMillis() : (typeof ts === 'number' ? ts : Date.now()); const s = Math.max(0, (Date.now() - t) / 1000); return s < 60 ? 'şimdi' : s < 3600 ? Math.floor(s / 60) + ' dk' : s < 86400 ? Math.floor(s / 3600) + ' sa' : Math.floor(s / 86400) + ' g'; }
+
+/* ---------- istatistikler (yerel veriden) ---------- */
+function socStats() {
+  const t = today(), wk = weekOf(t), g = GCS();
+  let wXp = 0, wSun = 0, wW = 0, wSec = 0, totSec = 0;
+  for (const k in S.stats) { const d = +k, s = S.stats[k]; totSec += s.t || 0; if (weekOf(d) === wk) { wSun += s.s || 0; wW += s.n || 0; wSec += s.t || 0; wXp += (s.s || 0) + ((g.day[d] || {}).xp || 0); } }
+  const sd = stat(t), bdgK = Object.keys(S.game.badges);
+  return {
+    xp: Math.round(S.sun.total + (g.xp || 0)), words: learnStats().learned, streak: S.sun.streak || 0, best: S.sun.bestStreak || 0,
+    lv: treeLevel(), frac: Math.round(treeFrac() * 100) / 100, min: Math.floor(totSec / 60), bdgN: bdgK.length,
+    bdg: BADGES.filter(b => S.game.badges[b[0]]).map(b => b[1]).slice(0, 60),
+    dayKey: t, dayXp: Math.min(20000, Math.round((sd.s || 0) + ((g.day[t] || {}).xp || 0))), dayWords: Math.min(2000, sd.n || 0), dayMin: Math.min(1440, Math.floor((sd.t || 0) / 60)),
+    weekKey: wk, weekXp: Math.min(100000, Math.round(wXp)), weekSun: Math.min(100000, Math.round(wSun)), weekWords: Math.min(10000, wW), weekMin: Math.min(10080, Math.floor(wSec / 60))
+  };
+}
+// arkadaş belgesindeki eski gün/hafta değerlerini sıfır say
+function fNow(d) {
+  if (!d) return null; const t = today(), wk = weekOf(t);
+  return Object.assign({}, d, { dayXp: d.dayKey === t ? d.dayXp : 0, dayWords: d.dayKey === t ? d.dayWords : 0, dayMin: d.dayKey === t ? d.dayMin : 0, weekXp: d.weekKey === wk ? d.weekXp : 0, weekSun: d.weekKey === wk ? d.weekSun : 0, weekWords: d.weekKey === wk ? d.weekWords : 0, weekMin: d.weekKey === wk ? d.weekMin : 0 });
+}
+function prevWeekXp(d, pw) { return !d ? 0 : d.weekKey === pw ? d.weekXp : d.pWeekKey === pw ? d.pWeekXp : 0; }
+
+/* ---------- yükleme ---------- */
+function socLoad() {
+  if (SOC.st !== 'off' || !socAvail()) return;
+  SOC.st = 'loading';
+  const sc = document.createElement('script'); sc.src = 'fb.js';
+  const fail = msg => { SOC.st = 'error'; SOC.err = msg; socRefresh(); };
+  const tm = setTimeout(() => { if (SOC.st === 'loading') fail('Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.'); }, 20000);
+  sc.onerror = () => { clearTimeout(tm); fail('Sosyal modül yüklenemedi. İnternet bağlantını kontrol et.'); };
+  sc.onload = () => {
+    clearTimeout(tm);
+    try {
+      const L = window.FBLIB, app = L.initializeApp(socCfg()), auth = L.getAuth(app);
+      let db; try { db = L.initializeFirestore(app, { localCache: L.persistentLocalCache() }); } catch (e) { db = L.initializeFirestore(app, {}); }
+      if (socEmu()) { L.connectAuthEmulator(auth, 'http://127.0.0.1:9099', { disableWarnings: true }); L.connectFirestoreEmulator(db, '127.0.0.1', 8080); }
+      FBX = { L, app, auth, db };
+      SOC.st = 'auth';
+      L.onAuthStateChanged(auth, u => socAuthChanged(u));
+    } catch (e) { fail('Başlatılamadı: ' + (e.message || e)); }
+  };
+  document.head.appendChild(sc);
+}
+function D(...p) { return FBX.L.doc(FBX.db, ...p); }
+function C(...p) { return FBX.L.collection(FBX.db, ...p); }
+function socUnsubAll() { SOC.unsub.forEach(f => { try { f(); } catch (e) { } }); SOC.unsub = []; for (const k in SOC.funsub) { try { SOC.funsub[k](); } catch (e) { } } SOC.funsub = {}; }
+function socAuthChanged(u) {
+  socUnsubAll();
+  Object.assign(SOC, { user: u, me: null, meLoaded: false, friends: {}, fdocs: {}, reqIn: [], reqOut: [], notifs: [], feed: null, duels: [], blocks: {} });
+  try { localStorage.setItem('kaSoc', u ? '1' : '0'); } catch (e) { }
+  if (!u) { SOC.st = 'auth'; socRefresh(); return; }
+  SOC.st = 'ready';
+  const L = FBX.L, me = u.uid;
+  const err = e => { console.warn('soc', e); if (e && e.code === 'permission-denied') return; toast('⚠️ Bağlantı sorunu: ' + (e.code || e.message || e)); };
+  SOC.unsub.push(L.onSnapshot(D('users', me), s => { SOC.me = s.exists() ? s.data() : null; SOC.meLoaded = !s.metadata.fromCache || s.exists(); if (SOC.me) socAfterMe(); socRefresh(); }, err));
+  SOC.unsub.push(L.onSnapshot(C('users', me, 'friends'), s => {
+    const nf = {}; s.docs.forEach(d => nf[d.id] = d.data()); SOC.friends = nf;
+    for (const id in SOC.funsub) if (!nf[id]) { SOC.funsub[id](); delete SOC.funsub[id]; delete SOC.fdocs[id]; }
+    for (const id in nf) if (!SOC.funsub[id]) SOC.funsub[id] = L.onSnapshot(D('users', id), d => { SOC.fdocs[id] = d.exists() ? d.data() : null; socRefresh(); }, () => { });
+    socRefresh();
+  }, err));
+  SOC.unsub.push(L.onSnapshot(C('users', me, 'blocks'), s => { const b = {}; s.docs.forEach(d => b[d.id] = d.data()); SOC.blocks = b; socRefresh(); }, err));
+  SOC.unsub.push(L.onSnapshot(L.query(C('requests'), L.where('to', '==', me)), s => { SOC.reqIn = s.docs.map(d => Object.assign({ id: d.id }, d.data())); socRefresh(); }, err));
+  SOC.unsub.push(L.onSnapshot(L.query(C('requests'), L.where('from', '==', me)), s => { SOC.reqOut = s.docs.map(d => Object.assign({ id: d.id }, d.data())); socRefresh(); }, err));
+  let firstN = true;
+  SOC.unsub.push(L.onSnapshot(L.query(C('users', me, 'notifs'), L.orderBy('created', 'desc'), L.limit(40)), s => {
+    const old = new Set(SOC.notifs.map(n => n.id));
+    SOC.notifs = s.docs.map(d => Object.assign({ id: d.id }, d.data()));
+    if (!firstN) SOC.notifs.filter(n => !old.has(n.id) && !n.read).slice(0, 2).forEach(n => toast('🔔 ' + n.text));
+    firstN = false; socRefresh();
+  }, err));
+  SOC.unsub.push(L.onSnapshot(L.query(C('posts'), L.where('aud', 'array-contains', me), L.limit(50)), s => { SOC.feed = s.docs.map(d => Object.assign({ id: d.id }, d.data())); socRefresh(); }, err));
+  SOC.unsub.push(L.onSnapshot(L.query(C('duels'), L.where('pl', 'array-contains', me), L.limit(40)), s => { SOC.duels = s.docs.map(d => Object.assign({ id: d.id }, d.data())); socDuelFinalize(); socRefresh(); }, err));
+  SOC.unsub.push(L.onSnapshot(L.query(C('users', me, 'support'), L.where('day', '>=', today() - 6)), s => { socClaimSupport(s.docs.map(d => Object.assign({ id: d.id }, d.data()))); }, () => { }));
+  socRefresh();
+}
+function socRefresh() {
+  if (SOC.pend) return; SOC.pend = true;
+  requestAnimationFrame(() => {
+    SOC.pend = false;
+    const t = curScr(), onSoc = (!t && V.tab === 'social') || (t && /^sc_/.test(t.name));
+    const bell = document.querySelector('.tab[data-t="social"] .nb'), n = socUnread();
+    if (!onSoc) { if (bell) bell.textContent = n || ''; return; }
+    const ae = document.activeElement; if (ae && /INPUT|TEXTAREA/.test(ae.tagName) && ae.closest('#app')) { if (bell) bell.textContent = n || ''; return; }
+    const y = (document.querySelector('.gz') || {}).scrollTop || 0; render(); const z = document.querySelector('.gz'); if (z) z.scrollTop = y;
+  });
+}
+function socUnread() { return SOC.notifs.filter(n => !n.read).length + 0; }
+
+/* ---------- senkron ---------- */
+let socLastPush = '', socPushT = 0;
+function socPush(force) {
+  if (!FBX || !SOC.user || !SOC.me) return;
+  const st = socStats(), me = SOC.me, upd = Object.assign({}, st);
+  if (upd.xp - (me.xp || 0) > 3000) upd.xp = (me.xp || 0) + 3000; // büyük farkı parça parça aktar
+  if (me.weekKey !== st.weekKey) { upd.pWeekKey = me.weekKey; upd.pWeekXp = me.weekXp || 0; }
+  const key = JSON.stringify(upd); if (!force && key === socLastPush) return;
+  const since = me.syncAt && me.syncAt.toMillis ? Date.now() - me.syncAt.toMillis() : 1e9; if (since < 16000) { clearTimeout(socPushT); socPushT = setTimeout(() => socPush(), 16500 - since); return; }
+  upd.syncAt = FBX.L.serverTimestamp();
+  socLastPush = key;
+  FBX.L.updateDoc(D('users', SOC.user.uid), upd).catch(e => { socLastPush = ''; console.warn('push', e); });
+  socAutoPosts(st);
+}
+setInterval(() => socPush(), 60000);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') socPush(); });
+function socAfterMe() {
+  const me = SOC.me, wk = weekOf();
+  // haftalık lig sonucu (önceki hafta arkadaş grubundaki sıraya göre)
+  if (me.lgWeek < wk && Object.keys(SOC.friends).length === Object.keys(SOC.fdocs).length && !socAfterMe.busy) {
+    socAfterMe.busy = true;
+    const pw = wk - 1, mine = prevWeekXp(Object.assign({}, me, socStats().weekKey === me.weekKey ? {} : {}), pw);
+    const grp = [{ id: SOC.user.uid, x: mine }].concat(Object.keys(SOC.fdocs).map(id => ({ id, x: prevWeekXp(SOC.fdocs[id], pw) }))).sort((a, b) => b.x - a.x);
+    const rank = grp.findIndex(r => r.id === SOC.user.uid) + 1;
+    let nl = me.league, why;
+    if (me.lgWeek === 0 || me.lgWeek < pw) { why = null; } // ilk hafta ya da uzun ara: değişiklik yok
+    else if (mine >= 150 && (rank <= 3 || grp.length === 1) && nl < 5) { nl++; why = 'up'; }
+    else if (mine < 30 && nl > 0) { nl--; why = 'down'; }
+    else why = 'stay';
+    const upd = Object.assign(socStats(), { league: nl, lgWeek: wk, pWeekKey: pw, pWeekXp: Math.min(100000, mine), syncAt: FBX.L.serverTimestamp() });
+    if (upd.xp - (me.xp || 0) > 3000) upd.xp = (me.xp || 0) + 3000;
+    FBX.L.updateDoc(D('users', SOC.user.uid), upd).then(() => {
+      if (!why) return;
+      const reward = why === 'up' ? (rank === 1 ? 40 : 20) : why === 'stay' && rank === 1 && grp.length > 1 ? 15 : 0;
+      if (reward && !SS().posted['lg' + pw]) { addSun(reward, 'Haftalık lig ödülü'); }
+      SS().posted['lg' + pw] = 1; save();
+      const txt = why === 'up' ? `Haftalık lig: ${rank}. oldun, ${LEAGUES[nl][0]} ligine yükseldin! ${reward ? '+' + reward + 'g' : ''}` : why === 'down' ? `Haftalık lig: bu hafta ${LEAGUES[nl][0]} ligindesin. Biraz çalışmayla geri çıkarsın.` : `Haftalık lig: ${rank}. sıradasın, ${LEAGUES[nl][0]} liginde kaldın.${reward ? ' +' + reward + 'g' : ''}`;
+      socNotify(SOC.user.uid, 'league', txt, '');
+      if (why === 'up') socPost('league', `${LEAGUES[nl][1]} ${LEAGUES[nl][0]} ligine yükseldi!`);
+    }).catch(e => console.warn('lg', e)).finally(() => { socAfterMe.busy = false; });
+    return;
+  }
+  setTimeout(() => socPush(), 1500);
+}
+function socAutoPosts(st) {
+  if (!SOC.me || !SOC.me.privacy || !SOC.me.privacy.share) return;
+  const p = SS().posted, first = !p.init;
+  if (first) { p.init = 1; p.lv = st.lv; p.bd = st.bdgN; p.sk = st.streak; p.wd = Math.floor(st.words / 100); save(); return; }
+  if (st.lv > (p.lv || 0)) { p.lv = st.lv; socPost('level', `Kelime ağacı LV.${st.lv} oldu! 🌳`); }
+  if (st.bdgN > (p.bd || 0)) { const nb = BADGES.filter(b => S.game.badges[b[0]]).sort((a, b) => S.game.badges[b[0]] - S.game.badges[a[0]])[0]; p.bd = st.bdgN; if (nb) socPost('badge', `${nb[1]} "${nb[2]}" rozetini kazandı!`); }
+  if ([3, 7, 14, 30, 50, 100, 200, 365].includes(st.streak) && st.streak !== p.sk) { p.sk = st.streak; socPost('streak', `🔥 ${st.streak} günlük çalışma serisine ulaştı!`); }
+  if (Math.floor(st.words / 100) > (p.wd || 0)) { p.wd = Math.floor(st.words / 100); socPost('words', `🌱 ${p.wd * 100} kelime öğrendi!`); }
+  save();
+}
+
+/* ---------- yazma işlemleri ---------- */
+function socErr(e) { const c = e && e.code || ''; toast('⚠️ ' + (c === 'permission-denied' ? 'Bu işleme izin verilmedi.' : c === 'unavailable' ? 'Bağlantı yok, sonra tekrar dene.' : (e.message || 'Bir hata oluştu.'))); console.warn(e); }
+function socNotify(to, type, text, ref) {
+  return FBX.L.setDoc(D('users', to, 'notifs', revId() + Math.random().toString(36).slice(2, 6)), { type, from: SOC.user.uid, fromU: SOC.me ? SOC.me.uname : '', text: String(text).slice(0, 200), ref: String(ref || '').slice(0, 80), read: false, created: FBX.L.serverTimestamp() }).catch(e => console.warn('notif', e));
+}
+function socAud() { return [SOC.user.uid].concat(Object.keys(SOC.friends).filter(id => !SOC.blocks[id])).slice(0, 300); }
+function socPost(type, text) {
+  if (!SOC.me) return Promise.resolve();
+  const me = SOC.me;
+  return FBX.L.setDoc(D('posts', revId() + '_' + SOC.user.uid), { uid: SOC.user.uid, u: me.uname, name: me.name, photo: me.photo || '', type, text: String(text).slice(0, 500), aud: socAud(), likes: 0, cmts: 0, created: FBX.L.serverTimestamp() }).catch(socErr);
+}
+function socName() { return SOC.me ? SOC.me.name : ''; }
+
+/* ---------- ekranlar ---------- */
+function sTop(title, backBtn = true, right = '') { return `<div class="gtop">${backBtn ? '<button class="gib" data-a="back" aria-label="Geri">←</button>' : ''}<b class="grow">${title}</b>${right}</div>`; }
+function socialScreen() {
+  if (!socCfg()) return `<div class="gz sz">${sTop('Arkadaşlar', false)}<div class="sbox"><div class="sbig">👥</div><b>Sosyal sistem kurulum bekliyor</b><p class="gmu">Arkadaşlar, akış, sıralama ve düello gerçek hesaplarla çalışır. Bunun için uygulamanın Firebase veri tabanına bağlanması gerekiyor. Bağlantı yapılana kadar bu bölümde sahte veri gösterilmez.</p></div></div>`;
+  if (!socHostOk()) return `<div class="gz sz">${sTop('Arkadaşlar', false)}<div class="sbox"><div class="sbig">📱</div><b>Sosyal özellikler telefondaki uygulamada</b><p class="gmu">Arkadaşlar ve düellolar giriş gerektirdiği için yalnızca şu adreste çalışır:</p><p><b>mavera1203-maker.github.io/Mehmet-Alici</b></p></div></div>`;
+  if (SOC.st === 'off') { setTimeout(socLoad, 0); }
+  if (SOC.st === 'off' || SOC.st === 'loading') return `<div class="gz sz">${sTop('Arkadaşlar', false)}<div class="sbox"><div class="spin"></div><p class="gmu">Bağlanıyor…</p></div></div>`;
+  if (SOC.st === 'error') return `<div class="gz sz">${sTop('Arkadaşlar', false)}<div class="sbox"><div class="sbig">⚠️</div><p>${esc(SOC.err)}</p><button class="gbtn" data-a="socRetry">Tekrar dene</button></div></div>`;
+  if (!SOC.user) return socLoginHTML();
+  if (!SOC.meLoaded && !SOC.me) return `<div class="gz sz">${sTop('Arkadaşlar', false)}<div class="sbox"><div class="spin"></div><p class="gmu">Profil yükleniyor…</p></div></div>`;
+  if (!SOC.me) return socUnameHTML();
+  const n = socUnread(), me = SOC.me, segs = [['feed', 'Akış'], ['friends', 'Arkadaşlar' + (SOC.reqIn.length ? ` (${SOC.reqIn.length})` : '')], ['rank', 'Sıralama'], ['duel', 'Düello' + (socDuelWaiting() ? ' •' : '')]];
+  const body = { feed: socFeedHTML, friends: socFriendsHTML, rank: socRankHTML, duel: socDuelHTML }[SOC.seg]();
+  return `<div class="gz sz"><div class="gtop"><button class="sme" data-a="socProfile" data-u="${SOC.user.uid}">${avatar(me)}</button><b class="grow">Arkadaşlar</b><button class="gib" data-a="socGo" data-s="sc_search" aria-label="Arkadaş ara">🔍</button><button class="gib sbell" data-a="socGo" data-s="sc_notifs" aria-label="Bildirimler">🔔${n ? `<i>${n}</i>` : ''}</button><button class="gib" data-a="socGo" data-s="sc_set" aria-label="Ayarlar">⚙️</button></div>
+  <div class="sseg">${segs.map(([k, t]) => `<button class="${SOC.seg === k ? 'on' : ''}" data-a="socSeg" data-k="${k}">${t}</button>`).join('')}</div>${body}<div style="height:20px"></div></div>`;
+}
+function socLoginHTML() {
+  const reg = SOC.reg;
+  return `<div class="gz sz">${sTop('Arkadaşlar', false)}<div class="sbox"><div class="sbig">🌳👥</div><b>${reg ? 'Hesap oluştur' : 'Giriş yap'}</b><p class="gmu">Arkadaşlarınla ağaçlarınızı büyütün, düello yapın ve haftalık ligde yarışın. Kelime kartların ve ilerlemen bu cihazda kalmaya devam eder.</p>
+  <input class="ginp" id="sEmail" type="email" autocomplete="email" placeholder="E-posta"><input class="ginp" id="sPass" type="password" autocomplete="${reg ? 'new-password' : 'current-password'}" placeholder="Şifre (en az 6 karakter)">
+  <button class="gbtn" data-a="socEmail">${reg ? 'Kaydol' : 'Giriş yap'}</button>
+  <button class="gbtn ghost" data-a="socGoogle"><b style="color:#4285f4">G</b> Google ile devam et</button>
+  <div class="row" style="justify-content:space-between;margin-top:6px"><button class="glink" data-a="socRegToggle">${reg ? 'Hesabım var, giriş yap' : 'Hesabın yok mu? Kaydol'}</button>${reg ? '' : '<button class="glink" data-a="socForgot">Şifremi unuttum</button>'}</div></div></div>`;
+}
+function socUnameHTML() {
+  return `<div class="gz sz">${sTop('Profilini oluştur', false)}<div class="sbox"><div class="sbig">🪪</div><p class="gmu">Arkadaşların seni kullanıcı adınla bulur. Kullanıcı adı sonradan değiştirilemez.</p>
+  <input class="ginp" id="sName" maxlength="30" placeholder="Görünen ad (ör. Mehmet)" value="${esc((SOC.user.displayName || '').slice(0, 30))}">
+  <input class="ginp" id="sUname" maxlength="20" autocapitalize="none" placeholder="kullanıcı adı (a-z, 0-9, _ .)">
+  <button class="gbtn" data-a="socMakeProfile">Profili oluştur</button><button class="glink" data-a="socLogout">Çıkış yap</button></div></div>`;
+}
+function socFeedHTML() {
+  const feed = (SOC.feed || []).filter(p => !SOC.blocks[p.uid] && !SS().hidden[p.id]);
+  const comp = `<div class="scomp"><textarea id="sPostTxt" maxlength="280" rows="2" placeholder="Bugün ne öğrendin? Arkadaşlarınla paylaş…"></textarea><button class="gbtn sm" data-a="socNewPost">Paylaş</button></div>`;
+  if (SOC.feed === null) return comp + `<div class="sbox"><div class="spin"></div></div>`;
+  if (!feed.length) return comp + `<div class="sempty">Henüz paylaşım yok. ${Object.keys(SOC.friends).length ? 'Rozet, seri ve seviye başarıların otomatik paylaşılır.' : 'Önce arkadaş ekle, başarıların burada görünür.'}</div>`;
+  return comp + feed.map(socPostHTML).join('');
+}
+const PTYPE = { msg: '💬', badge: '🏅', streak: '🔥', level: '🌳', duel: '⚔️', league: '🏆', words: '🌱' };
+function socPostHTML(p) {
+  const mine = p.uid === SOC.user.uid;
+  return `<div class="spost"><div class="row"><button class="sbtnav" data-a="socProfile" data-u="${p.uid}">${avatar(p)}</button><div class="grow"><b>${esc(p.name)}</b> <span class="gmu">@${esc(p.u)} · ${ago(p.created)}</span></div><span class="ptype">${PTYPE[p.type] || ''}</span></div>
+  <div class="ptxt">${esc(p.text)}</div>
+  <div class="pact"><button data-a="socLike" data-id="${p.id}" class="${SOC.myLikes && SOC.myLikes[p.id] ? 'on' : ''}">❤️ ${p.likes || 0}</button><button data-a="socPostOpen" data-id="${p.id}">💬 ${p.cmts || 0}</button>${!mine && p.type !== 'msg' ? `<button data-a="socCongrats" data-id="${p.id}">🎉 Tebrik et</button>` : ''}<span class="grow"></span>${mine ? `<button data-a="socDelPost" data-id="${p.id}" aria-label="Sil">🗑️</button>` : `<button data-a="socHidePost" data-id="${p.id}" aria-label="Gizle">🙈</button>`}</div></div>`;
+}
+function socFriendsHTML() {
+  const ids = Object.keys(SOC.friends).filter(id => !SOC.blocks[id]);
+  const inn = SOC.reqIn.filter(r => !SOC.blocks[r.from]);
+  return `${inn.length ? `<div class="gsec">Gelen istekler</div>` + inn.map(r => `<div class="srow">${avatar({ name: r.fromName, photo: r.fromPhoto })}<div class="grow"><b>${esc(r.fromName)}</b><div class="gmu">@${esc(r.fromU)}</div></div><button class="gbtn sm" data-a="socAccept" data-id="${r.id}">Kabul</button><button class="gbtn sm ghost" data-a="socReject" data-id="${r.id}">Reddet</button></div>`).join('') : ''}
+  ${SOC.reqOut.length ? `<div class="gsec">Gönderilen istekler</div>` + SOC.reqOut.map(r => `<div class="srow"><span class="sav">⏳</span><div class="grow"><b>${esc(r.toName)}</b><div class="gmu">@${esc(r.toU)} · yanıt bekleniyor</div></div><button class="gbtn sm ghost" data-a="socCancelReq" data-id="${r.id}">Geri al</button></div>`).join('') : ''}
+  <div class="gsec">Arkadaşlarım · ${ids.length}</div>
+  ${ids.length ? ids.map(id => { const f = fNow(SOC.fdocs[id]) || {}, b = SOC.friends[id]; return `<button class="srow" data-a="socProfile" data-u="${id}">${avatar(Object.assign({ name: b.name }, f))}<div class="grow"><b>${esc(f.name || b.name)}</b><div class="gmu">@${esc(b.u)}${f.lv ? ` · 🌳 LV.${f.lv} · 🔥 ${f.streak} · ${LEAGUES[f.league || 0][1]}` : ''}</div></div><span>›</span></button>`; }).join('') : `<div class="sempty">Henüz arkadaşın yok.<br><button class="gbtn sm" data-a="socGo" data-s="sc_search" style="margin-top:10px">🔍 Arkadaş ara</button></div>`}`;
+}
+const RANKS = [['week', 'Haftalık XP', d => d.weekXp, v => fmtN(v) + ' XP'], ['day', 'Bugün kelime', d => d.dayWords, v => v + ' kelime'], ['xp', 'Toplam XP', d => d.xp, v => fmtN(v) + ' XP'], ['time', 'Çalışma süresi', d => d.weekMin, v => v + ' dk'], ['streak', 'En uzun seri', d => d.streak, v => v + ' gün']];
+function socRankHTML() {
+  const mine = Object.assign({}, SOC.me, socStats()), lg = LEAGUES[SOC.me.league || 0], R = RANKS.find(r => r[0] === SOC.rank);
+  const rows = [{ id: SOC.user.uid, d: mine }].concat(Object.keys(SOC.fdocs).filter(id => SOC.fdocs[id] && !SOC.blocks[id]).map(id => ({ id, d: fNow(SOC.fdocs[id]) }))).sort((a, b) => R[2](b.d) - R[2](a.d));
+  const dLeft = 7 - ((today() + 3) % 7);
+  return `<div class="slg" style="--lc:${lg[2]}"><span class="e">${lg[1]}</span><div class="grow"><b>${lg[0]} Ligi</b><div class="gmu">Hafta sonuna ${dLeft} gün · ilk 3 ve en az 150 XP bir üst lige çıkar</div></div></div>
+  <div class="slgs">${LEAGUES.map((l, i) => `<span class="${i === (SOC.me.league || 0) ? 'on' : i < (SOC.me.league || 0) ? 'done' : ''}" title="${l[0]}">${l[1]}</span>`).join('')}</div>
+  <div class="schips">${RANKS.map(r => `<button class="${r[0] === SOC.rank ? 'on' : ''}" data-a="socRank" data-k="${r[0]}">${r[1]}</button>`).join('')}</div>
+  ${rows.map((r, i) => `<button class="srow ${r.id === SOC.user.uid ? 'me' : ''}" data-a="socProfile" data-u="${r.id}"><span class="rk">${i < 3 ? ['🥇', '🥈', '🥉'][i] : i + 1}</span>${avatar(r.d)}<div class="grow"><b>${esc(r.d.name)}${r.id === SOC.user.uid ? ' (sen)' : ''}</b><div class="gmu">${LEAGUES[r.d.league || 0][1]} · 🌳 LV.${r.d.lv || 1}</div></div><b>${R[3](R[2](r.d) || 0)}</b></button>`).join('')}
+  ${rows.length < 2 ? '<div class="sempty">Sıralama arkadaşlarınla birlikte oluşur. Arkadaş ekleyince burada göreceksin.</div>' : ''}
+  <p class="gmu sm" style="padding:0 16px">Sıralama yalnızca senin ve arkadaşlarının gerçek verisinden oluşur. Değerler her cihazdan birkaç dakikada bir güncellenir.</p>`;
+}
+
+/* ---------- düello ---------- */
+function socDuelWaiting() { const me = SOC.user && SOC.user.uid; return SOC.duels.some(d => (d.b === me && d.st === 'open') || (d.b === me && d.st === 'acc' && !d.bRes) || (d.a === me && !d.aRes && d.st !== 'dec')); }
+function socDuelHTML() {
+  const me = SOC.user.uid, ids = Object.keys(SOC.friends).filter(id => !SOC.blocks[id]);
+  const ds = SOC.duels.slice().sort((x, y) => x.id < y.id ? -1 : 1);
+  const wins = ds.filter(d => d.st === 'done' && d.win === me).length, loss = ds.filter(d => d.st === 'done' && d.win !== me && d.win !== 'tie').length;
+  const line = d => {
+    const op = d.a === me ? { n: d.bName, u: d.b } : { n: d.aName, u: d.a }, myR = d.a === me ? d.aRes : d.bRes, opR = d.a === me ? d.bRes : d.aRes;
+    let st, btn = '';
+    if (d.st === 'dec') st = 'Reddedildi';
+    else if (d.st === 'done') st = d.win === me ? '🏆 Kazandın' : d.win === 'tie' ? '🤝 Berabere' : 'Kaybettin';
+    else if (d.b === me && d.st === 'open') { st = 'Seni düelloya çağırdı'; btn = `<button class="gbtn sm" data-a="socDuelAcc" data-id="${d.id}">Kabul et</button><button class="gbtn sm ghost" data-a="socDuelDec" data-id="${d.id}">Reddet</button>`; }
+    else if (!myR) { st = 'Sıra sende'; btn = `<button class="gbtn sm" data-a="socDuelPlay" data-id="${d.id}">Oyna</button>`; }
+    else st = d.st === 'open' ? 'Kabul etmesi bekleniyor' : 'Rakibin oynaması bekleniyor';
+    return `<div class="srow"><span class="sav">${d.mode === 't60' ? '⏱️' : '⚔️'}</span><div class="grow"><b>${esc(op.n)}</b><div class="gmu">${d.mode === 't60' ? '60 saniye' : '20 soru'} · ${d.lv} · ${st}${myR ? ` · sen ${myR.ok}${opR ? ' – ' + opR.ok : ''}` : ''}</div></div>${btn}${d.st === 'done' ? `<button class="gbtn sm ghost" data-a="socDuelRes" data-id="${d.id}">Sonuç</button>` : ''}</div>`;
+  };
+  return `<div class="skpi"><div><b>${wins}</b><small>galibiyet</small></div><div><b>${loss}</b><small>mağlubiyet</small></div><div><b>${ds.filter(d => d.st === 'done').length}</b><small>tamamlanan</small></div></div>
+  <div class="gsec">Yeni düello</div>${ids.length ? `<div class="sduelnew"><select id="sDuelF" class="ginp">${ids.map(id => `<option value="${id}">${esc((SOC.fdocs[id] || {}).name || SOC.friends[id].name)} (@${esc(SOC.friends[id].u)})</option>`).join('')}</select>
+  <div class="row" style="gap:8px"><button class="gbtn" data-a="socDuelNew" data-m="q20">⚔️ 20 soru</button><button class="gbtn" data-a="socDuelNew" data-m="t60">⏱️ 60 saniye</button></div><p class="gmu sm">İkiniz de aynı soruları aynı sırayla çözersiniz. Önce doğru sayısı, eşitlikte süre (60 saniye modunda daha az yanlış) kazandırır.</p></div>` : '<div class="sempty">Düello için önce arkadaş ekle.</div>'}
+  <div class="gsec">Düello geçmişi</div>${ds.length ? ds.map(line).join('') : '<div class="sempty">Henüz düello yok.</div>'}`;
+}
+function socDuelQs(mode, lv) {
+  const n = mode === 't60' ? 60 : 20, used = new Set(), pool = gcPool(lv), out = [];
+  for (let i = 0; i < n * 3 && out.length < n; i++) {
+    const c = pool[Math.floor(Math.random() * pool.length)]; if (!c || used.has(c.id)) continue; used.add(c.id);
+    const right = trFirst(c.b), ds = pickDistract(pool, c, 3, 1, x => trFirst(x.b)).map(x => trFirst(x.b)); if (ds.length < 3) continue;
+    const o = shuffle([right].concat(ds)); out.push({ p: c.f, o, k: o.indexOf(right) });
+  }
+  return out;
+}
+SCREENS.sc_duel = t => {
+  const d = SOC.duels.find(x => x.id === t.id), R = t.run;
+  if (!d || !R) return `<div class="gz">${sTop('Düello')}<div class="sbox">Düello bulunamadı.</div></div>`;
+  if (R.done) return `<div class="gz">${sTop('Düello')}<div class="sbox"><div class="sbig">${R.ok >= R.n * 0.8 ? '🎉' : '✅'}</div><b>${R.ok} doğru / ${R.n}</b><p class="gmu">${d.mode === 't60' ? '60 saniyede' : (R.ms / 1000).toFixed(1) + ' saniyede'} tamamladın. ${R.saved ? 'Sonucun kaydedildi.' : 'Kaydediliyor…'}</p><button class="gbtn" data-a="back">Düellolara dön</button></div></div>`;
+  const q = d.qs[R.i]; if (!q) return '';
+  const left = d.mode === 't60' ? Math.max(0, 60 - Math.floor((Date.now() - R.t0) / 1000)) : null;
+  return `<div class="gz">${sTop(d.mode === 't60' ? '⏱️ ' + left + ' sn' : 'Soru ' + (R.i + 1) + '/' + d.qs.length, true, `<span class="gpill">✓ ${R.ok}</span>`)}
+  <div class="gprog"><i style="width:${d.mode === 't60' ? left / 60 * 100 : R.i / d.qs.length * 100}%"></i></div>
+  <div class="gq"><div class="gqp">${esc(q.p)}</div><div class="gmu">Türkçe anlamı hangisi?</div></div>
+  <div class="gopts">${q.o.map((o, i) => `<button class="gch ${R.fb != null ? (i === q.k ? 'ok' : i === R.fb ? 'bad' : '') : ''}" data-a="socDuelAns" data-i="${i}" ${R.fb != null ? 'disabled' : ''}>${esc(o)}</button>`).join('')}</div></div>`;
+};
+function socDuelSave(t) {
+  const d = SOC.duels.find(x => x.id === t.id), R = t.run, me = SOC.user.uid;
+  const res = { ok: R.ok, n: R.n, ms: d.mode === 't60' ? (R.n - R.ok) : Math.round(R.ms) };
+  FBX.L.updateDoc(D('duels', d.id), d.a === me ? { aRes: res } : { bRes: res }).then(() => {
+    R.saved = true; render();
+    const op = d.a === me ? d.b : d.a; socNotify(op, 'duelres', `${socName()} düelloyu oynadı: ${R.ok} doğru.`, d.id);
+    const g = GCS(); g.xp = (g.xp || 0) + R.ok * 2; save();
+  }).catch(socErr);
+}
+function socDuelFinalize() {
+  const me = SOC.user && SOC.user.uid; if (!me) return;
+  for (const d of SOC.duels) {
+    if (d.st === 'acc' && d.aRes && d.bRes && !socDuelFinalize.done[d.id]) {
+      socDuelFinalize.done[d.id] = 1;
+      const a = d.aRes, b = d.bRes, win = a.ok > b.ok || (a.ok === b.ok && a.ms < b.ms) ? d.a : b.ok > a.ok || (a.ok === b.ok && b.ms < a.ms) ? d.b : 'tie';
+      FBX.L.updateDoc(D('duels', d.id), { st: 'done', win }).catch(() => { });
+    }
+    if (d.st === 'done' && !SS().posted['d' + d.id] && SOC.me) {
+      SS().posted['d' + d.id] = 1; save();
+      const upd = { dW: (SOC.me.dW || 0) + (d.win === me ? 1 : 0), dL: (SOC.me.dL || 0) + (d.win !== me && d.win !== 'tie' ? 1 : 0), dT: (SOC.me.dT || 0) + (d.win === 'tie' ? 1 : 0) };
+      Object.assign(SOC.me, upd); socLastPush = ''; setTimeout(() => socPush(true), 500);
+      if (d.win === me) { addSun(10, 'Düello galibiyeti'); const op = d.a === me ? d.bName : d.aName; if (SOC.me.privacy && SOC.me.privacy.share) socPost('duel', `⚔️ ${op} ile düelloyu kazandı (${(d.a === me ? d.aRes : d.bRes).ok}–${(d.a === me ? d.bRes : d.aRes).ok})`); }
+    }
+  }
+}
+socDuelFinalize.done = {};
+SCREENS.sc_duelres = t => {
+  const d = SOC.duels.find(x => x.id === t.id); if (!d) return `<div class="gz">${sTop('Sonuç')}</div>`;
+  const me = SOC.user.uid, won = d.win === me, tie = d.win === 'tie';
+  const col = (n, r) => `<div class="sdres ${d.win === (n === d.aName ? d.a : d.b) ? 'win' : ''}"><b>${esc(n)}</b><div class="big">${r ? r.ok : '–'}</div><small>doğru / ${r ? r.n : '–'}</small><small>${r ? (d.mode === 't60' ? r.ms + ' yanlış' : (r.ms / 1000).toFixed(1) + ' sn') : ''}</small></div>`;
+  return `<div class="gz">${sTop('Düello sonucu')}<div class="sbox"><div class="sbig">${tie ? '🤝' : won ? '🏆' : '💪'}</div><b style="font-size:22px">${tie ? 'Berabere!' : won ? 'Kazandın!' : 'Bu sefer rakibin kazandı'}</b><p class="gmu">${won ? '+10g ağacına eklendi.' : tie ? 'Tam bir denk maç.' : 'Rövanş için yeni bir düello başlatabilirsin.'}</p>
+  <div class="row" style="gap:10px;width:100%">${col(d.aName, d.aRes)}${col(d.bName, d.bRes)}</div><button class="gbtn" data-a="back">Tamam</button></div></div>`;
+};
+
+/* ---------- profil ve arkadaş ağacı ---------- */
+SCREENS.sc_profile = t => {
+  const mine = t.u === SOC.user.uid, raw = mine ? Object.assign({}, SOC.me, socStats()) : SOC.fdocs[t.u] || t.doc, d = fNow(raw);
+  const isF = !!SOC.friends[t.u], out = SOC.reqOut.find(r => r.to === t.u), inn = SOC.reqIn.find(r => r.from === t.u);
+  if (!d) return `<div class="gz">${sTop('Profil')}<div class="sbox">${t.loading ? '<div class="spin"></div>' : `${avatar(t.pub)}<b>${esc(t.pub ? t.pub.name : '')}</b><div class="gmu">@${esc(t.un || '')}</div><p class="gmu">Bu profil yalnızca arkadaşlarına açık.</p>${socRelBtns(t.u, isF, out, inn)}`}</div></div>`;
+  const lg = LEAGUES[d.league || 0], g = mine ? null : SOC.me;
+  const cmp = !mine && isF ? `<div class="gsec">Bu hafta karşılaştırma</div><div class="scmp">${[['Haftalık XP', 'weekXp'], ['Ağaca gün ışığı', 'weekSun'], ['Yeni kelime', 'weekWords'], ['Çalışma (dk)', 'weekMin']].map(([n, k]) => { const a = socStats()[k] || 0, b = d[k] || 0, mx = Math.max(1, a, b); return `<div class="scr"><small>${n}</small><div class="bar"><i class="a" style="width:${a / mx * 100}%"></i><span>Sen ${fmtN(a)}</span></div><div class="bar"><i class="b" style="width:${b / mx * 100}%"></i><span>${esc(d.name)} ${fmtN(b)}</span></div></div>`; }).join('')}</div>` : '';
+  return `<div class="gz">${sTop(mine ? 'Profilim' : 'Profil')}
+  <div class="sprof">${mine ? `<label class="sphoto">${avatar(d, 'xl')}<input type="file" accept="image/*" data-ch="socPhoto" hidden><i>📷</i></label>` : avatar(d, 'xl')}<b>${esc(d.name)}</b><div class="gmu">@${esc(d.uname)} · ${lg[1]} ${lg[0]} Ligi</div></div>
+  <div class="stree">${sceneSVG(d.lv || 1, d.frac || 0, { soft: 1, lush: Math.min(1, Math.log10(1 + (d.words || 0)) / Math.log10(2501)), fruit: (d.lv || 1) >= 10 })}<div class="gmu">🌳 Ağaç LV.${d.lv || 1} · %${Math.round((d.frac || 0) * 100)} sonraki seviyeye</div></div>
+  <div class="skpi">${[[fmtN(d.xp), 'XP'], [fmtN(d.words), 'öğrenilen kelime'], [Math.floor(d.min / 60) + ' sa ' + (d.min % 60) + ' dk', 'toplam çalışma'], ['🔥 ' + d.streak, 'günlük seri'], [d.bdgN, 'rozet'], [mine ? Object.keys(SOC.friends).length : '—', 'arkadaş'], [`${d.dW || 0}/${d.dL || 0}/${d.dT || 0}`, 'düello G/M/B']].map(([v, n]) => `<div><b>${v}</b><small>${n}</small></div>`).join('')}</div>
+  ${d.bdg && d.bdg.length ? `<div class="gsec">Rozetler</div><div class="sbdg">${d.bdg.map(e => `<span>${esc(e)}</span>`).join('')}</div>` : ''}
+  ${cmp}
+  ${mine ? '' : `<div class="sacts">${isF ? `<button class="gbtn" data-a="socSupport" data-u="${t.u}" ${SS().sentSup[t.u + '_' + today()] ? 'disabled' : ''}>💧 ${SS().sentSup[t.u + '_' + today()] ? 'Bugün destek gönderildi' : 'Ağacına destek gönder'}</button><button class="gbtn" data-a="socDuelWith" data-u="${t.u}">⚔️ Düelloya davet et</button>` : ''}${socRelBtns(t.u, isF, out, inn)}</div>`}
+  <div style="height:20px"></div></div>`;
+};
+function socRelBtns(uid, isF, out, inn) {
+  if (uid === SOC.user.uid) return '';
+  const blk = SOC.blocks[uid];
+  if (blk) return `<button class="gbtn ghost" data-a="socUnblock" data-u="${uid}">Engeli kaldır</button>`;
+  return `${isF ? `<button class="gbtn ghost" data-a="socUnfriend" data-u="${uid}">Arkadaşlıktan çıkar</button>` : out ? `<button class="gbtn ghost" data-a="socCancelReq" data-id="${out.id}">İsteği geri al</button>` : inn ? `<button class="gbtn" data-a="socAccept" data-id="${inn.id}">İsteği kabul et</button>` : `<button class="gbtn" data-a="socAdd" data-u="${uid}">➕ Arkadaş ekle</button>`}<button class="gbtn ghost danger" data-a="socBlock" data-u="${uid}">🚫 Engelle</button>`;
+}
+SCREENS.sc_search = t => `<div class="gz">${sTop('Arkadaş ara')}<div class="sbox left"><div class="row" style="gap:8px;width:100%"><input class="ginp" id="sQ" autocapitalize="none" placeholder="kullanıcı adı" value="${esc(t.q || '')}"><button class="gbtn sm" data-a="socSearch">Ara</button></div>
+  <p class="gmu sm">Senin kullanıcı adın: <b>@${esc(SOC.me ? SOC.me.uname : '')}</b>. Arkadaşına bunu söyle.</p></div>
+  ${t.res ? (t.res.length ? t.res.map(r => `<button class="srow" data-a="socProfile" data-u="${r.uid}" data-un="${esc(r.u)}">${avatar(r)}<div class="grow"><b>${esc(r.name)}</b><div class="gmu">@${esc(r.u)}${SOC.friends[r.uid] ? ' · arkadaşın' : r.uid === SOC.user.uid ? ' · sen' : ''}</div></div><span>›</span></button>`).join('') : '<div class="sempty">Bu kullanıcı adıyla başlayan kimse bulunamadı.</div>') : t.busy ? '<div class="sbox"><div class="spin"></div></div>' : ''}</div>`;
+SCREENS.sc_notifs = () => {
+  setTimeout(() => SOC.notifs.filter(n => !n.read).forEach(n => FBX.L.updateDoc(D('users', SOC.user.uid, 'notifs', n.id), { read: true }).catch(() => { })), 1200);
+  const ic = { freq: '👋', facc: '🤝', like: '❤️', cmt: '💬', congrats: '🎉', duel: '⚔️', duelres: '🏁', support: '💧', league: '🏆' };
+  return `<div class="gz">${sTop('Bildirimler', true, SOC.notifs.length ? '<button class="gpill" data-a="socClearN">Temizle</button>' : '')}
+  ${SOC.notifs.length ? SOC.notifs.map(n => `<button class="srow ${n.read ? '' : 'unread'}" data-a="socNOpen" data-id="${n.id}"><span class="sav">${ic[n.type] || '🔔'}</span><div class="grow"><div>${esc(n.text)}</div><div class="gmu">${ago(n.created)}</div></div></button>`).join('') : '<div class="sempty">Bildirimin yok.</div>'}
+  <p class="gmu sm" style="padding:0 16px">Bildirimler uygulama açıkken anında gelir. Uygulama kapalıyken telefon bildirimi gönderilmez.</p></div>`;
+};
+SCREENS.sc_post = t => {
+  const p = (SOC.feed || []).find(x => x.id === t.id); if (!p) return `<div class="gz">${sTop('Gönderi')}<div class="sempty">Gönderi silinmiş.</div></div>`;
+  const cs = SOC.cmts[t.id], mineP = p.uid === SOC.user.uid;
+  return `<div class="gz">${sTop('Yorumlar')}${socPostHTML(p)}
+  ${cs ? cs.map(c => `<div class="scmt">${avatar(c)}<div class="grow"><b>${esc(c.name)}</b> <span class="gmu">${ago(c.created)}</span><div>${esc(c.text)}</div></div>${c.uid === SOC.user.uid || mineP ? `<button class="gib sm" data-a="socDelCmt" data-p="${p.id}" data-id="${c.id}" aria-label="Yorumu sil">🗑️</button>` : ''}</div>`).join('') || '<div class="sempty">İlk yorumu sen yaz.</div>' : '<div class="sbox"><div class="spin"></div></div>'}
+  <div class="scomp"><textarea id="sCmt" maxlength="300" rows="2" placeholder="Yorum yaz…"></textarea><button class="gbtn sm" data-a="socCmt" data-id="${p.id}">Gönder</button></div></div>`;
+};
+SCREENS.sc_set = () => {
+  const p = SOC.me.privacy, blk = Object.keys(SOC.blocks);
+  const opt = (k, v, n) => `<button class="${p[k] === v ? 'on' : ''}" data-a="socPriv" data-k="${k}" data-v="${v}">${n}</button>`;
+  return `<div class="gz">${sTop('Sosyal ayarlar')}<div class="sbox left">
+  <b>Görünen ad</b><div class="row" style="gap:8px;width:100%"><input class="ginp" id="sNewName" maxlength="30" value="${esc(SOC.me.name)}"><button class="gbtn sm" data-a="socRename">Kaydet</button></div>
+  <b>Profilimi kim görebilir?</b><div class="schips">${opt('prof', 'friends', 'Sadece arkadaşlarım')}${opt('prof', 'all', 'Tüm kullanıcılar')}</div>
+  <b>Arkadaşlık isteği</b><div class="schips">${opt('req', 'all', 'Herkes gönderebilir')}${opt('req', 'none', 'Kimse gönderemesin')}</div>
+  <b>Başarıları otomatik paylaş</b><div class="schips"><button class="${p.share ? 'on' : ''}" data-a="socPriv" data-k="share" data-v="1">Açık</button><button class="${!p.share ? 'on' : ''}" data-a="socPriv" data-k="share" data-v="0">Kapalı</button></div>
+  <b>Engellenenler · ${blk.length}</b>${blk.length ? blk.map(id => `<div class="srow"><span class="sav">🚫</span><div class="grow">@${esc(SOC.blocks[id].u || id.slice(0, 6))}</div><button class="gbtn sm ghost" data-a="socUnblock" data-u="${id}">Kaldır</button></div>`).join('') : '<div class="gmu">Kimseyi engellemedin.</div>'}
+  <div class="gmu sm">Hesap: ${esc(SOC.user.email || '')}</div><button class="gbtn ghost" data-a="socLogout">Çıkış yap</button>
+  <div class="snote"><b>Güvenlik notu</b><br>Arkadaşlık, görünürlük, engelleme ve yorum sınırları sunucudaki veri tabanı kurallarıyla korunur. XP ve düello sonuçları ise cihazda hesaplanır, sunucu yalnızca makul sınırları denetler (ör. tek seferde en fazla 3000 XP artışı). Bu yüzden kurnaz biri kendi puanını şişirebilir.</div></div></div>`;
+};
+
+/* ---------- eylemler ---------- */
+A.socRetry = () => { SOC.st = 'off'; socLoad(); render(); };
+A.socRegToggle = () => { SOC.reg = !SOC.reg; render(); };
+A.socEmail = async () => {
+  const e = (document.getElementById('sEmail').value || '').trim(), p = document.getElementById('sPass').value || '';
+  if (!/^\S+@\S+\.\S+$/.test(e)) return toast('Geçerli bir e-posta yaz.'); if (p.length < 6) return toast('Şifre en az 6 karakter olmalı.');
+  try { await (SOC.reg ? FBX.L.createUserWithEmailAndPassword : FBX.L.signInWithEmailAndPassword)(FBX.auth, e, p); }
+  catch (er) { const c = er.code || ''; toast('⚠️ ' + (c.includes('email-already') ? 'Bu e-posta zaten kayıtlı. Giriş yap.' : c.includes('invalid-credential') || c.includes('wrong-password') || c.includes('user-not-found') ? 'E-posta veya şifre hatalı.' : c.includes('weak-password') ? 'Şifre çok zayıf.' : c.includes('network') ? 'İnternet bağlantısı yok.' : c.includes('too-many') ? 'Çok fazla deneme. Biraz bekle.' : (er.message || c))); }
+};
+A.socGoogle = async () => { try { await FBX.L.signInWithPopup(FBX.auth, new FBX.L.GoogleAuthProvider()); } catch (er) { const c = er.code || ''; if (c.includes('popup-closed') || c.includes('cancelled')) return; toast('⚠️ Google girişi açılamadı' + (c.includes('popup-blocked') ? ': açılır pencere engellendi.' : c.includes('unauthorized-domain') ? ': alan adı yetkili değil.' : '. E-postayla giriş yapabilirsin.')); } };
+A.socForgot = async () => { const e = (document.getElementById('sEmail').value || '').trim(); if (!/^\S+@\S+\.\S+$/.test(e)) return toast('Önce e-postanı yaz.'); try { await FBX.L.sendPasswordResetEmail(FBX.auth, e); toast('📧 Şifre sıfırlama e-postası gönderildi.'); } catch (er) { toast('⚠️ Gönderilemedi: ' + (er.code || er.message)); } };
+A.socLogout = async () => { socPush(true); await FBX.L.signOut(FBX.auth); V.stack = []; V.tab = 'social'; render(); };
+A.socMakeProfile = async () => {
+  const name = cleanText(document.getElementById('sName').value).slice(0, 30), un = (document.getElementById('sUname').value || '').trim().toLowerCase();
+  if (!name) return toast('Görünen adını yaz.'); if (!/^[a-z0-9_.]{3,20}$/.test(un)) return toast('Kullanıcı adı 3–20 karakter olmalı: a-z, 0-9, _ veya .');
+  const L = FBX.L, uid = SOC.user.uid;
+  try {
+    const ex = await L.getDoc(D('unames', un)); if (ex.exists()) return toast('Bu kullanıcı adı alınmış, başka bir tane dene.');
+    const st = socStats(), b = L.writeBatch(FBX.db);
+    b.set(D('unames', un), { uid, name, photo: '' });
+    b.set(D('users', uid), Object.assign(st, { xp: Math.min(st.xp, 200000), uname: un, name, photo: '', privacy: { prof: 'friends', req: 'all', share: true }, league: 0, lgWeek: weekOf(), pWeekKey: 0, pWeekXp: 0, dW: 0, dL: 0, dT: 0, created: L.serverTimestamp(), syncAt: L.serverTimestamp() }));
+    await b.commit(); SS().posted = {}; save(); toast('🎉 Profilin hazır! Şimdi arkadaşlarını ekleyebilirsin.');
+  } catch (er) { er.code === 'permission-denied' ? toast('⚠️ Bu kullanıcı adı alınmış ya da geçersiz.') : socErr(er); }
+};
+A.socSeg = el => { SOC.seg = el.dataset.k; render(); };
+A.socRank = el => { SOC.rank = el.dataset.k; render(); };
+A.socGo = el => { if (!SOC.me) return; go(el.dataset.s); };
+A.socProfile = async el => {
+  const uid = el.dataset.u; if (!SOC.me) return;
+  if (uid === SOC.user.uid || SOC.fdocs[uid]) return go('sc_profile', { u: uid });
+  go('sc_profile', { u: uid, un: el.dataset.un || '', loading: true }); const t = curScr();
+  try { const s = await FBX.L.getDoc(D('users', uid)); t.doc = s.exists() ? s.data() : null; } catch (e) { t.doc = null; }
+  if (!t.doc) { try { const un = t.un || (SOC.feed || []).concat([]).find(p => p.uid === uid)?.u; if (un) { const s = await FBX.L.getDoc(D('unames', un)); t.pub = s.exists() ? Object.assign({ u: un }, s.data()) : null; t.un = un; } } catch (e) { } }
+  t.loading = false; render();
+};
+A.socSearch = async () => {
+  const t = curScr(), q = (document.getElementById('sQ').value || '').trim().toLowerCase().replace(/^@/, '');
+  if (q.length < 2) return toast('En az 2 harf yaz.');
+  t.q = q; t.busy = true; t.res = null; render();
+  try { const L = FBX.L, s = await L.getDocs(L.query(C('unames'), L.orderBy(L.documentId()), L.startAt(q), L.endAt(q + '\uf8ff'), L.limit(15))); t.res = s.docs.filter(d => d.id.startsWith(q)).map(d => Object.assign({ u: d.id }, d.data())).filter(r => !SOC.blocks[r.uid]); }
+  catch (e) { socErr(e); t.res = []; }
+  t.busy = false; render();
+};
+A.socAdd = async el => {
+  const to = el.dataset.u, t = curScr(), L = FBX.L, me = SOC.me;
+  try {
+    const pub = t.pub || (t.doc ? { name: t.doc.name } : {}), un = t.un || (t.doc && t.doc.uname) || '';
+    const rev = SOC.reqIn.find(r => r.from === to); if (rev) return A.socAccept({ dataset: { id: rev.id } });
+    const b = L.writeBatch(FBX.db);
+    b.set(D('requests', SOC.user.uid + '_' + to), { from: SOC.user.uid, to, fromU: me.uname, fromName: me.name, fromPhoto: me.photo || '', toU: un, toName: pub.name || un, created: L.serverTimestamp() });
+    b.set(D('users', to, 'notifs', revId() + 'fr' + SOC.user.uid.slice(0, 4)), { type: 'freq', from: SOC.user.uid, fromU: me.uname, text: `${me.name} (@${me.uname}) sana arkadaşlık isteği gönderdi.`, ref: '', read: false, created: L.serverTimestamp() });
+    await b.commit(); toast('✉️ Arkadaşlık isteği gönderildi.'); render();
+  } catch (e) { e.code === 'permission-denied' ? toast('⚠️ Bu kişiye istek gönderilemiyor (istekleri kapalı olabilir).') : socErr(e); }
+};
+A.socAccept = async el => {
+  const r = SOC.reqIn.find(x => x.id === el.dataset.id); if (!r) return; const L = FBX.L, me = SOC.me, b = L.writeBatch(FBX.db), now = L.serverTimestamp();
+  b.set(D('users', SOC.user.uid, 'friends', r.from), { since: now, u: r.fromU, name: r.fromName });
+  b.set(D('users', r.from, 'friends', SOC.user.uid), { since: now, u: me.uname, name: me.name });
+  b.delete(D('requests', r.id));
+  try { await b.commit(); socNotify(r.from, 'facc', `${me.name} arkadaşlık isteğini kabul etti. 🤝`, ''); toast('🤝 Artık arkadaşsınız!'); } catch (e) { socErr(e); }
+};
+A.socReject = async el => { try { await FBX.L.deleteDoc(D('requests', el.dataset.id)); toast('İstek reddedildi.'); } catch (e) { socErr(e); } };
+A.socCancelReq = async el => { try { await FBX.L.deleteDoc(D('requests', el.dataset.id)); toast('İstek geri alındı.'); render(); } catch (e) { socErr(e); } };
+async function socCutFriend(uid) {
+  const L = FBX.L, b = L.writeBatch(FBX.db);
+  b.delete(D('users', SOC.user.uid, 'friends', uid)); b.delete(D('users', uid, 'friends', SOC.user.uid));
+  await b.commit();
+  // eski gönderilerimden çıkar
+  try { const s = await L.getDocs(L.query(C('posts'), L.where('aud', 'array-contains', SOC.user.uid), L.limit(50))); await Promise.all(s.docs.filter(d => d.data().uid === SOC.user.uid && d.data().aud.includes(uid)).map(d => L.updateDoc(d.ref, { aud: L.arrayRemove(uid) }))); } catch (e) { console.warn(e); }
+}
+A.socUnfriend = el => modal(`<h2>Arkadaşlıktan çıkar</h2><p>Bu kişiyle arkadaşlığın sona erecek ve birbirinizin akışını görmeyeceksiniz.</p><div class="row" style="gap:8px"><button class="btn w" data-a="closeModal">Vazgeç</button><button class="btn p w" data-a="socUnfriendGo" data-u="${el.dataset.u}">Çıkar</button></div>`);
+A.socUnfriendGo = async el => { closeModal(); try { await socCutFriend(el.dataset.u); toast('Arkadaşlıktan çıkarıldı.'); back(); } catch (e) { socErr(e); } };
+A.socBlock = el => modal(`<h2>Engelle</h2><p>Engellenen kişi sana istek, bildirim ve düello gönderemez, arkadaşlığınız da sona erer. Kendisine bildirim gitmez.</p><div class="row" style="gap:8px"><button class="btn w" data-a="closeModal">Vazgeç</button><button class="btn p w" data-a="socBlockGo" data-u="${el.dataset.u}">Engelle</button></div>`);
+A.socBlockGo = async el => {
+  closeModal(); const uid = el.dataset.u, L = FBX.L, t = curScr();
+  const un = (SOC.friends[uid] || {}).u || (t && (t.un || (t.doc && t.doc.uname))) || '';
+  try {
+    await L.setDoc(D('users', SOC.user.uid, 'blocks', uid), { u: un, at: L.serverTimestamp() });
+    if (SOC.friends[uid]) await socCutFriend(uid);
+    for (const r of SOC.reqIn.concat(SOC.reqOut)) if (r.from === uid || r.to === uid) await L.deleteDoc(D('requests', r.id)).catch(() => { });
+    toast('🚫 Engellendi.'); render();
+  } catch (e) { socErr(e); }
+};
+A.socUnblock = async el => { try { await FBX.L.deleteDoc(D('users', SOC.user.uid, 'blocks', el.dataset.u)); toast('Engel kaldırıldı.'); } catch (e) { socErr(e); } };
+A.socPriv = async el => {
+  const k = el.dataset.k, v = k === 'share' ? el.dataset.v === '1' : el.dataset.v, p = Object.assign({}, SOC.me.privacy, { [k]: v });
+  try { await FBX.L.updateDoc(D('users', SOC.user.uid), { privacy: p }); toast('✓ Kaydedildi'); } catch (e) { socErr(e); }
+};
+async function socSaveProfile(fields) {
+  const L = FBX.L, b = L.writeBatch(FBX.db), me = SOC.me;
+  b.update(D('users', SOC.user.uid), fields); b.update(D('unames', me.uname), { name: fields.name || me.name, photo: fields.photo != null ? fields.photo : me.photo || '' });
+  await b.commit();
+}
+A.socRename = async () => { const n = cleanText(document.getElementById('sNewName').value).slice(0, 30); if (!n) return toast('Ad boş olamaz.'); try { await socSaveProfile({ name: n }); toast('✓ Ad güncellendi'); } catch (e) { socErr(e); } };
+CH.socPhoto = el => {
+  const f = el.files && el.files[0]; if (!f) return; const img = new Image(), url = URL.createObjectURL(f);
+  img.onload = async () => {
+    const cv = document.createElement('canvas'), s = 128, m = Math.min(img.width, img.height); cv.width = cv.height = s;
+    cv.getContext('2d').drawImage(img, (img.width - m) / 2, (img.height - m) / 2, m, m, 0, 0, s, s); URL.revokeObjectURL(url);
+    let q = 0.8, d = cv.toDataURL('image/webp', q); if (!/^data:image\/webp/.test(d)) d = cv.toDataURL('image/jpeg', q);
+    while (d.length > 38000 && q > 0.3) { q -= 0.15; d = cv.toDataURL(d.startsWith('data:image/webp') ? 'image/webp' : 'image/jpeg', q); }
+    try { await socSaveProfile({ photo: d }); toast('📷 Profil fotoğrafı güncellendi'); } catch (e) { socErr(e); }
+  };
+  img.onerror = () => toast('⚠️ Bu görsel açılamadı.'); img.src = url;
+};
+A.socNewPost = async () => { const el = document.getElementById('sPostTxt'), t = cleanText(el.value); if (!t) return toast('Bir şeyler yaz.'); el.value = ''; el.blur(); await socPost('msg', t); toast('✓ Paylaşıldı'); };
+A.socDelPost = async el => { try { await FBX.L.deleteDoc(D('posts', el.dataset.id)); toast('Gönderi silindi.'); if (curScr() && curScr().name === 'sc_post') back(); } catch (e) { socErr(e); } };
+A.socHidePost = el => { SS().hidden[el.dataset.id] = 1; save(); toast('Gönderi gizlendi.'); render(); };
+A.socLike = async el => {
+  const id = el.dataset.id, p = (SOC.feed || []).find(x => x.id === id); if (!p) return; const L = FBX.L, ref = D('posts', id, 'likes', SOC.user.uid);
+  try {
+    const s = await L.getDoc(ref), b = L.writeBatch(FBX.db);
+    if (s.exists()) { b.delete(ref); b.update(D('posts', id), { likes: L.increment(-1) }); } else { b.set(ref, { at: Date.now() }); b.update(D('posts', id), { likes: L.increment(1) }); }
+    await b.commit(); SOC.myLikes = SOC.myLikes || {}; SOC.myLikes[id] = !s.exists();
+    if (!s.exists() && p.uid !== SOC.user.uid) socNotify(p.uid, 'like', `${socName()} gönderini beğendi: "${p.text.slice(0, 50)}"`, id);
+    render();
+  } catch (e) { socErr(e); }
+};
+function socLoadCmts(id) {
+  const L = FBX.L; if (SOC.cmtUnsub) SOC.cmtUnsub();
+  SOC.cmtUnsub = L.onSnapshot(L.query(C('posts', id, 'comments'), L.orderBy('created', 'asc'), L.limit(100)), s => { SOC.cmts[id] = s.docs.map(d => Object.assign({ id: d.id }, d.data())); socRefresh(); }, e => { SOC.cmts[id] = []; socRefresh(); });
+}
+A.socPostOpen = el => { go('sc_post', { id: el.dataset.id }); socLoadCmts(el.dataset.id); };
+async function socAddCmt(id, text, type) {
+  const p = (SOC.feed || []).find(x => x.id === id); if (!p) return; const L = FBX.L, b = L.writeBatch(FBX.db);
+  b.set(D('posts', id, 'comments', revId() + Math.random().toString(36).slice(2, 6)), { uid: SOC.user.uid, u: SOC.me.uname, name: SOC.me.name, text, created: L.serverTimestamp() });
+  b.update(D('users', SOC.user.uid), { lastCmt: L.serverTimestamp() });
+  b.update(D('posts', id), { cmts: L.increment(1) });
+  try { await b.commit(); if (p.uid !== SOC.user.uid) socNotify(p.uid, type, type === 'congrats' ? `${socName()} seni tebrik etti: "${text}"` : `${socName()} yorum yaptı: "${text.slice(0, 80)}"`, id); return true; }
+  catch (e) { e.code === 'permission-denied' ? toast('⚠️ Çok hızlı yorum yapıyorsun. Birkaç saniye bekle.') : socErr(e); return false; }
+}
+A.socCmt = async el => { const ta = document.getElementById('sCmt'), t = cleanText(ta.value); if (!t) return; ta.value = ''; ta.blur(); await socAddCmt(el.dataset.id, t, 'cmt'); };
+A.socCongrats = async el => { const msgs = ['Tebrikler! 🎉', 'Harikasın! 👏', 'Süpersin, böyle devam! 🌟', 'Well done! 🎉']; if (await socAddCmt(el.dataset.id, msgs[Math.floor(Math.random() * msgs.length)], 'congrats')) toast('🎉 Tebrik gönderildi'); };
+A.socDelCmt = async el => { const L = FBX.L, b = L.writeBatch(FBX.db); b.delete(D('posts', el.dataset.p, 'comments', el.dataset.id)); b.update(D('posts', el.dataset.p), { cmts: L.increment(-1) }); try { await b.commit(); } catch (e) { socErr(e); } };
+A.socNOpen = el => {
+  const n = SOC.notifs.find(x => x.id === el.dataset.id); if (!n) return;
+  if (['like', 'cmt', 'congrats'].includes(n.type) && n.ref) { A.socPostOpen({ dataset: { id: n.ref } }); return; }
+  if (['duel', 'duelres'].includes(n.type)) { V.stack = []; V.tab = 'social'; SOC.seg = 'duel'; render(); return; }
+  if (['freq'].includes(n.type)) { V.stack = []; V.tab = 'social'; SOC.seg = 'friends'; render(); return; }
+  if (['facc', 'support'].includes(n.type) && n.from) { A.socProfile({ dataset: { u: n.from } }); return; }
+};
+A.socClearN = async () => { await Promise.all(SOC.notifs.map(n => FBX.L.deleteDoc(D('users', SOC.user.uid, 'notifs', n.id)).catch(() => { }))); toast('Bildirimler temizlendi.'); };
+A.socSupport = async el => {
+  const uid = el.dataset.u, k = uid + '_' + today(), L = FBX.L;
+  try { await L.setDoc(D('users', uid, 'support', SOC.user.uid + '_' + today()), { from: SOC.user.uid, u: SOC.me.uname, name: SOC.me.name, day: today(), created: L.serverTimestamp() }); SS().sentSup[k] = 1; save(); socNotify(uid, 'support', `${socName()} ağacına 💧 su gönderdi! (+5g)`, ''); toast('💧 Destek gönderildi!'); render(); }
+  catch (e) { e.code === 'permission-denied' ? (SS().sentSup[k] = 1, save(), toast('Bugün zaten destek gönderdin.'), render()) : socErr(e); }
+};
+function socClaimSupport(list) {
+  const ss = SS(), t = today(); let got = 0;
+  const todayN = Object.keys(ss.claimed).filter(k => ss.claimed[k] === t).length;
+  for (const s of list) { if (ss.claimed[s.id]) continue; if (todayN + got >= 5) break; ss.claimed[s.id] = t; got++; }
+  if (got) { addSun(got * 5, 'Arkadaş desteği'); save(); toast(`💧 Arkadaşlarından ${got} destek geldi: +${got * 5}g`); }
+}
+A.socDuelWith = el => { V.stack = []; V.tab = 'social'; SOC.seg = 'duel'; render(); const s = document.getElementById('sDuelF'); if (s) s.value = el.dataset.u; };
+A.socDuelNew = async el => {
+  const b = document.getElementById('sDuelF').value, mode = el.dataset.m; if (!b) return; const lv = gcLevel(), qs = socDuelQs(mode, lv);
+  if (qs.length < 10) return toast('⚠️ Soru üretilemedi.');
+  const me = SOC.me, f = SOC.fdocs[b] || {}, id = revId() + Math.random().toString(36).slice(2, 7), L = FBX.L;
+  try {
+    await L.setDoc(D('duels', id), { a: SOC.user.uid, b, pl: [SOC.user.uid, b], aName: me.name, bName: f.name || SOC.friends[b].name, mode, lv, qs, st: 'open', aRes: null, bRes: null, win: null, created: L.serverTimestamp() });
+    socNotify(b, 'duel', `${me.name} seni ${mode === 't60' ? '60 saniyelik' : '20 soruluk'} düelloya davet etti! ⚔️`, id);
+    toast('⚔️ Düello daveti gönderildi. Şimdi sen oyna!');
+    setTimeout(() => A.socDuelPlay({ dataset: { id } }), 400);
+  } catch (e) { socErr(e); }
+};
+A.socDuelAcc = async el => { try { await FBX.L.updateDoc(D('duels', el.dataset.id), { st: 'acc' }); A.socDuelPlay(el); } catch (e) { socErr(e); } };
+A.socDuelDec = async el => { const d = SOC.duels.find(x => x.id === el.dataset.id); try { await FBX.L.updateDoc(D('duels', el.dataset.id), { st: 'dec' }); if (d) socNotify(d.a, 'duelres', `${socName()} düello davetini reddetti.`, d.id); } catch (e) { socErr(e); } };
+A.socDuelRes = el => go('sc_duelres', { id: el.dataset.id });
+A.socDuelPlay = el => {
+  const d = SOC.duels.find(x => x.id === el.dataset.id); if (!d) { setTimeout(() => { if (SOC.duels.find(x => x.id === el.dataset.id)) A.socDuelPlay(el); }, 600); return; }
+  go('sc_duel', { id: d.id, run: { i: 0, ok: 0, n: 0, t0: Date.now(), ms: 0, fb: null } }); const t = curScr();
+  if (d.mode === 't60') { clearInterval(SOC.dt); SOC.dt = setInterval(() => { const c = curScr(); if (!c || c !== t) { clearInterval(SOC.dt); return; } if (Date.now() - t.run.t0 >= 60000) { clearInterval(SOC.dt); socDuelEnd(t); } else if (t.run.fb == null) render(); }, 1000); }
+};
+function socDuelEnd(t) { const R = t.run; if (R.done) return; R.done = true; R.ms = Date.now() - R.t0; render(); socDuelSave(t); }
+A.socDuelAns = el => {
+  const t = curScr(), R = t.run, d = SOC.duels.find(x => x.id === t.id); if (!d || R.fb != null || R.done) return;
+  const q = d.qs[R.i], i = +el.dataset.i; R.n++; if (i === q.k) R.ok++; R.fb = i; render();
+  setTimeout(() => { R.fb = null; R.i++; if (R.i >= d.qs.length || (d.mode === 't60' && Date.now() - R.t0 >= 60000)) socDuelEnd(t); else render(); }, i === q.k ? 350 : 900);
+};
+
+/* başlangıç: daha önce giriş yapıldıysa arka planda bağlan (senkron için) */
+setTimeout(() => { try { if (socAvail() && localStorage.getItem('kaSoc') === '1') socLoad(); } catch (e) { } }, 2500);
 
 /* ================= Başlangıç ================= */
 load();
