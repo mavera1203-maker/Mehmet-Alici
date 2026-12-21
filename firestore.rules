@@ -152,6 +152,11 @@ service cloud.firestore {
     // Kişisel onboarding ve davet kodu: yalnızca sahibi okur/yazar
     match /users/{uid}/private/{doc} {
       allow read, delete: if signed() && me() == uid;
+      // bulut senkronu: öğrenme durumunun parçaları (state0 başlık, state1..9 devamı)
+      allow create, update: if signed() && me() == uid
+        && doc in ['state0', 'state1', 'state2', 'state3', 'state4', 'state5', 'state6', 'state7', 'state8', 'state9']
+        && request.resource.data.data is string && request.resource.data.data.size() <= 720000
+        && request.resource.data.keys().hasOnly(['v', 'at', 'dev', 'n', 'data', 'i']);
       allow create, update: if signed() && me() == uid && doc in ['onboarding', 'invite']
         && request.resource.size() < 20000
         && (doc != 'onboarding' || (request.resource.data.userId == uid

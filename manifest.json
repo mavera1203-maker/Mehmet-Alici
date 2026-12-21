@@ -1,14 +1,14 @@
 {
   "name": "Kelime Ağacı",
   "short_name": "Kelime Ağacı",
-  "description": "İngilizce kelime kartları, aralıklı tekrar ve gün ışığı ağacı",
+  "description": "A1–C1 İngilizce: kelime kartları, akıllı tekrar, dersler, oyunlar ve büyüyen öğrenme ağacı",
   "lang": "tr",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f6f3ea",
-  "theme_color": "#f6f3ea",
+  "background_color": "#f2f4f8",
+  "theme_color": "#101b3d",
   "icons": [
     {
       "src": "icon-192.png",
@@ -34,5 +34,14 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "id": "./",
+  "display_override": [
+    "standalone",
+    "minimal-ui"
+  ],
+  "categories": [
+    "education"
+  ],
+  "prefer_related_applications": false
 }
