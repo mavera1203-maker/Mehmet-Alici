@@ -1,4 +1,4 @@
-// Büyüyoruz 2. sürüm: akıllı ana ekran, Gelişim Merkezi, Ebeveyn Akademisi, Etkinlik kütüphanesi, Profil,
+// Büyüyorum 2. sürüm: akıllı ana ekran, Gelişim Merkezi, Ebeveyn Akademisi, Etkinlik kütüphanesi, Profil,
 // belirti günlüğü, diş hekimi, sağlık belgeleri, veri kontrolü ve örnek profil.
 'use strict';
 

@@ -8,7 +8,7 @@ Telefonda bu adresi açıp tarayıcı menüsünden **Ana ekrana ekle** seçilinc
 
 ---
 
-# BÜYÜYORUZ
+# Büyüyorum
 
 Çocuk gelişim ve ebeveyn asistanı: uyku, beslenme, bakım, sağlık ve aşı takvimi, WHO büyüme eğrileri, Gelişim Merkezi, Ebeveyn Akademisi ve etkinlik kütüphanesi.
 

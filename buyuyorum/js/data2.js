@@ -1,4 +1,4 @@
-// Büyüyoruz içerik kütüphanesi (2. sürüm): beceri kataloğu, diş gelişimi, Ebeveyn Akademisi, etkinlik kategorileri.
+// Büyüyorum içerik kütüphanesi (2. sürüm): beceri kataloğu, diş gelişimi, Ebeveyn Akademisi, etkinlik kategorileri.
 // Bilimsel bilgiler kaynaklarıyla verilir; "Uygulama önerisi" bölümleri genel ebeveyn önerileridir, tıbbi tavsiye değildir.
 'use strict';
 const CONTENT_UPDATED = 'Aralık 2026';
