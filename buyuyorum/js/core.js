@@ -1,4 +1,4 @@
-// Büyüyorum — çekirdek: yardımcılar, veri katmanı (bulut + çevrimdışı kuyruk), formlar, grafikler, yönlendirme.
+// Büyüyoruz — çekirdek: yardımcılar, veri katmanı (bulut + çevrimdışı kuyruk), formlar, grafikler, yönlendirme.
 'use strict';
 const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));

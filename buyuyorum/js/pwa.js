@@ -1,6 +1,6 @@
 // Mobil uygulama (PWA): ana ekrana ekleme, paylaşma, hakkında ve yapımcı bilgileri
 'use strict';
-const APP_INFO={name:'Büyüyorum',full:'Büyüyorum – Çocuk Gelişim ve Ebeveyn Asistanı',version:'2.0',maker:'Mehmet Alıcı',developer:'Mehmet Alıcı',owner:'Mehmet Alıcı',year:2026,
+const APP_INFO={name:'BÜYÜYORUZ',full:'BÜYÜYORUZ – Çocuk Gelişim ve Ebeveyn Asistanı',version:'2.0',maker:'Mehmet Alıcı',developer:'Mehmet Alıcı',owner:'Mehmet Alıcı',year:2026,
   url:'https://mavera1203-maker.github.io/Mehmet-Alici/buyuyorum/'};
 APP_INFO.copy=`© ${APP_INFO.year} ${APP_INFO.owner}. Tüm hakları saklıdır.`;
 
@@ -13,12 +13,12 @@ const Pwa={
   canOffer(){return !this.standalone()},
   init(){
     addEventListener('beforeinstallprompt',e=>{e.preventDefault();this.deferred=e;App.refresh()});
-    addEventListener('appinstalled',()=>{this.deferred=null;LS.set('by_installed',1);toast('Büyüyorum ana ekranınıza eklendi');App.refresh()});
+    addEventListener('appinstalled',()=>{this.deferred=null;LS.set('by_installed',1);toast('Büyüyoruz ana ekranınıza eklendi');App.refresh()});
     const local=location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1';
     if('serviceWorker' in navigator&&!this.inClaude()&&local)navigator.serviceWorker.register('./sw.js',{scope:'./'}).catch(()=>{});
   },
   async install(){
-    if(this.standalone())return toast('Büyüyorum zaten ana ekranınızda yüklü.');
+    if(this.standalone())return toast('Büyüyoruz zaten ana ekranınızda yüklü.');
     if(this.deferred){const e=this.deferred;this.deferred=null;e.prompt();try{const r=await e.userChoice;if(r.outcome==='accepted')toast('Yükleniyor…');}catch{}App.refresh();return}
     this.guide()},
   guide(){
@@ -32,16 +32,16 @@ const Pwa={
       ${!this.iosSafari()?'<p class="note">En sorunsuz sonuç için bu sayfayı <b>Safari</b> ile açın. (iOS 16.4 ve sonrasında Chrome’da da paylaş menüsünden eklenebilir.)</p>':''}
       ${step(1,'Paylaş simgesine dokunun','Safari’de ekranın altındaki (iPad’de üstteki) kare ve yukarı ok simgesi.',share)}
       ${step(2,'“Ana Ekrana Ekle”yi seçin','Menüyü biraz aşağı kaydırmanız gerekebilir.',plusSq)}
-      ${step(3,'Sağ üstte “Ekle”ye dokunun','“Büyüyorum” simgesi ana ekranınıza gelir.','')}
+      ${step(3,'Sağ üstte “Ekle”ye dokunun','“BÜYÜYORUZ” simgesi ana ekranınıza gelir.','')}
       ${step(4,'Simgeden açın','Uygulama tarayıcı çubukları olmadan, tam ekran açılır.','')}`;
     else body=`<p>Tarayıcınız yükleme penceresini henüz sunmadı. Elle eklemek için:</p>
       ${step(1,'Tarayıcı menüsünü açın','Chrome’da sağ üstteki üç nokta.',dots)}
       ${step(2,'“Uygulamayı yükle” ya da “Ana ekrana ekle”yi seçin','Samsung Internet’te: Menü › Sayfayı ekle › Ana ekran.',plusSq)}
-      ${step(3,'“Yükle”ye dokunun','Büyüyorum simgesi uygulama listenize ve ana ekranınıza eklenir.','')}`;
+      ${step(3,'“Yükle”ye dokunun','Büyüyoruz simgesi uygulama listenize ve ana ekranınıza eklenir.','')}`;
     const s=Sheet.open(`<div class="sh"><h2>Ana ekrana ekle</h2><button class="ib" data-close aria-label="Kapat">${ic('x')}</button></div><div class="sb"><div class="row" style="gap:14px;margin-bottom:14px"><img src="icons/icon-192.png" alt="" width="60" height="60" style="border-radius:14px"><div><b>${esc(APP_INFO.name)}</b><br><small class="muted">Kendi simgesiyle, tam ekran ve internetsiz de açılır.</small></div></div>${body}</div>`);
     s.addEventListener('click',e=>{if(e.target.closest('[data-close]'))return Sheet.close();const c=e.target.closest('[data-copy]');if(c)Pwa.copy(c.dataset.copy)})},
   async share(){
-    const data={title:APP_INFO.full,text:'Çocuğunuzun gelişimini takip etmek ve onunla kaliteli zaman geçirmek için Büyüyorum uygulaması:',url:APP_INFO.url};
+    const data={title:APP_INFO.full,text:'Çocuğunuzun gelişimini takip etmek ve onunla kaliteli zaman geçirmek için Büyüyoruz uygulaması:',url:APP_INFO.url};
     if(navigator.share){try{await navigator.share(data);return}catch(e){if(e?.name==='AbortError')return}}
     const u=encodeURIComponent(APP_INFO.url),t=encodeURIComponent(data.text+' '+APP_INFO.url);
     const s=Sheet.open(`<div class="sh"><h2>Uygulamayı paylaş</h2><button class="ib" data-close aria-label="Kapat">${ic('x')}</button></div><div class="sb">
@@ -53,7 +53,7 @@ const Pwa={
     if(!ok){try{const ta=document.createElement('textarea');ta.value=txt;ta.setAttribute('readonly','');ta.style.cssText='position:fixed;opacity:0';document.body.appendChild(ta);ta.select();ok=document.execCommand('copy');ta.remove()}catch{}}
     toast(ok?(msg||'Bağlantı kopyalandı'):'Kopyalanamadı; adresi basılı tutarak elle kopyalayın.',3500)},
   banner(){if(!this.canOffer()||this.inClaude()||LS.get('by_inst_hide',0))return '';if(!this.deferred&&!this.ios())return '';
-    return `<div class="card instc" style="margin-top:12px"><div class="row" style="gap:12px"><img src="icons/icon-192.png" alt="" width="48" height="48" style="border-radius:12px"><div class="sp"><b>Büyüyorum’u ana ekrana ekleyin</b><br><small class="muted">Tek dokunuşla, tam ekran ve internetsiz açılsın.</small></div></div><div class="row" style="margin-top:10px"><button class="btn pri sm" data-act="installApp">${ic('download')} Ana ekrana ekle</button><button class="btn ghost sm" data-act="instHide">Şimdi değil</button></div></div>`},
+    return `<div class="card instc" style="margin-top:12px"><div class="row" style="gap:12px"><img src="icons/icon-192.png" alt="" width="48" height="48" style="border-radius:12px"><div class="sp"><b>Büyüyoruz’u ana ekrana ekleyin</b><br><small class="muted">Tek dokunuşla, tam ekran ve internetsiz açılsın.</small></div></div><div class="row" style="margin-top:10px"><button class="btn pri sm" data-act="installApp">${ic('download')} Ana ekrana ekle</button><button class="btn ghost sm" data-act="instHide">Şimdi değil</button></div></div>`},
   footer(){return `<footer class="appfoot"><p><b>${esc(APP_INFO.name)}</b> · sürüm ${esc(APP_INFO.version)}</p><p>Yapımcı ve geliştirici: ${esc(APP_INFO.maker)}</p><p>${esc(APP_INFO.copy)}</p><p><button class="btn ghost sm" data-act="go" data-r="about">Hakkında</button></p></footer>`},
 };
 ACT.installApp=()=>Pwa.install();ACT.shareApp=()=>Pwa.share();ACT.instHide=()=>{LS.set('by_inst_hide',1);App.renderView()};
@@ -61,7 +61,7 @@ ACT.installApp=()=>Pwa.install();ACT.shareApp=()=>Pwa.share();ACT.instHide=()=>{
 App.views.about={title:'Hakkında',render(){
   const local=Store.mode==='local';
   return `<div class="row"><button class="ib" data-act="back" aria-label="Geri">${ic('back')}</button><h1 class="sp">Hakkında</h1></div>
-  <div class="card" style="margin-top:12px;text-align:center"><img src="icons/icon-192.png" alt="Büyüyorum simgesi" width="88" height="88" style="border-radius:22px"><h2 style="margin-top:10px">${esc(APP_INFO.full)}</h2><p class="muted">Sürüm ${esc(APP_INFO.version)}</p>
+  <div class="card" style="margin-top:12px;text-align:center"><img src="icons/icon-192.png" alt="Büyüyoruz simgesi" width="88" height="88" style="border-radius:22px"><h2 style="margin-top:10px">${esc(APP_INFO.full)}</h2><p class="muted">Sürüm ${esc(APP_INFO.version)}</p>
    <p style="margin-top:10px">“Sadece büyümesini takip etme, büyürken yanında ol. Çünkü çocukluk bir kez yaşanır, anıları bir ömür kalır.”</p></div>
   <div class="card" style="margin-top:12px"><dl class="kv"><dt>Yapımcı</dt><dd>${esc(APP_INFO.maker)}</dd><dt>Geliştirici</dt><dd>${esc(APP_INFO.developer)}</dd><dt>Uygulama sahibi</dt><dd>${esc(APP_INFO.owner)}</dd><dt>Telif hakkı</dt><dd>${esc(APP_INFO.copy)}</dd><dt>Adres</dt><dd><a href="${esc(APP_INFO.url)}" target="_blank" rel="noopener">${esc(APP_INFO.url.replace('https://',''))}</a></dd></dl></div>
   <div class="row" style="margin-top:12px">${Pwa.canOffer()?`<button class="btn pri" data-act="installApp">${ic('download')} Ana ekrana ekle</button>`:'<span class="pill g">Ana ekranda yüklü</span>'}<button class="btn" data-act="shareApp">${ic('upload')} Uygulamayı paylaş</button></div>

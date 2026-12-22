@@ -222,3 +222,7 @@ body{padding-bottom:calc(150px + env(safe-area-inset-bottom))}
 @media (display-mode:standalone){header.top{padding-top:env(safe-area-inset-top)}}
 .who b,.who small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:440px){header.top .wrap{gap:4px}header.top .ib{width:38px}.sync{font-size:0;width:10px;height:10px;padding:0;flex:none}}
+.boot{position:fixed;inset:0;z-index:50;background:#164A34;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}
+.boot img{border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.boot b{font-size:28px;letter-spacing:.06em;font-weight:700;margin-top:8px}
+.boot small{opacity:.8;font-size:14px}

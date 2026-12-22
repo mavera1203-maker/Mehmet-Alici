@@ -1,4 +1,4 @@
-// Büyüyorum — uygulama kabuğu, kayıt türleri, ana ekran, günlük takip, takvim, hatırlatmalar.
+// Büyüyoruz — uygulama kabuğu, kayıt türleri, ana ekran, günlük takip, takvim, hatırlatmalar.
 'use strict';
 const SLEEP_ROUTINE=['Banyo','Pijama','Diş fırçalama','Kitap','Ninni','Masaj','Süt','Sessiz oyun'];
 const SLEEP_ISSUES=['Uykuya dalmada zorluk','Sık uyanma','Kabus/gece korkusu','Diş çıkarma','Hastalık','Horlama','Erken uyanma','Ağlama'];
@@ -143,7 +143,7 @@ const App={
   setChild(id){LS.set('by_cid',id);this.cid=id;this.pickChild();this.render()},
   refresh(){clearTimeout(this._t);this._t=setTimeout(()=>{this.pickChild();this.header();const a=document.activeElement;if(a&&$('main')?.contains(a)&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)){this._dirty=true;return}this.renderView()},80)},
   syncBadge(){const el=$('#sync');if(!el)return;if(Store.mode==='local'){el.className='sync wait';el.textContent='Yalnızca bu cihaz';return}const n=Store.outbox.length;if(!navigator.onLine||Store.err){el.className='sync off';el.textContent=n?`Çevrimdışı · ${n} bekliyor`:'Çevrimdışı'}else if(n){el.className='sync wait';el.textContent=`Eşitleniyor · ${n}`}else{el.className='sync';el.textContent=Store.stale?'Bağlanıyor':'Eşitlendi'}},
-  header(){const c=this.child;const h=$('#who');if(!h)return;h.innerHTML=c?`${avatar(c,40)}<div class="who"><b>${esc(c.name)} ${esc(c.surname||'')}</b><small>${esc(ageShort(c.birth))}</small></div>`:`<div class="av">B</div><div class="who"><b>Büyüyorum</b><small>Çocuk gelişim asistanı</small></div>`;this.syncBadge();
+  header(){const c=this.child;const h=$('#who');if(!h)return;h.innerHTML=c?`${avatar(c,40)}<div class="who"><b>${esc(c.name)} ${esc(c.surname||'')}</b><small>${esc(ageShort(c.birth))}</small></div>`:`<img class="av" src="icons/icon-192.png" alt=""><div class="who"><b>BÜYÜYORUZ</b><small>Çocuk gelişim asistanı</small></div>`;this.syncBadge();
     for(const a of $$('nav.bot a'))a.classList.toggle('on',a.dataset.r===this.navOf(this.route))},
   navOf(r){return({home:'home',today:'home',calendar:'home',tasks:'home',sleep:'home',food:'home',care:'home',dev:'dev',growth:'dev',milestones:'dev',health:'dev',reports:'dev',memories:'dev',play:'play',guide:'guide',profile:'profile',menu:'profile',settings:'profile',family:'profile',wardrobe:'profile',search:'profile',assistant:'profile'})[r]||''},
   go(r){location.hash=r==='home'?'':r},
@@ -151,12 +151,12 @@ const App={
   render(){this.pickChild();this.header();this.renderView()},
   renderView(){
     const m=$('main');this._dirty=false;
-    if(!Store.loaded){m.innerHTML=`<div class="splash"><div>${ic('heart')}<p>Kayıtlar yükleniyor…</p></div></div>`;return}
+    if(!Store.loaded){m.innerHTML=`<div class="boot"><img src="icons/icon-192.png" alt="" width="96" height="96"><b>BÜYÜYORUZ</b><small>Kayıtlar yükleniyor…</small></div>`;return}
     if(!this.child&&this.route!=='settings'&&this.route!=='family'){m.innerHTML=Welcome();return}
     const v=this.views[this.route];let html='';
     try{html=v.render(this.arg)}catch(e){console.error(e);html=`<div class="note warn">Bu bölüm gösterilirken bir hata oluştu: ${esc(e.message)}</div>`}
     m.innerHTML=`<div class="wrap">${Store.stale?'<div class="note" style="margin-bottom:12px">Veriler henüz sunucudan alınamadı; gösterilenler güncel olmayabilir.</div>':''}${html}</div>`;
-    Charts.bind(m);v.after?.(m,this.arg);document.title=(v.title?v.title+' · ':'')+'Büyüyorum';
+    Charts.bind(m);v.after?.(m,this.arg);document.title=(v.title?v.title+' · ':'')+'BÜYÜYORUZ';
   },
   saveHot(){},
 };
@@ -164,9 +164,9 @@ addEventListener('focusout',()=>setTimeout(()=>{if(App._dirty&&!/INPUT|TEXTAREA|
 
 function avatar(c,s=40){const ph=(c?.photos||[]).find(m=>m.k!=='v');return `<span class="av" style="width:${s}px;height:${s}px">${ph?`<img src="${esc(Media.url(ph))}" alt="">`:esc((c?.name||'?')[0])}</span>`}
 function Welcome(){
-  return `<div class="wrap"><div class="hero" style="margin-top:8px"><div class="ph">${ic('heart')}</div><div><div class="big">Hoş geldiniz</div><p class="sub">Sadece büyümesini takip etme, büyürken yanında ol.</p></div></div>
+  return `<div class="wrap"><div class="hero" style="margin-top:8px"><img src="icons/icon-192.png" alt="BÜYÜYORUZ simgesi" width="84" height="84" style="border-radius:20px;flex:none"><div><div class="big">Hoş geldiniz</div><p class="sub">Sadece büyümesini takip etme, büyürken yanında ol.</p></div></div>
   <div class="card" style="margin-top:16px"><h2>Çocuğunuzun profilini oluşturun</h2><p class="muted">Adı, doğum tarihi ve fotoğrafıyla başlayın. Aşı takvimi, yaşa uygun aktiviteler ve gelişim basamakları buna göre hazırlanır.</p><button class="btn pri" data-act="newChild" style="margin-top:10px">${ic('plus')} Profil oluştur</button></div>
-  ${Store.mode==='local'?`<div class="note" style="margin-top:12px">Bu görünümde paylaşılan veritabanına erişilemiyor; kayıtlar yalnızca bu cihazda saklanır.</div>`:''}
+  ${Store.mode==='local'?`<div class="note" style="margin-top:12px">Bu görünümde paylaşılan veritabanına erişilemiyor; kayıtlar yalnızca bu cihazda saklanır ve hiçbir sunucuya gönderilmez.</div>`:''}
   ${App.role()==='aile-okur'?'<div class="note" style="margin-top:12px">Bu sayfayı görüntüleme yetkisiyle açtınız; kayıt ekleyemezsiniz.</div>':''}</div>`;
 }
 
@@ -250,7 +250,7 @@ const Rem={
       else{const lead=r.cat==='vaccine'||r.cat==='visit'?+(S.lead??3):0;fire=addDays(r.d,-lead)<=t&&hm>=(S.careTime||'09:00')}
       if(fire&&!sent[key]){sent[key]=1;ch=true;this.notify(r)}}
     if(ch){for(const k of Object.keys(sent))if(k.slice(-10)<addDays(t,-14))delete sent[k];LS.set('by_sent',sent)}},
-  notify(r){const txt=`${r.title}${r.d!==today()?' · '+fD(r.d):''}`;toast('Hatırlatma: '+txt,6000);try{if(window.Notification&&Notification.permission==='granted')new Notification('Büyüyorum',{body:txt})}catch{}}
+  notify(r){const txt=`${r.title}${r.d!==today()?' · '+fD(r.d):''}`;toast('Hatırlatma: '+txt,6000);try{if(window.Notification&&Notification.permission==='granted')new Notification('Büyüyoruz',{body:txt})}catch{}}
 };
 const CAT_COL={vaccine:'var(--rose-i)',visit:'var(--acc)',event:'var(--blue-i)',care:'var(--green-i)',measure:'var(--sand-i)',sleep:'var(--blue-i)',task:'var(--muted)',birthday:'var(--acc)',ms:'var(--sand-i)',memory:'var(--pri)'};
 const CAT_IC={vaccine:'syringe',visit:'steth',event:'cal',care:'bath',measure:'ruler',sleep:'moon',task:'list',birthday:'gift',ms:'star',memory:'camera'};

@@ -1,8 +1,8 @@
-/* Büyüyorum: çevrimdışı açılış için önbellek. Kayıtlar önbelleğe değil, cihazdaki veritabanına yazılır. */
-const VER = 'buyuyorum-v1';
+/* Büyüyoruz: çevrimdışı açılış için önbellek. Kayıtlar önbelleğe değil, cihazdaki veritabanına yazılır. */
+const VER = 'buyuyorum-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './css/app.css',
   './js/who.js', './js/data.js', './js/data2.js', './js/core.js', './js/app.js', './js/mod-daily.js', './js/mod-health.js', './js/mod-life.js', './js/mod-tools.js', './js/mod-v2.js', './js/pwa.js',
-  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon-180.png', './icons/favicon-32.png'];
+  './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon-180.png', './icons/favicon-32.png', './icons/icon-1024.png'];
 const CDN = ['fonts.googleapis.com', 'fonts.gstatic.com', 'cdnjs.cloudflare.com'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VER).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('buyuyorum-') && k !== VER).map(k => caches.delete(k)))).then(() => self.clients.claim())); });

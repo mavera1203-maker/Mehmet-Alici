@@ -90,7 +90,7 @@ const Ai={
       ms.length?`Son kazanımlar: ${ms.map(x=>`${x.title} (${fD(x.date)})`).join('; ')}`:'',`Kelime dağarcığında ${words} kelime kayıtlı.`,
       acts.length?`Son 2 hafta aktiviteler: ${uniq(acts.map(a=>a.title)).slice(0,10).join(', ')}`:'',
       `Yaşa uygun aktivite kütüphanesi: ${Play.forAge(m).map(a=>a.t).join(', ')}`].filter(Boolean).join('\n')},
-  system(anon){return `Sen "Büyüyorum" uygulamasının ebeveyn asistanısın. Türkçe, sıcak, kısa ve uygulanabilir yanıtlar ver.
+  system(anon){return `Sen "Büyüyoruz" uygulamasının ebeveyn asistanısın. Türkçe, sıcak, kısa ve uygulanabilir yanıtlar ver.
 Kurallar:
 - Tıbbi teşhis koyma. İlaç ya da doz önerme, reçete etme; ilaç ve doz sorularında hekime veya eczacıya yönlendir.
 - Acil belirtilerde (nefes darlığı, morarma, bilinç değişikliği, havale, 3 aydan küçük bebekte ateş, zehirlenme şüphesi, ciddi yaralanma) hemen 112'yi aramayı ya da acil servise gitmeyi öner. Zehirlenmede 114 Ulusal Zehir Danışma Merkezi.
@@ -166,7 +166,7 @@ App.views.settings={title:'Ayarlar',render(arg){const S=App.settings();const N=S
   <div class="hd"><h2>Güvenlik ve gizlilik</h2></div><div class="card"><ul style="margin:0;padding-left:20px"><li>Giriş Claude hesabınızla yapılır; sayfa yalnızca sizin paylaştığınız kişilere açıktır.</li><li>Veriler şifreli bağlantı (HTTPS) üzerinden aktarılır ve bu uygulamaya özel veritabanında saklanır.</li><li>Fotoğraf ve videolar uygulamanın deposunda tutulur; paylaşmadığınız kişiler göremez.</li><li>Kişisel veriler üçüncü taraflarla paylaşılmaz, reklam veya analiz için kullanılmaz. Asistan kullanıldığında yalnızca sorunuz ve kayıt özeti yanıt üretmek için Claude'a gönderilir.</li><li>KVKK kapsamındaki haklarınız için verilerinizi istediğiniz an dışa aktarabilir veya silebilirsiniz.</li></ul>
     <p class="small muted" style="margin-top:8px">Depolama: ${Store.mode==='cloud'?'paylaşılan bulut veritabanı (çevrimdışıyken kayıtlar cihazda bekler, bağlantı gelince eşitlenir)':'yalnızca bu cihaz (tarayıcı belleği)'}. Toplam ${[...Store.recs.values()].filter(r=>!r._del).length} kayıt.</p>
     ${c&&App.role()==='ebeveyn'?`<button class="btn dan" style="margin-top:10px" data-act="wipe">${esc(gen(c.name))} tüm verilerini sil</button>`:''}</div>
-  <p class="small muted" style="text-align:center;margin-top:20px">Büyüyorum · Sadece büyümesini takip etme, büyürken yanında ol.</p>`},
+  <p class="small muted" style="text-align:center;margin-top:20px">Büyüyoruz · Sadece büyümesini takip etme, büyürken yanında ol.</p>`},
   after(m,arg){if(arg){const el=$('#'+arg+'-s');el?.scrollIntoView()}
     for(const cb of $$('[data-homeon]',m))cb.addEventListener('change',async()=>{const off=new Set(App.settings().homeOff||[]);cb.checked?off.delete(cb.dataset.homeon):off.add(cb.dataset.homeon);await App.setSettings({homeOff:[...off]})});
     $('#restore')?.addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const j=JSON.parse(await f.text());const recs=Array.isArray(j)?j:j.records;if(!Array.isArray(recs)||j.app&&j.app!=='buyuyorum')throw new Error('Geçersiz yedek dosyası');if(!await confirmBox(`${recs.length} kayıt geri yüklenecek. Aynı kimlikli kayıtlar yedekteki haliyle değiştirilir; diğer kayıtlarınız korunur.`,'Geri yükle'))return;const n=await Store.importMany(recs);toast(`${n} kayıt geri yüklendi`)}catch(err){toast('Yüklenemedi: '+err.message,4000)}})}};
